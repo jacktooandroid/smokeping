@@ -154,7 +154,7 @@ host = 18.162.80.8
 
 +++AWSapeast2
 menu = ap-east-2 (Taipei)
-title = Cloud Providers>Amazon Web Services>ap-east-1 (Taipei) - 43.213.3.242
+title = Cloud Providers>Amazon Web Services>ap-east-2 (Taipei) - 43.213.3.242
 host = 43.213.3.242
 
 +++AWSapnortheast1
@@ -179,7 +179,7 @@ host = 3.6.0.0
 
 +++AWSapsouth2
 menu = ap-south-2 (Hyderabad)
-title = Cloud Providers>Amazon Web Services>ap-south-1 (Hyderabad) - 16.112.0.0
+title = Cloud Providers>Amazon Web Services>ap-south-2 (Hyderabad) - 16.112.0.0
 host = 16.112.0.0
 
 +++AWSapsoutheast1
@@ -194,27 +194,27 @@ host = 3.24.0.0
 
 +++AWSapsoutheast3
 menu = ap-southeast-3 (Jakarta)
-title = Cloud Providers>Amazon Web Services>ap-southeast-2 (Jakarta) - 15.232.0.0
+title = Cloud Providers>Amazon Web Services>ap-southeast-3 (Jakarta) - 15.232.0.0
 host = 15.232.0.0
 
 +++AWSapsoutheast4
 menu = ap-southeast-4 (Melbourne)
-title = Cloud Providers>Amazon Web Services>ap-southeast-2 (Melbourne) - 16.26.0.0
+title = Cloud Providers>Amazon Web Services>ap-southeast-4 (Melbourne) - 16.26.0.0
 host = 16.26.0.0
 
 +++AWSapsoutheast5
 menu = ap-southeast-5 (Malaysia)
-title = Cloud Providers>Amazon Web Services>ap-southeast-2 (Malaysia) - 43.216.149.220
+title = Cloud Providers>Amazon Web Services>ap-southeast-5 (Malaysia) - 43.216.149.220
 host = 43.216.149.220
 
 +++AWSapsoutheast6
 menu = ap-southeast-6 (New Zealand)
-title = Cloud Providers>Amazon Web Services>ap-southeast-2 (New Zealand) - 3.102.141.118
+title = Cloud Providers>Amazon Web Services>ap-southeast-6 (New Zealand) - 3.102.141.118
 host = 3.102.141.118
 
 +++AWSapsoutheast7
 menu = ap-southeast-7 (Thailand)
-title = Cloud Providers>Amazon Web Services>ap-southeast-2 (Thailand) - 43.208.90.158
+title = Cloud Providers>Amazon Web Services>ap-southeast-7 (Thailand) - 43.208.90.158
 host = 43.208.90.158
 
 +++AWScacentral1
@@ -252,6 +252,16 @@ menu = eu-north-1 (Stockholm)
 title = Cloud Providers>Amazon Web Services>eu-north-1 (Stockholm) - 13.48.0.0
 host = 13.48.0.0
 
++++AWSeusouth1
+menu = eu-south-1 (Milan)
+title = Cloud Providers>Amazon Web Services>eu-south-1 (Milan) - 15.160.0.0
+host = 15.160.0.0
+
++++AWSeusouth2
+menu = eu-south-2 (Spain)
+title = Cloud Providers>Amazon Web Services>eu-south-2 (Spain) - 15.216.0.0
+host = 15.216.0.0
+
 +++AWSeuwest1
 menu = eu-west-1 (Ireland)
 title = Cloud Providers>Amazon Web Services>eu-west-1 (Ireland) - 3.248.0.0
@@ -266,6 +276,11 @@ host = 3.8.0.0
 menu = eu-west-3 (Paris)
 title = Cloud Providers>Amazon Web Services>eu-west-3 (Paris) - 15.188.0.0
 host = 15.188.0.0
+
++++AWSeuscdeeast1
+menu = eusc-de-east-1 (Germany)
+title = Cloud Providers>Amazon Web Services>eusc-de-east-1 (Germany) - 51.225.7.119
+host = 51.225.7.119
 
 +++AWSilcentral1
 menu = il-central-1 (Israel)
@@ -287,6 +302,11 @@ menu = me-south-1-mct-1 (Muscat)
 title = Cloud Providers>Amazon Web Services>me-south-1-mct-1 (Muscat) - 15.220.161.219
 host = 15.220.161.219
 
++++AWSmxcentral1
+menu = mx-central-1 (Central Mexico)
+title = Cloud Providers>Amazon Web Services>mx-central-1 (Central Mexico) - 78.12.118.87
+host = 78.12.118.87
+
 +++AWSsaeast1
 menu = sa-east-1 (Sao Paulo)
 title = Cloud Providers>Amazon Web Services>sa-east-1 (Sao Paulo) - 18.228.0.0
@@ -301,6 +321,16 @@ host = 3.80.0.0
 menu = us-east-2 (Ohio)
 title = Cloud Providers>Amazon Web Services>us-east-2 (Ohio) - 3.12.0.0
 host = 3.12.0.0
+
++++AWSusgoveast1
+menu = us-gov-east-1 (GovCloud East)
+title = Cloud Providers>Amazon Web Services>us-gov-east-1 (GovCloud East) - 18.252.0.253
+host = 18.252.0.253
+
++++AWSusgovwest1
+menu = us-gov-west-1 (GovCloud West)
+title = Cloud Providers>Amazon Web Services>us-gov-west-1 (GovCloud West) - 3.30.0.254
+host = 3.30.0.254
 
 +++AWSuswest1
 menu = us-west-1 (Northern California)
@@ -3251,6 +3281,14 @@ host = rhaspd2.mci.ir
 menu = EMEA - Ireland
 title = Telecom>EMEA - Ireland
 
++++Cork
+menu = Cork
+title = Telecom>EMEA - Ireland>Cork
+++++SkyIECork
+menu = Sky
+title = Telecom>EMEA - Ireland>Cork>Sky (75715) - sky-speed-cork.fxp0.net
+host = sky-speed-cork.fxp0.net
+
 +++Dublin
 menu = Dublin
 title = Telecom>EMEA - Ireland>Dublin
@@ -3262,10 +3300,151 @@ host = roadrunner.cwt.btireland.net
 menu = eir
 title = Telecom>EMEA - Ireland>Dublin>eir (58482) - speedtest1.eir.ie
 host = speedtest1.eir.ie
+++++SkyIEDublin
+menu = Sky
+title = Telecom>EMEA - Ireland>Dublin>Sky (71403) - sky-speed-dublin.fxp0.net
+host = sky-speed-dublin.fxp0.net
 ++++ThreeIEDublin
 menu = Three
 title = Telecom>EMEA - Ireland>Dublin>Three (38092) - speedtest.three.ie
 host = speedtest.three.ie
+
++++Limerick
+menu = Limerick
+title = Telecom>EMEA - Ireland>Limerick
+++++BTIELimerick
+menu = BT
+title = Telecom>EMEA - Ireland>Limerick>BT (42553) - gonzales.bmt.btireland.net
+host = gonzales.bmt.btireland.net
+++++EnetIELimerick
+menu = Enet
+title = Telecom>EMEA - Ireland>Limerick>Enet (24254) - speedtester.enet.ie
+host = speedtester.enet.ie
+
+
+++EMEAItaly
+menu = EMEA - Italy
+title = Telecom>EMEA - Italy
+
++++Bari
+menu = Bari
+title = Telecom>EMEA - Italy>Bari
+++++TIMITBari
+menu = TIM
+title = Telecom>EMEA - Italy>Bari>TIM (54047) - speedtest003.telecomitalia.it
+host = speedtest003.telecomitalia.it
+++++WindTreITBari
+menu = WindTre
+title = Telecom>EMEA - Italy>Bari>WindTre (27276) - speedtest3.windtre.it
+host = speedtest3.windtre.it
+
++++Cagliari
+menu = Cagliari
+title = Telecom>EMEA - Italy>Cagliari
+++++TIMITCagliari
+menu = TIM
+title = Telecom>EMEA - Italy>Cagliari>TIM (58005) - speedtest007.telecomitalia.it
+host = speedtest007.telecomitalia.it
+++++TiscaliITCagliari
+menu = Tiscali
+title = Telecom>EMEA - Italy>Cagliari>Tiscali (53173) - ookla-ca.tech.tiscali.it
+host = ookla-ca.tech.tiscali.it
+
++++Milan
+menu = Milan
+title = Telecom>EMEA - Italy>Milan
+++++EOLOITMilan
+menu = EOLO
+title = Telecom>EMEA - Italy>Milan>EOLO (11427) - test.eolo.it
+host = test.eolo.it
+++++FastwebITMilan
+menu = Fastweb
+title = Telecom>EMEA - Italy>Milan>Fastweb (7839) - spd-pub-mi-01-01.fastwebnet.it
+host = spd-pub-mi-01-01.fastwebnet.it
+++++IliadITMilan
+menu = Iliad
+title = Telecom>EMEA - Italy>Milan>Iliad (65035) - speedtest-milano.proxad.it
+host = speedtest-milano.proxad.it
+++++SkyWifiITMilan
+menu = Sky Wifi
+title = Telecom>EMEA - Italy>Milan>Sky Wifi (50954) - speedt-mi.skycdn.it
+host = speedt-mi.skycdn.it
+++++TIMITMilan
+menu = TIM
+title = Telecom>EMEA - Italy>Milan>TIM (3667) - speedtestmi1.telecomitalia.it
+host = speedtestmi1.telecomitalia.it
+++++TiscaliITMilan
+menu = Tiscali
+title = Telecom>EMEA - Italy>Milan>Tiscali (39329) - ookla-mi.tech.tiscali.it
+host = ookla-mi.tech.tiscali.it
+++++VodafoneITMilan
+menu = Vodafone
+title = Telecom>EMEA - Italy>Milan>Vodafone (4302) - speedtest.vodafone.it
+host = speedtest.vodafone.it
+++++WindTreITMilan
+menu = WindTre
+title = Telecom>EMEA - Italy>Milan>WindTre (27363) - speedtest7.windtre.it
+host = speedtest7.windtre.it
+
++++Naples
+menu = Naples
+title = Telecom>EMEA - Italy>Naples
+++++FastwebITNaples
+menu = Fastweb
+title = Telecom>EMEA - Italy>Naples>Fastweb (71992) - cmp1-ookla.perf.fastedge.it
+host = cmp1-ookla.perf.fastedge.it
+++++TIMITNaples
+menu = TIM
+title = Telecom>EMEA - Italy>Naples>TIM (10405) - speedtestna1.telecomitalia.it
+host = speedtestna1.telecomitalia.it
+
++++Palermo
+menu = Palermo
+title = Telecom>EMEA - Italy>Palermo
+++++NeomediaITPalermo
+menu = Neomedia
+title = Telecom>EMEA - Italy>Palermo>Neomedia (27989) - speedtest.neomedia.it
+host = speedtest.neomedia.it
+++++TIMITPalermo
+menu = TIM
+title = Telecom>EMEA - Italy>Palermo>TIM (13638) - speedtestpa1.telecomitalia.it
+host = speedtestpa1.telecomitalia.it
+
++++Rome
+menu = Rome
+title = Telecom>EMEA - Italy>Rome
+++++FastwebITRome
+menu = Fastweb
+title = Telecom>EMEA - Italy>Rome>Fastweb (7898) - spd-pub-rm-01-01.fastwebnet.it
+host = spd-pub-rm-01-01.fastwebnet.it
+++++IliadITRome
+menu = Iliad
+title = Telecom>EMEA - Italy>Rome>Iliad (65036) - speedtest-roma.proxad.it
+host = speedtest-roma.proxad.it
+++++OpenFiberITRome
+menu = Open Fiber
+title = Telecom>EMEA - Italy>Rome>Open Fiber (70318) - speedtest2.openfiber.it
+host = speedtest2.openfiber.it
+++++SkyWifiITRome
+menu = Sky Wifi
+title = Telecom>EMEA - Italy>Rome>Sky Wifi (50955) - speedt-rm.skycdn.it
+host = speedt-rm.skycdn.it
+++++TIMITRome
+menu = TIM
+title = Telecom>EMEA - Italy>Rome>TIM (3243) - speedtestrm1.telecomitalia.it
+host = speedtestrm1.telecomitalia.it
+++++TiscaliITRome
+menu = Tiscali
+title = Telecom>EMEA - Italy>Rome>Tiscali (39178) - ookla-rm.tech.tiscali.it
+host = ookla-rm.tech.tiscali.it
+++++VodafoneITRome
+menu = Vodafone
+title = Telecom>EMEA - Italy>Rome>Vodafone (11842) - speedtestrm1.vodafone.it
+host = speedtestrm1.vodafone.it
+++++WindTreITRome
+menu = WindTre
+title = Telecom>EMEA - Italy>Rome>WindTre (29317) - speedtest1.windtre.it
+host = speedtest1.windtre.it
 
 
 ++EMEAMauritius
@@ -3394,6 +3573,91 @@ title = Telecom>EMEA - Palestine>Ramallah>Paltel (55839) - speedtest-rm.jawwal.p
 host = speedtest-rm.jawwal.ps
 
 
+++EMEAPortugal
+menu = EMEA - Portugal
+title = Telecom>EMEA - Portugal
+
++++Funchal
+menu = Funchal
+title = Telecom>EMEA - Portugal>Funchal
+++++MEOPTFunchal
+menu = MEO
+title = Telecom>EMEA - Portugal>Funchal>MEO (31551) - speedtest-fx1.meo.pt
+host = speedtest-fx1.meo.pt
+++++NOSPTFunchal
+menu = NOS
+title = Telecom>EMEA - Portugal>Funchal>NOS (5874) - speedtest.nosmadeira.com
+host = speedtest.nosmadeira.com
+++++ONITelecomPTFunchal
+menu = ONI Telecom
+title = Telecom>EMEA - Portugal>Funchal>ONI Telecom (48857) - speedmadeira.oni.pt
+host = speedmadeira.oni.pt
+
++++Lisbon
+menu = Lisbon
+title = Telecom>EMEA - Portugal>Lisbon
+++++DIGIPTLisbon
+menu = DIGI
+title = Telecom>EMEA - Portugal>Lisbon>DIGI (60452) - speedtest.digi.pt
+host = speedtest.digi.pt
+++++LigaTPTLisbon
+menu = LigaT
+title = Telecom>EMEA - Portugal>Lisbon>LigaT (54476) - speedtest-ls1.ligat.cloud
+host = speedtest-ls1.ligat.cloud
+++++MEOPTLisbon
+menu = MEO
+title = Telecom>EMEA - Portugal>Lisbon>MEO (31309) - speedtest-pcs1.meo.pt
+host = speedtest-pcs1.meo.pt
+++++NOSPTLisbon
+menu = NOS
+title = Telecom>EMEA - Portugal>Lisbon>NOS (18090) - test.speedtest.net.zon.pt
+host = test.speedtest.net.zon.pt
+++++ONITelecomPTLisbon
+menu = ONI Telecom
+title = Telecom>EMEA - Portugal>Lisbon>ONI Telecom (48096) - speedtest.oni.pt
+host = speedtest.oni.pt
+++++VodafonePTLisbon
+menu = Vodafone
+title = Telecom>EMEA - Portugal>Lisbon>Vodafone (46985) - speedtest-alfr.vodafone.pt
+host = speedtest-alfr.vodafone.pt
+
++++PontaDelgada
+menu = Ponta Delgada
+title = Telecom>EMEA - Portugal>Ponta Delgada
+++++MEOPTPontaDelgada
+menu = MEO
+title = Telecom>EMEA - Portugal>Ponta Delgada>MEO (31543) - speedtest-pd1.meo.pt
+host = speedtest-pd1.meo.pt
+++++NOSPTPontaDelgada
+menu = NOS
+title = Telecom>EMEA - Portugal>Ponta Delgada>NOS (38554) - smiguel.speedtest.nos-acores.pt
+host = smiguel.speedtest.nos-acores.pt
+
++++Portimao
+menu = Portimao
+title = Telecom>EMEA - Portugal>Portimao
+++++MEOPTPortimao
+menu = MEO
+title = Telecom>EMEA - Portugal>Portimao>MEO (73995) - speedtest-ptm1.meo.pt
+host = speedtest-ptm1.meo.pt
+
++++Porto
+menu = Porto
+title = Telecom>EMEA - Portugal>Porto
+++++MEOPTPorto
+menu = MEO
+title = Telecom>EMEA - Portugal>Porto>MEO (30945) - speedtest-ga1.meo.pt
+host = speedtest-ga1.meo.pt
+++++NOSPTPorto
+menu = NOS
+title = Telecom>EMEA - Portugal>Porto>NOS (10363) - porto.speedtest.net.zon.pt
+host = porto.speedtest.net.zon.pt
+++++VodafonePTPorto
+menu = Vodafone
+title = Telecom>EMEA - Portugal>Porto>Vodafone (47363) - speedtest-boav.vodafone.pt
+host = speedtest-boav.vodafone.pt
+
+
 ++EMEAQatar
 menu = EMEA - Qatar
 title = Telecom>EMEA - Qatar
@@ -3516,6 +3780,232 @@ title = Telecom>EMEA - Saudi Arabia>Tabuk>Saudi Telecom Company (24103) - tabuk-
 host = tabuk-speedtest.saudi.net.sa
 
 
+++EMEASouthAfrica
+menu = EMEA - South Africa
+title = Telecom>EMEA - South Africa
+
++++CapeTown
+menu = Cape Town
+title = Telecom>EMEA - South Africa>Cape Town
+++++CellCZACapeTown
+menu = Cell C
+title = Telecom>EMEA - South Africa>Cape Town>Cell C (6003) - speedtest-ctn.cellc.co.za
+host = speedtest-ctn.cellc.co.za
+++++MetroFibreZACapeTown
+menu = MetroFibre
+title = Telecom>EMEA - South Africa>Cape Town>MetroFibre (70855) - cpt-speedtest.metrofibre.co.za
+host = cpt-speedtest.metrofibre.co.za
+++++OpenserveZACapeTown
+menu = Openserve
+title = Telecom>EMEA - South Africa>Cape Town>Openserve (1270) - capetown.spdtst.saix.net
+host = capetown.spdtst.saix.net
+++++RainZACapeTown
+menu = rain
+title = Telecom>EMEA - South Africa>Cape Town>rain (21325) - ctspeed.rain.co.za
+host = ctspeed.rain.co.za
+++++VodacomZACapeTown
+menu = Vodacom
+title = Telecom>EMEA - South Africa>Cape Town>Vodacom (1491) - speedtest.cte.vodacombusiness.co.za
+host = speedtest.cte.vodacombusiness.co.za
+++++VoxTelecomZACapeTown
+menu = Vox Telecom
+title = Telecom>EMEA - South Africa>Cape Town>Vox Telecom (7318) - speedtest-cpt.voxtelecom.co.za
+host = speedtest-cpt.voxtelecom.co.za
+
++++Durban
+menu = Durban
+title = Telecom>EMEA - South Africa>Durban
+++++MetroFibreZADurban
+menu = MetroFibre
+title = Telecom>EMEA - South Africa>Durban>MetroFibre (71423) - kzn-speedtest.metrofibre.co.za
+host = kzn-speedtest.metrofibre.co.za
+++++OpenserveZADurban
+menu = Openserve
+title = Telecom>EMEA - South Africa>Durban>Openserve (1881) - durban.spdtst.saix.net
+host = durban.spdtst.saix.net
+++++VodacomZADurban
+menu = Vodacom
+title = Telecom>EMEA - South Africa>Durban>Vodacom (1285) - speedtest.dne.vodacombusiness.co.za
+host = speedtest.dne.vodacombusiness.co.za
+++++VoxTelecomZADurban
+menu = Vox Telecom
+title = Telecom>EMEA - South Africa>Durban>Vox Telecom (8794) - speedtest-dbn.voxtelecom.co.za
+host = speedtest-dbn.voxtelecom.co.za
+
++++Johannesburg
+menu = Johannesburg
+title = Telecom>EMEA - South Africa>Johannesburg
+++++AngolaCablesZAJohannesburg
+menu = Angola Cables
+title = Telecom>EMEA - South Africa>Johannesburg>Angola Cables (61308) - johannesburg.speedtest.angolacables.co.ao
+host = johannesburg.speedtest.angolacables.co.ao
+++++CellCZAJohannesburg
+menu = Cell C
+title = Telecom>EMEA - South Africa>Johannesburg>Cell C (69703) - speedtestjhb.cellc.co.za
+host = speedtestjhb.cellc.co.za
+++++FrogfootZAJohannesburg
+menu = Frogfoot
+title = Telecom>EMEA - South Africa>Johannesburg>Frogfoot (53758) - jhb-speedtest.frogfoot.com
+host = jhb-speedtest.frogfoot.com
+++++OpenserveZAJohannesburg
+menu = Openserve
+title = Telecom>EMEA - South Africa>Johannesburg>Openserve (48611) - johannesburg.spdtst.saix.net
+host = johannesburg.spdtst.saix.net
+++++RainZAJohannesburg
+menu = rain
+title = Telecom>EMEA - South Africa>Johannesburg>rain (21439) - jhbspeed.rain.co.za
+host = jhbspeed.rain.co.za
+++++SEACOMZAJohannesburg
+menu = SEACOM
+title = Telecom>EMEA - South Africa>Johannesburg>SEACOM (4086) - speedtest.africainx.net
+host = speedtest.africainx.net
+++++VodacomZAJohannesburg
+menu = Vodacom
+title = Telecom>EMEA - South Africa>Johannesburg>Vodacom (1440) - speedtest.mtb.vodacombusiness.co.za
+host = speedtest.mtb.vodacombusiness.co.za
+++++VoxTelecomZAJohannesburg
+menu = Vox Telecom
+title = Telecom>EMEA - South Africa>Johannesburg>Vox Telecom (7254) - speedtest-jhb.voxtelecom.co.za
+host = speedtest-jhb.voxtelecom.co.za
+
++++PortElizabeth
+menu = Port Elizabeth
+title = Telecom>EMEA - South Africa>Port Elizabeth
+++++OpenserveZAPortElizabeth
+menu = Openserve
+title = Telecom>EMEA - South Africa>Port Elizabeth>Openserve (11915) - pe.spdtst.saix.net
+host = pe.spdtst.saix.net
+++++VodacomZAPortElizabeth
+menu = Vodacom
+title = Telecom>EMEA - South Africa>Port Elizabeth>Vodacom (11493) - speedtest.pfr.vodacombusiness.co.za
+host = speedtest.pfr.vodacombusiness.co.za
+
+
+++EMEASpain
+menu = EMEA - Spain
+title = Telecom>EMEA - Spain
+
++++Barcelona
+menu = Barcelona
+title = Telecom>EMEA - Spain>Barcelona
+++++AdamoESBarcelona
+menu = Adamo
+title = Telecom>EMEA - Spain>Barcelona>Adamo (1695) - speedtestbcn.adamo.es
+host = speedtestbcn.adamo.es
+++++DIGIESBarcelona
+menu = DIGI
+title = Telecom>EMEA - Spain>Barcelona>DIGI (51486) - speedtest5.digimobil.es
+host = speedtest5.digimobil.es
+++++MasMovilESBarcelona
+menu = MasMovil
+title = Telecom>EMEA - Spain>Barcelona>MasMovil (21516) - speedtest-bcn.masmovil.com
+host = speedtest-bcn.masmovil.com
+++++OrangeESBarcelona
+menu = Orange
+title = Telecom>EMEA - Spain>Barcelona>Orange (15111) - testvelocidadbar.orange.es
+host = testvelocidadbar.orange.es
+++++VodafoneESBarcelona
+menu = Vodafone
+title = Telecom>EMEA - Spain>Barcelona>Vodafone (14449) - speedtestbarcelona2.vodafone.es
+host = speedtestbarcelona2.vodafone.es
+
++++Bilbao
+menu = Bilbao
+title = Telecom>EMEA - Spain>Bilbao
+++++DIGIESBilbao
+menu = DIGI
+title = Telecom>EMEA - Spain>Bilbao>DIGI (51435) - speedtest4.digimobil.es
+host = speedtest4.digimobil.es
+++++OrangeESBilbao
+menu = Orange
+title = Telecom>EMEA - Spain>Bilbao>Orange (46934) - testvelocidadbil.orange.es
+host = testvelocidadbil.orange.es
+
++++GranCanaria
+menu = Gran Canaria
+title = Telecom>EMEA - Spain>Gran Canaria
+++++DIGIESGranCanaria
+menu = DIGI
+title = Telecom>EMEA - Spain>Gran Canaria>DIGI (74251) - speedtest14.digimobil.es
+host = speedtest14.digimobil.es
+++++VodafoneESGranCanaria
+menu = Vodafone
+title = Telecom>EMEA - Spain>Gran Canaria>Vodafone (14543) - speedtestgrancanaria.vodafone.es
+host = speedtestgrancanaria.vodafone.es
+
++++Madrid
+menu = Madrid
+title = Telecom>EMEA - Spain>Madrid
+++++AdamoESMadrid
+menu = Adamo
+title = Telecom>EMEA - Spain>Madrid>Adamo (1680) - speedtestmad.adamo.es
+host = speedtestmad.adamo.es
+++++DIGIESMadrid
+menu = DIGI
+title = Telecom>EMEA - Spain>Madrid>DIGI (51461) - speedtest1.digimobil.es
+host = speedtest1.digimobil.es
+++++MasMovilESMadrid
+menu = MasMovil
+title = Telecom>EMEA - Spain>Madrid>MasMovil (21378) - speedtest-mad.masmovil.com
+host = speedtest-mad.masmovil.com
+++++OrangeESMadrid
+menu = Orange
+title = Telecom>EMEA - Spain>Madrid>Orange (14979) - testvelocidadmad.orange.es
+host = testvelocidadmad.orange.es
+++++VodafoneESMadrid
+menu = Vodafone
+title = Telecom>EMEA - Spain>Madrid>Vodafone (14539) - speedtestmadrid2.vodafone.es
+host = speedtestmadrid2.vodafone.es
+
++++Palma
+menu = Palma
+title = Telecom>EMEA - Spain>Palma
+++++DIGIESPalma
+menu = DIGI
+title = Telecom>EMEA - Spain>Palma>DIGI (74099) - speedtest13.digimobil.es
+host = speedtest13.digimobil.es
+++++MasMovilESPalma
+menu = MasMovil
+title = Telecom>EMEA - Spain>Palma>MasMovil (30350) - speedtest-ib.masmovil.com
+host = speedtest-ib.masmovil.com
+++++OrangeESPalma
+menu = Orange
+title = Telecom>EMEA - Spain>Palma>Orange (67863) - testvelocidadbal.orange.es
+host = testvelocidadbal.orange.es
+
++++Seville
+menu = Seville
+title = Telecom>EMEA - Spain>Seville
+++++DIGIESSeville
+menu = DIGI
+title = Telecom>EMEA - Spain>Seville>DIGI (68701) - speedtest12.digimobil.es
+host = speedtest12.digimobil.es
+++++MasMovilESSeville
+menu = MasMovil
+title = Telecom>EMEA - Spain>Seville>MasMovil (30481) - speedtest-sev.masmovil.com
+host = speedtest-sev.masmovil.com
+++++OrangeESSeville
+menu = Orange
+title = Telecom>EMEA - Spain>Seville>Orange (46449) - testvelocidadsev.orange.es
+host = testvelocidadsev.orange.es
+
++++Valencia
+menu = Valencia
+title = Telecom>EMEA - Spain>Valencia
+++++DIGIESValencia
+menu = DIGI
+title = Telecom>EMEA - Spain>Valencia>DIGI (50669) - speedtest2.digimobil.es
+host = speedtest2.digimobil.es
+++++MasMovilESValencia
+menu = MasMovil
+title = Telecom>EMEA - Spain>Valencia>MasMovil (6583) - speedtest-val.masmovil.com
+host = speedtest-val.masmovil.com
+++++OrangeESValencia
+menu = Orange
+title = Telecom>EMEA - Spain>Valencia>Orange (46584) - testvelocidadval.orange.es
+host = testvelocidadval.orange.es
+
+
 ++EMEASweden
 menu = EMEA - Sweden
 title = Telecom>EMEA - Sweden
@@ -3545,6 +4035,26 @@ host = se-speedt02.hy.nis.telia.net
 menu = EMEA - Switzerland
 title = Telecom>EMEA - Switzerland
 
++++Basel
+menu = Basel
+title = Telecom>EMEA - Switzerland>Basel
+++++IWBTelekomCHBasel
+menu = IWB Telekom
+title = Telecom>EMEA - Switzerland>Basel>IWB Telekom (48663) - speedtest.iwbtelekom.net
+host = speedtest.iwbtelekom.net
+
++++Geneva
+menu = Geneva
+title = Telecom>EMEA - Switzerland>Geneva
+++++SIGCHGeneva
+menu = SIG
+title = Telecom>EMEA - Switzerland>Geneva>SIG (68506) - speedtest-ng.sig-telecom.net
+host = speedtest-ng.sig-telecom.net
+++++VTXCHGeneva
+menu = VTX
+title = Telecom>EMEA - Switzerland>Geneva>VTX (65487) - speedtest2.vtx.ch
+host = speedtest2.vtx.ch
+
 +++Lausanne
 menu = Lausanne
 title = Telecom>EMEA - Switzerland>Lausanne
@@ -3552,10 +4062,22 @@ title = Telecom>EMEA - Switzerland>Lausanne
 menu = Salt
 title = Telecom>EMEA - Switzerland>Lausanne>Salt (41691) - ookla-cr.salt.ch
 host = ookla-cr.salt.ch
+++++SunriseCHLausanne
+menu = Sunrise
+title = Telecom>EMEA - Switzerland>Lausanne>Sunrise (28045) - plau01speedtst0.sunrise.ch
+host = plau01speedtst0.sunrise.ch
+++++SwisscomCHLausanne
+menu = Swisscom
+title = Telecom>EMEA - Switzerland>Lausanne>Swisscom (16522) - speedtest-ls.wingo.ch
+host = speedtest-ls.wingo.ch
 
 +++Zurich
 menu = Zurich
 title = Telecom>EMEA - Switzerland>Zurich
+++++Init7CHZurich
+menu = Init7
+title = Telecom>EMEA - Switzerland>Zurich>Init7 (70609) - pspeed01zrh17.sys.init7.net
+host = pspeed01zrh17.sys.init7.net
 ++++iWayCHZurich
 menu = iWay
 title = Telecom>EMEA - Switzerland>Zurich>iWay (3188) - speedtest.iway.ch
@@ -3572,6 +4094,14 @@ host = pzur01speedtst02.sunrise.ch
 menu = Swisscom
 title = Telecom>EMEA - Switzerland>Zurich>Swisscom (64000) - roadrunner.wingo.ch
 host = roadrunner.wingo.ch
+++++SWITCHCHZurich
+menu = SWITCH
+title = Telecom>EMEA - Switzerland>Zurich>SWITCH (54457) - speedtest.switch.ch
+host = speedtest.switch.ch
+++++TATACHZurich
+menu = TATA
+title = Telecom>EMEA - Switzerland>Zurich>TATA (73626) - ookla.z3z.as6453.net
+host = ookla.z3z.as6453.net
 
 
 ++EMEATurkey
