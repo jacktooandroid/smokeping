@@ -1872,96 +1872,100 @@ menu = Telstra
 title = Telecom>APAC - China>Hong Kong>Telstra (44340) - hkthspeedtest02.telstraglobal.net
 host = hkthspeedtest02.telstraglobal.net
 
-+++Hualien
++++Taiwan
+menu = Taiwan
+title = Telecom>APAC - China>Taiwan
+
+++++Hualien
 menu = Hualien
-title = Telecom>APAC - China>Hualien
-++++ChiefTelecomTWHualien
+title = Telecom>APAC - China>Taiwan>Hualien
++++++ChiefTelecomTWHualien
 menu = Chief Telecom
-title = Telecom>APAC - China>Hualien>Chief Telecom (4948) - hlv3-1.speedtest.idv.tw
+title = Telecom>APAC - China>Taiwan>Hualien>Chief Telecom (4948) - hlv3-1.speedtest.idv.tw
 host = hlv3-1.speedtest.idv.tw
-++++TaiwanMobileTWHualien
++++++TaiwanMobileTWHualien
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Hualien>Taiwan Mobile (11708) - spthl1.taiwanmobile.com
+title = Telecom>APAC - China>Taiwan>Hualien>Taiwan Mobile (11708) - spthl1.taiwanmobile.com
 host = spthl1.taiwanmobile.com
 
-+++Kaohsiung
+++++Kaohsiung
 menu = Kaohsiung
-title = Telecom>APAC - China>Kaohsiung
-++++ChiefTelecomTWKaohsiung
+title = Telecom>APAC - China>Taiwan>Kaohsiung
++++++ChiefTelecomTWKaohsiung
 menu = Chief Telecom
-title = Telecom>APAC - China>Kaohsiung>Chief Telecom (4941) - khv3-1.speedtest.idv.tw
+title = Telecom>APAC - China>Taiwan>Kaohsiung>Chief Telecom (4941) - khv3-1.speedtest.idv.tw
 host = khv3-1.speedtest.idv.tw
-++++ChunghwaTelecomTWKaohsiung
++++++ChunghwaTelecomTWKaohsiung
 menu = Chunghwa Telecom
-title = Telecom>APAC - China>Kaohsiung>Chunghwa Telecom (18458) - kh1.chtm.hinet.net
+title = Telecom>APAC - China>Taiwan>Kaohsiung>Chunghwa Telecom (18458) - kh1.chtm.hinet.net
 host = kh1.chtm.hinet.net
-++++FarEasToneTWKaohsiung
++++++FarEasToneTWKaohsiung
 menu = FarEasTone
-title = Telecom>APAC - China>Kaohsiung>FarEasTone (17269) - fetkt1.seed.net.tw
+title = Telecom>APAC - China>Taiwan>Kaohsiung>FarEasTone (17269) - fetkt1.seed.net.tw
 host = fetkt1.seed.net.tw
-++++TaiwanMobileTWKaohsiung
++++++TaiwanMobileTWKaohsiung
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Kaohsiung>Taiwan Mobile (11713) - sptkh2.taiwanmobile.com
+title = Telecom>APAC - China>Taiwan>Kaohsiung>Taiwan Mobile (11713) - sptkh2.taiwanmobile.com
 host = sptkh2.taiwanmobile.com
 
-+++Taichung
+++++Taichung
 menu = Taichung
-title = Telecom>APAC - China>Taichung
-++++ChiefTelecomTWTaichung
+title = Telecom>APAC - China>Taiwan>Taichung
++++++ChiefTelecomTWTaichung
 menu = Chief Telecom
-title = Telecom>APAC - China>Taichung>Chief Telecom (4940) - tcv3-1.speedtest.idv.tw
+title = Telecom>APAC - China>Taiwan>Taichung>Chief Telecom (4940) - tcv3-1.speedtest.idv.tw
 host = tcv3-1.speedtest.idv.tw
-++++ChunghwaTelecomTWTaichung
++++++ChunghwaTelecomTWTaichung
 menu = Chunghwa Telecom
-title = Telecom>APAC - China>Taichung>Chunghwa Telecom (18456) - tc1.chtm.hinet.net
+title = Telecom>APAC - China>Taiwan>Taichung>Chunghwa Telecom (18456) - tc1.chtm.hinet.net
 host = tc1.chtm.hinet.net
-++++FarEasToneTWTaichung
++++++FarEasToneTWTaichung
 menu = FarEasTone
-title = Telecom>APAC - China>Taichung>FarEasTone (40727) - seednet-tc1.seed.net.tw
+title = Telecom>APAC - China>Taiwan>Taichung>FarEasTone (40727) - seednet-tc1.seed.net.tw
 host = seednet-tc1.seed.net.tw
-++++TaiwanMobileTWTaichung
++++++TaiwanMobileTWTaichung
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Taichung>Taiwan Mobile (11707) - spttc2.taiwanmobile.com
+title = Telecom>APAC - China>Taiwan>Taichung>Taiwan Mobile (11707) - spttc2.taiwanmobile.com
 host = spttc2.taiwanmobile.com
 
-+++Tainan
+++++Tainan
 menu = Tainan
-title = Telecom>APAC - China>Tainan
-++++ChiefTelecomTWTainan
+title = Telecom>APAC - China>Taiwan>Tainan
++++++ChiefTelecomTWTainan
 menu = Chief Telecom
-title = Telecom>APAC - China>Tainan>Chief Telecom (4413) - tnv3-1.speedtest.idv.tw
+title = Telecom>APAC - China>Taiwan>Tainan>Chief Telecom (4413) - tnv3-1.speedtest.idv.tw
 host = tnv3-1.speedtest.idv.tw
-++++ChunghwaTelecomTWTainan
++++++ChunghwaTelecomTWTainan
 menu = Chunghwa Telecom
-title = Telecom>APAC - China>Tainan>Chunghwa Telecom (18607) - tn1.chtm.hinet.net
+title = Telecom>APAC - China>Taiwan>Tainan>Chunghwa Telecom (18607) - tn1.chtm.hinet.net
 host = tn1.chtm.hinet.net
-++++FarEasToneTWTainan
++++++FarEasToneTWTainan
 menu = FarEasTone
-title = Telecom>APAC - China>Tainan>FarEasTone (40728) - seednet-tn1.seed.net.tw
+title = Telecom>APAC - China>Taiwan>Tainan>FarEasTone (40728) - seednet-tn1.seed.net.tw
 host = seednet-tn1.seed.net.tw
-++++TaiwanMobileTWTainan
++++++TaiwanMobileTWTainan
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Tainan>Taiwan Mobile (11711) - spttn2.taiwanmobile.com
+title = Telecom>APAC - China>Taiwan>Tainan>Taiwan Mobile (11711) - spttn2.taiwanmobile.com
 host = spttn2.taiwanmobile.com
 
-+++Taipei
+++++Taipei
 menu = Taipei
-title = Telecom>APAC - China>Taipei
-++++ChiefTelecomTWTaipei
+title = Telecom>APAC - China>Taiwan>Taipei
++++++ChiefTelecomTWTaipei
 menu = Chief Telecom
-title = Telecom>APAC - China>Taipei>Chief Telecom (3967) - tpv3-1.speedtest.idv.tw
+title = Telecom>APAC - China>Taiwan>Taipei>Chief Telecom (3967) - tpv3-1.speedtest.idv.tw
 host = tpv3-1.speedtest.idv.tw
-++++ChunghwaTelecomTWTaipei
++++++ChunghwaTelecomTWTaipei
 menu = Chunghwa Telecom
-title = Telecom>APAC - China>Taipei>Chunghwa Telecom (18445) - tp1.chtm.hinet.net
+title = Telecom>APAC - China>Taiwan>Taipei>Chunghwa Telecom (18445) - tp1.chtm.hinet.net
 host = tp1.chtm.hinet.net
-++++FarEasToneTWTaipei
++++++FarEasToneTWTaipei
 menu = FarEasTone
-title = Telecom>APAC - China>Taipei>FarEasTone (2327) - spt1.seed.net.tw
+title = Telecom>APAC - China>Taiwan>Taipei>FarEasTone (2327) - spt1.seed.net.tw
 host = spt1.seed.net.tw
-++++TaiwanMobileTWTaipei
++++++TaiwanMobileTWTaipei
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Taipei>Taiwan Mobile (11703) - spttp1.taiwanmobile.com
+title = Telecom>APAC - China>Taiwan>Taipei>Taiwan Mobile (11703) - spttp1.taiwanmobile.com
 host = spttp1.taiwanmobile.com
 
 
