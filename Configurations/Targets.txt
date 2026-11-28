@@ -4165,17 +4165,61 @@ host = brnv01.hizinitestet.com
 menu = EMEA - Ukraine
 title = Telecom>EMEA - Ukraine
 
++++Dnipro
+menu = Dnipro
+title = Telecom>EMEA - Ukraine>Dnipro
+++++KyivstarUADnipro
+menu = Kyivstar
+title = Telecom>EMEA - Ukraine>Dnipro>Kyivstar (29554) - srv01-okl-dne.kyivstar.ua
+host = srv01-okl-dne.kyivstar.ua
+++++TriolanUADnipro
+menu = Triolan
+title = Telecom>EMEA - Ukraine>Dnipro>Triolan (6181) - dnepr.speedtest.triolan.com.ua
+host = dnepr.speedtest.triolan.com.ua
+++++VodafoneUADnipro
+menu = Vodafone
+title = Telecom>EMEA - Ukraine>Dnipro>Vodafone (73258) - dniprospeedtest.vodafone.ua
+host = dniprospeedtest.vodafone.ua
+
++++Kharkiv
+menu = Kharkiv
+title = Telecom>EMEA - Ukraine>Kharkiv
+++++MaxnetUAKharkiv
+menu = Maxnet
+title = Telecom>EMEA - Ukraine>Kharkiv>Maxnet (20285) - speedtest.maxnet.ua
+host = speedtest.maxnet.ua
+++++TriolanUAKharkiv
+menu = Triolan
+title = Telecom>EMEA - Ukraine>Kharkiv>Triolan (51700) - kharkiv.speedtest.triolan.com.ua
+host = kharkiv.speedtest.triolan.com.ua
+
 +++Kyiv
 menu = Kyiv
 title = Telecom>EMEA - Ukraine>Kyiv
+++++DatagroupUAKyiv
+menu = Datagroup
+title = Telecom>EMEA - Ukraine>Kyiv>Datagroup (29112) - speedtest.datagroup.ua
+host = speedtest.datagroup.ua
 ++++KyivstarUAKyiv
 menu = Kyivstar
 title = Telecom>EMEA - Ukraine>Kyiv>Kyivstar (30813) - srv01-okl-kv.kyivstar.ua
 host = srv01-okl-kv.kyivstar.ua
+++++LanetUAKyiv
+menu = Lanet
+title = Telecom>EMEA - Ukraine>Kyiv>Lanet (30300) - speedtest.lanet.network
+host = speedtest.lanet.network
+++++RETNUAKyiv
+menu = RETN
+title = Telecom>EMEA - Ukraine>Kyiv>RETN (31125) - speedtest-kiv.retn.net
+host = speedtest-kiv.retn.net
 ++++VodafoneUAKyiv
 menu = Vodafone
 title = Telecom>EMEA - Ukraine>Kyiv>Vodafone (16747) - speedtest.vodafone.ua
 host = speedtest.vodafone.ua
+++++VoliaUAKyiv
+menu = Volia
+title = Telecom>EMEA - Ukraine>Kyiv>Volia (2518) - speedtest.volia.com
+host = speedtest.volia.com
 
 +++Lviv
 menu = Lviv
@@ -4184,6 +4228,34 @@ title = Telecom>EMEA - Ukraine>Lviv
 menu = Kyivstar
 title = Telecom>EMEA - Ukraine>Lviv>Kyivstar (29259) - srv01-okl-lvv.kyivstar.ua
 host = srv01-okl-lvv.kyivstar.ua
+++++LifecellUALviv
+menu = lifecell
+title = Telecom>EMEA - Ukraine>Lviv>lifecell (70738) - speedtest02.lifecell.com.ua
+host = speedtest02.lifecell.com.ua
+++++UARNetUALviv
+menu = UARNet
+title = Telecom>EMEA - Ukraine>Lviv>UARNet (14887) - speedtest.uar.net
+host = speedtest.uar.net
+++++VodafoneUALviv
+menu = Vodafone
+title = Telecom>EMEA - Ukraine>Lviv>Vodafone (69860) - lvivspeedtest.vodafone.ua
+host = lvivspeedtest.vodafone.ua
+++++VoliaUALviv
+menu = Volia
+title = Telecom>EMEA - Ukraine>Lviv>Volia (71880) - speedtest.lvv.volia.net
+host = speedtest.lvv.volia.net
+
++++Odesa
+menu = Odesa
+title = Telecom>EMEA - Ukraine>Odesa
+++++TeNeTUAOdesa
+menu = TeNeT
+title = Telecom>EMEA - Ukraine>Odesa>TeNeT (4746) - speedtest.tenet.ua
+host = speedtest.tenet.ua
+++++VodafoneUAOdesa
+menu = Vodafone
+title = Telecom>EMEA - Ukraine>Odesa>Vodafone (70986) - odesaspeedtest.vodafone.ua
+host = odesaspeedtest.vodafone.ua
 
 
 ++EMEAUnitedArabEmirates
