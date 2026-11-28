@@ -677,18 +677,90 @@ host = clgqaspd01.srvr.bell.ca
 menu = Rogers
 title = Telecom>AMER - Canada>Calgary>Rogers (46407) - stcalgarywireless.rogers.com
 host = stcalgarywireless.rogers.com
+++++ShawCACalgary
+menu = Shaw
+title = Telecom>AMER - Canada>Calgary>Shaw (4207) - speedtest.cg.shawcable.net
+host = speedtest.cg.shawcable.net
 ++++TELUSCACalgary
 menu = TELUS
 title = Telecom>AMER - Canada>Calgary>TELUS (4392) - calgary.speedtest.telus.com
 host = calgary.speedtest.telus.com
+++++XploreCACalgary
+menu = Xplore
+title = Telecom>AMER - Canada>Calgary>Xplore (55080) - yyc-speedtest.xplore.ca
+host = yyc-speedtest.xplore.ca
+
++++Edmonton
+menu = Edmonton
+title = Telecom>AMER - Canada>Edmonton
+++++BellCAEdmonton
+menu = Bell
+title = Telecom>AMER - Canada>Edmonton>Bell (15314) - mobilityooklaedmonton.srvr.bell.ca
+host = mobilityooklaedmonton.srvr.bell.ca
+++++CanadianFiberOpticsCAEdmonton
+menu = Canadian Fiber Optics
+title = Telecom>AMER - Canada>Edmonton>Canadian Fiber Optics (60609) - speedtest1.cfoc.tech
+host = speedtest1.cfoc.tech
+++++RogersCAEdmonton
+menu = Rogers
+title = Telecom>AMER - Canada>Edmonton>Rogers (46411) - stedmontonwireless.rogers.com
+host = stedmontonwireless.rogers.com
+++++ShawCAEdmonton
+menu = Shaw
+title = Telecom>AMER - Canada>Edmonton>Shaw (4242) - speedtest.ed.shawcable.net
+host = speedtest.ed.shawcable.net
+
++++Halifax
+menu = Halifax
+title = Telecom>AMER - Canada>Halifax
+++++BellCAHalifax
+menu = Bell
+title = Telecom>AMER - Canada>Halifax>Bell (3907) - speedtest-ns.bellaliant.net
+host = speedtest-ns.bellaliant.net
+++++EastlinkCAHalifax
+menu = Eastlink
+title = Telecom>AMER - Canada>Halifax>Eastlink (11583) - speedtest-east.eastlink.ca
+host = speedtest-east.eastlink.ca
+++++RogersCAHalifax
+menu = Rogers
+title = Telecom>AMER - Canada>Halifax>Rogers (46417) - sthalifaxwireless.rogers.com
+host = sthalifaxwireless.rogers.com
+++++TekSavvyCAHalifax
+menu = TekSavvy
+title = Telecom>AMER - Canada>Halifax>TekSavvy (74087) - speedtest-hal1.teksavvy.com
+host = speedtest-hal1.teksavvy.com
+++++TELUSCAHalifax
+menu = TELUS
+title = Telecom>AMER - Canada>Halifax>TELUS (19200) - halifax.speedtest.telus.com
+host = halifax.speedtest.telus.com
 
 +++Montreal
 menu = Montreal
 title = Telecom>AMER - Canada>Montreal
+++++BeanfieldCAMontreal
+menu = Beanfield
+title = Telecom>AMER - Canada>Montreal>Beanfield (16045) - speedtest-mtl.beanfield.com
+host = speedtest-mtl.beanfield.com
 ++++BellCAMontreal
 menu = Bell
 title = Telecom>AMER - Canada>Montreal>Bell (58956) - wirelinespeedtestmontreal.srvr.bell.ca
 host = wirelinespeedtestmontreal.srvr.bell.ca
+++++EBOXCAMontreal
+menu = EBOX
+title = Telecom>AMER - Canada>Montreal>EBOX (1993) - speedtest.ebox.ca
+host = speedtest.ebox.ca
+++++FibrenoireCAMontreal
+menu = Fibrenoire
+title = Telecom>AMER - Canada>Montreal>Fibrenoire (911) - srv12.mtlcx03.fibrenoire.ca
+host = srv12.mtlcx03.fibrenoire.ca
+++++RogersCAMontreal
+menu = Rogers
+title = Telecom>AMER - Canada>Montreal>Rogers (46416) - stmontrealwireless.rogers.com
+host = stmontrealwireless.rogers.com
+++++TATACAMontreal
+menu = TATA
+title = Telecom>AMER - Canada>Montreal>TATA (73620) - ookla.mtt.as6453.net
+host = ookla.mtt.as6453.net
 ++++TELUSCAMontreal
 menu = TELUS
 title = Telecom>AMER - Canada>Montreal>TELUS (4393) - montreal.speedtest.telus.com
@@ -697,14 +769,42 @@ host = montreal.speedtest.telus.com
 +++Ottawa
 menu = Ottawa
 title = Telecom>AMER - Canada>Ottawa
+++++BellCAOttawa
+menu = Bell
+title = Telecom>AMER - Canada>Ottawa>Bell (54836) - wirelinespeedtestottawa.srvr.bell.ca
+host = wirelinespeedtestottawa.srvr.bell.ca
+++++HibooNetworksCAOttawa
+menu = Hiboo Networks
+title = Telecom>AMER - Canada>Ottawa>Hiboo Networks (68258) - speedtest.hiboonetworks.com
+host = speedtest.hiboonetworks.com
 ++++RogersCAOttawa
 menu = Rogers
 title = Telecom>AMER - Canada>Ottawa>Rogers (46151) - stottawa.rogers.com
 host = stottawa.rogers.com
 
++++Regina
+menu = Regina
+title = Telecom>AMER - Canada>Regina
+++++AccessCommunicationsCARegina
+menu = Access Communications
+title = Telecom>AMER - Canada>Regina>Access Communications (20283) - speedtest.myaccess.ca
+host = speedtest.myaccess.ca
+++++BellCARegina
+menu = Bell
+title = Telecom>AMER - Canada>Regina>Bell (52400) - mobilityooklaregina.srvr.bell.ca
+host = mobilityooklaregina.srvr.bell.ca
+++++SaskTelCARegina
+menu = SaskTel
+title = Telecom>AMER - Canada>Regina>SaskTel (4198) - speedtesthost.sasknet.sk.ca
+host = speedtesthost.sasknet.sk.ca
+
 +++Toronto
 menu = Toronto
 title = Telecom>AMER - Canada>Toronto
+++++BeanfieldCAToronto
+menu = Beanfield
+title = Telecom>AMER - Canada>Toronto>Beanfield (64882) - speedtest-tor.beanfield.com
+host = speedtest-tor.beanfield.com
 ++++BellCAToronto
 menu = Bell
 title = Telecom>AMER - Canada>Toronto>Bell (16753) - tor11speedtest01.srvr.bell.ca
@@ -713,14 +813,30 @@ host = tor11speedtest01.srvr.bell.ca
 menu = Rogers
 title = Telecom>AMER - Canada>Toronto>Rogers (46143) - sttoronto.rogers.com
 host = sttoronto.rogers.com
+++++TekSavvyCAToronto
+menu = TekSavvy
+title = Telecom>AMER - Canada>Toronto>TekSavvy (32632) - speedtest2-tor.teksavvy.com
+host = speedtest2-tor.teksavvy.com
+++++telMAXCAToronto
+menu = telMAX
+title = Telecom>AMER - Canada>Toronto>telMAX (74035) - speed.toronto.telmax.ca
+host = speed.toronto.telmax.ca
 ++++TELUSCAToronto
 menu = TELUS
 title = Telecom>AMER - Canada>Toronto>TELUS (3575) - toronto.speedtest.telus.com
 host = toronto.speedtest.telus.com
+++++XploreCAToronto
+menu = Xplore
+title = Telecom>AMER - Canada>Toronto>Xplore (53159) - yyz-speedtest.xplore.ca
+host = yyz-speedtest.xplore.ca
 
 +++Vancouver
 menu = Vancouver
 title = Telecom>AMER - Canada>Vancouver
+++++BeanfieldCAVancouver
+menu = Beanfield
+title = Telecom>AMER - Canada>Vancouver>Beanfield (67411) - speedtest-van.beanfield.com
+host = speedtest-van.beanfield.com
 ++++BellCAVancouver
 menu = Bell
 title = Telecom>AMER - Canada>Vancouver>Bell (17402) - vancnspd01.srvr.bell.ca
@@ -729,6 +845,10 @@ host = vancnspd01.srvr.bell.ca
 menu = Rogers
 title = Telecom>AMER - Canada>Vancouver>Rogers (46406) - stvancouverwireless.rogers.com
 host = stvancouverwireless.rogers.com
+++++ShawCAVancouver
+menu = Shaw
+title = Telecom>AMER - Canada>Vancouver>Shaw (4243) - speedtest.vc.shawcable.net
+host = speedtest.vc.shawcable.net
 ++++TELUSCAVancouver
 menu = TELUS
 title = Telecom>AMER - Canada>Vancouver>TELUS (3049) - vancouver.speedtest.telus.com
@@ -741,6 +861,14 @@ title = Telecom>AMER - Canada>Winnipeg
 menu = Bell
 title = Telecom>AMER - Canada>Winnipeg>Bell (25266) - wnpcfspd02.srvr.bell.ca
 host = wnpcfspd02.srvr.bell.ca
+++++BellMTSCAWinnipeg
+menu = Bell MTS
+title = Telecom>AMER - Canada>Winnipeg>Bell MTS (60418) - wirelinespeedtestwinnipeg02.srvr.bell.ca
+host = wirelinespeedtestwinnipeg02.srvr.bell.ca
+++++RogersCAWinnipeg
+menu = Rogers
+title = Telecom>AMER - Canada>Winnipeg>Rogers (46409) - stwinnipegwireless.rogers.com
+host = stwinnipegwireless.rogers.com
 ++++ShawCAWinnipeg
 menu = Shaw
 title = Telecom>AMER - Canada>Winnipeg>Shaw (4244) - speedtest.wp.shawcable.net
@@ -775,18 +903,70 @@ title = Telecom>AMER - Mexico>Ciudad Juarez
 menu = izzi
 title = Telecom>AMER - Mexico>Ciudad Juarez>izzi (12533) - speedtest.juarez.izzi.mx
 host = speedtest.juarez.izzi.mx
+++++MegacableMXCiudadJuarez
+menu = Megacable
+title = Telecom>AMER - Mexico>Ciudad Juarez>Megacable (58237) - speedtest.juarez.megared.net.mx
+host = speedtest.juarez.megared.net.mx
+++++TelmexMXCiudadJuarez
+menu = Telmex
+title = Telecom>AMER - Mexico>Ciudad Juarez>Telmex (3355) - medidor-chi-copernico-1.uninet.net.mx
+host = medidor-chi-copernico-1.uninet.net.mx
+++++TotalplayMXCiudadJuarez
+menu = Totalplay
+title = Telecom>AMER - Mexico>Ciudad Juarez>Totalplay (16214) - juarez.speedtest.totalplay.com.mx
+host = juarez.speedtest.totalplay.com.mx
 
 +++Guadalajara
 menu = Guadalajara
 title = Telecom>AMER - Mexico>Guadalajara
+++++ATTMXGuadalajara
+menu = AT&T
+title = Telecom>AMER - Mexico>Guadalajara>AT&T (7945) - speed1.gdl.attmex.mx
+host = speed1.gdl.attmex.mx
+++++izziMXGuadalajara
+menu = izzi
+title = Telecom>AMER - Mexico>Guadalajara>izzi (12760) - speedtest.zapopan.izzi.mx
+host = speedtest.zapopan.izzi.mx
+++++MegacableMXGuadalajara
+menu = Megacable
+title = Telecom>AMER - Mexico>Guadalajara>Megacable (11857) - speedtest.megacable.com.mx
+host = speedtest.megacable.com.mx
 ++++TelmexMXGuadalajara
 menu = Telmex
 title = Telecom>AMER - Mexico>Guadalajara>Telmex (53961) - smvel-jal-bandera-1.uninet.net.mx
 host = smvel-jal-bandera-1.uninet.net.mx
+++++TotalplayMXGuadalajara
+menu = Totalplay
+title = Telecom>AMER - Mexico>Guadalajara>Totalplay (36942) - hostdime.speedtest.totalplay.com.mx
+host = hostdime.speedtest.totalplay.com.mx
+
++++Merida
+menu = Merida
+title = Telecom>AMER - Mexico>Merida
+++++ATTMXMerida
+menu = AT&T
+title = Telecom>AMER - Mexico>Merida>AT&T (8113) - speed1.mer.attmex.mx
+host = speed1.mer.attmex.mx
+++++izziMXMerida
+menu = izzi
+title = Telecom>AMER - Mexico>Merida>izzi (12811) - speedtest.merida.izzi.mx
+host = speedtest.merida.izzi.mx
+++++TelmexMXMerida
+menu = Telmex
+title = Telecom>AMER - Mexico>Merida>Telmex (60501) - smvel-yuc-yaxkin-2.uninet.net.mx
+host = smvel-yuc-yaxkin-2.uninet.net.mx
+++++TotalplayMXMerida
+menu = Totalplay
+title = Telecom>AMER - Mexico>Merida>Totalplay (9176) - merida.speedtest.totalplay.com.mx
+host = merida.speedtest.totalplay.com.mx
 
 +++MexicoCity
 menu = Mexico City
 title = Telecom>AMER - Mexico>Mexico City
+++++AltanRedesMXMexicoCity
+menu = Altan Redes
+title = Telecom>AMER - Mexico>Mexico City>Altan Redes (15346) - speedtest.altanredes.com
+host = speedtest.altanredes.com
 ++++ATTMXMexicoCity
 menu = AT&T
 title = Telecom>AMER - Mexico>Mexico City>AT&T (11550) - speed1.stafemex.attmex.mx
@@ -795,55 +975,251 @@ host = speed1.stafemex.attmex.mx
 menu = izzi
 title = Telecom>AMER - Mexico>Mexico City>izzi (12694) - speedtest.sevilla.izzi.mx
 host = speedtest.sevilla.izzi.mx
+++++MegacableMXMexicoCity
+menu = Megacable
+title = Telecom>AMER - Mexico>Mexico City>Megacable (48522) - speedtest.vjo.megared.net.mx
+host = speedtest.vjo.megared.net.mx
 ++++TelmexMXMexicoCity
 menu = Telmex
 title = Telecom>AMER - Mexico>Mexico City>Telmex (54754) - smvel-mex-roma-1.uninet.net.mx
 host = smvel-mex-roma-1.uninet.net.mx
+++++TotalplayMXMexicoCity
+menu = Totalplay
+title = Telecom>AMER - Mexico>Mexico City>Totalplay (8150) - alboli-speedtest1.totalplay.com.mx
+host = alboli-speedtest1.totalplay.com.mx
+
++++Monterrey
+menu = Monterrey
+title = Telecom>AMER - Mexico>Monterrey
+++++AltanRedesMXMonterrey
+menu = Altan Redes
+title = Telecom>AMER - Mexico>Monterrey>Altan Redes (40892) - speedtest2.altanredes.com
+host = speedtest2.altanredes.com
+++++ATTMXMonterrey
+menu = AT&T
+title = Telecom>AMER - Mexico>Monterrey>AT&T (7946) - speed1.mty.attmex.mx
+host = speed1.mty.attmex.mx
+++++izziMXMonterrey
+menu = izzi
+title = Telecom>AMER - Mexico>Monterrey>izzi (54565) - speedtest.monterreyhfc.izzi.mx
+host = speedtest.monterreyhfc.izzi.mx
+++++MegacableMXMonterrey
+menu = Megacable
+title = Telecom>AMER - Mexico>Monterrey>Megacable (46842) - speedtest.mty.megared.net.mx
+host = speedtest.mty.megared.net.mx
+++++TelmexMXMonterrey
+menu = Telmex
+title = Telecom>AMER - Mexico>Monterrey>Telmex (55275) - smvel-nvl-anahuac-13.uninet.net.mx
+host = smvel-nvl-anahuac-13.uninet.net.mx
+++++TotalplayMXMonterrey
+menu = Totalplay
+title = Telecom>AMER - Mexico>Monterrey>Totalplay (50631) - monterrey.speedtest.totalplay.com.mx
+host = monterrey.speedtest.totalplay.com.mx
 
 +++Tijuana
 menu = Tijuana
 title = Telecom>AMER - Mexico>Tijuana
+++++ATTMXTijuana
+menu = AT&T
+title = Telecom>AMER - Mexico>Tijuana>AT&T (7953) - speed1.tij.attmex.mx
+host = speed1.tij.attmex.mx
+++++izziMXTijuana
+menu = izzi
+title = Telecom>AMER - Mexico>Tijuana>izzi (12882) - speedtest.tijuana.izzi.mx
+host = speedtest.tijuana.izzi.mx
 ++++TelmexMXTijuana
 menu = Telmex
 title = Telecom>AMER - Mexico>Tijuana>Telmex (61105) - smvel-bcn-piopico-2.uninet.net.mx
 host = smvel-bcn-piopico-2.uninet.net.mx
+++++TotalplayMXTijuana
+menu = Totalplay
+title = Telecom>AMER - Mexico>Tijuana>Totalplay (3955) - tijuana.speedtest.totalplay.com.mx
+host = tijuana.speedtest.totalplay.com.mx
 
 
 ++AMERUnitedStates
 menu = AMER - United States
 title = Telecom>AMER - United States
 
++++Anchorage
+menu = Anchorage
+title = Telecom>AMER - United States>Anchorage
+++++AlaskaCommunicationsUSAnchorage
+menu = Alaska Communications
+title = Telecom>AMER - United States>Anchorage>Alaska Communications (980) - speedtest0200.nwc.acsalaska.net
+host = speedtest0200.nwc.acsalaska.net
+++++GCIUSAnchorage
+menu = GCI
+title = Telecom>AMER - United States>Anchorage>GCI (32943) - er.speedtest.gci.net
+host = er.speedtest.gci.net
+
 +++Chicago
 menu = Chicago
 title = Telecom>AMER - United States>Chicago
+++++ComcastUSChicago
+menu = Comcast
+title = Telecom>AMER - United States>Chicago>Comcast (1776) - stosat-chic-01.sys.comcast.net
+host = stosat-chic-01.sys.comcast.net
+++++EZEEFiberUSChicago
+menu = EZEE Fiber
+title = Telecom>AMER - United States>Chicago>EZEE Fiber (71947) - sp-chi-01.ezeefiber.net
+host = sp-chi-01.ezeefiber.net
 ++++FrontierUSChicago
 menu = Frontier
 title = Telecom>AMER - United States>Chicago>Frontier (14228) - chicago.il.speedtest.frontier.com
 host = chicago.il.speedtest.frontier.com
+++++TATAUSChicago
+menu = TATA
+title = Telecom>AMER - United States>Chicago>TATA (73612) - ookla.ct8.as6453.net
+host = ookla.ct8.as6453.net
 ++++WindstreamUSChicago
 menu = Uniti
 title = Telecom>AMER - United States>Chicago>Uniti (17384) - chicago02.speedtest.windstream.net
 host = chicago02.speedtest.windstream.net
+++++ZentroUSChicago
+menu = Zentro
+title = Telecom>AMER - United States>Chicago>Zentro (57773) - speedtest.zentrointernet.com
+host = speedtest.zentrointernet.com
+
++++Dallas
+menu = Dallas
+title = Telecom>AMER - United States>Dallas
+++++ATTUSDallas
+menu = AT&T
+title = Telecom>AMER - United States>Dallas>AT&T (69099) - dlstxook.speedtest.sbcglobal.net
+host = dlstxook.speedtest.sbcglobal.net
+++++FrontierUSDallas
+menu = Frontier
+title = Telecom>AMER - United States>Dallas>Frontier (14238) - dallas.tx.speedtest.frontier.com
+host = dallas.tx.speedtest.frontier.com
+++++MetronetUSDallas
+menu = Metronet
+title = Telecom>AMER - United States>Dallas>Metronet (1272) - speedtest.dllstx97.metronetinc.com
+host = speedtest.dllstx97.metronetinc.com
+++++SparklightUSDallas
+menu = Sparklight
+title = Telecom>AMER - United States>Dallas>Sparklight (8706) - dallas1.cabospeed.com
+host = dallas1.cabospeed.com
+++++SpectrumUSDallas
+menu = Spectrum
+title = Telecom>AMER - United States>Dallas>Spectrum (2409) - ftwotx-speedtest-ookla-01.st.charter.com
+host = ftwotx-speedtest-ookla-01.st.charter.com
+++++TATAUSDallas
+menu = TATA
+title = Telecom>AMER - United States>Dallas>TATA (73613) - ookla.dt8.as6453.net
+host = ookla.dt8.as6453.net
+++++UnitiUSDallas
+menu = Uniti
+title = Telecom>AMER - United States>Dallas>Uniti (17386) - dallas02.speedtest.windstream.net
+host = dallas02.speedtest.windstream.net
+
++++Guam
+menu = Guam
+title = Telecom>AMER - United States>Guam
+++++DocomoPacificGUGuam
+menu = Docomo Pacific
+title = Telecom>AMER - United States>Guam>Docomo Pacific (64316) - accelerate.guam.net
+host = accelerate.guam.net
+++++GTAGUGuam
+menu = GTA
+title = Telecom>AMER - United States>Guam>GTA (3803) - speedtest1.teleguam.net
+host = speedtest1.teleguam.net
+++++ITEGUGuam
+menu = IT&E
+title = Telecom>AMER - United States>Guam>IT&E (7377) - sp1.guam.ite.net
+host = sp1.guam.ite.net
+
++++Honolulu
+menu = Honolulu
+title = Telecom>AMER - United States>Honolulu
+++++HawaiianTelcomUSHonolulu
+menu = Hawaiian Telcom
+title = Telecom>AMER - United States>Honolulu>Hawaiian Telcom (34623) - htspeed3.hawaiiantel.net
+host = htspeed3.hawaiiantel.net
+++++SpectrumUSHonolulu
+menu = Spectrum
+title = Telecom>AMER - United States>Honolulu>Spectrum (58345) - milnhi-speedtest-ookla-01.st.charter.com
+host = milnhi-speedtest-ookla-01.st.charter.com
 
 +++LosAngeles
 menu = Los Angeles
 title = Telecom>AMER - United States>Los Angeles
+++++DocomoPacificUSLosAngeles
+menu = Docomo Pacific
+title = Telecom>AMER - United States>Los Angeles>Docomo Pacific (72957) - dpac-la.guam.net
+host = dpac-la.guam.net
 ++++FrontierUSLosAngeles
 menu = Frontier
 title = Telecom>AMER - United States>Los Angeles>Frontier (14236) - losangeles.ca.speedtest.frontier.com
 host = losangeles.ca.speedtest.frontier.com
+++++RaceCommunicationsUSLosAngeles
+menu = Race Communications
+title = Telecom>AMER - United States>Los Angeles>Race Communications (69322) - speedapi.race.com
+host = speedapi.race.com
+++++SpectrumUSLosAngeles
+menu = Spectrum
+title = Telecom>AMER - United States>Los Angeles>Spectrum (57682) - lsanca-speedtest-ookla-02.st.charter.com
+host = lsanca-speedtest-ookla-02.st.charter.com
+++++StarryUSLosAngeles
+menu = Starry
+title = Telecom>AMER - United States>Los Angeles>Starry (18229) - speedtest-server-lax.starry.com
+host = speedtest-server-lax.starry.com
 ++++WindstreamUSLosAngeles
 menu = Uniti
 title = Telecom>AMER - United States>Los Angeles>Uniti (18401) - la02.speedtest.windstream.net
 host = la02.speedtest.windstream.net
 
++++Miami
+menu = Miami
+title = Telecom>AMER - United States>Miami
+++++BlueStreamFiberUSMiami
+menu = Blue Stream Fiber
+title = Telecom>AMER - United States>Miami>Blue Stream Fiber (57176) - speedtest03.bluestreamfiber.net
+host = speedtest03.bluestreamfiber.net
+++++ComcastUSMiami
+menu = Comcast
+title = Telecom>AMER - United States>Miami>Comcast (72487) - qoeookla-mimi-01.sys.comcast.net
+host = qoeookla-mimi-01.sys.comcast.net
+++++FrontierUSMiami
+menu = Frontier
+title = Telecom>AMER - United States>Miami>Frontier (14237) - miami.fl.speedtest.frontier.com
+host = miami.fl.speedtest.frontier.com
+++++HotwireFisionUSMiami
+menu = Hotwire Fision
+title = Telecom>AMER - United States>Miami>Hotwire Fision (4848) - speedtestmia.gethotwired.com
+host = speedtestmia.gethotwired.com
+++++TATAUSMiami
+menu = TATA
+title = Telecom>AMER - United States>Miami>TATA (73619) - ookla.mln.as6453.net
+host = ookla.mln.as6453.net
+++++TelxiusUSMiami
+menu = Telxius
+title = Telecom>AMER - United States>Miami>Telxius (69408) - speedtestmiabr.telxius.com
+host = speedtestmiabr.telxius.com
+
 +++NewYork
 menu = New York
 title = Telecom>AMER - United States>New York
+++++OptimumUSNewYork
+menu = Optimum
+title = Telecom>AMER - United States>New York>Optimum (30514) - speedgauge2.optonline.net
+host = speedgauge2.optonline.net
+++++PilotFiberUSNewYork
+menu = Pilot Fiber
+title = Telecom>AMER - United States>New York>Pilot Fiber (13098) - speedtest.pilotfiber.com
+host = speedtest.pilotfiber.com
 ++++SpectrumUSNewYork
 menu = Spectrum
 title = Telecom>AMER - United States>New York>Spectrum (16976) - nycny-speedtest-ookla-01.st.charter.com
 host = nycny-speedtest-ookla-01.st.charter.com
+++++StarryUSNewYork
+menu = Starry
+title = Telecom>AMER - United States>New York>Starry (21016) - speedtest-server-nyc.starry.com
+host = speedtest-server-nyc.starry.com
+++++TATAUSNewYork
+menu = TATA
+title = Telecom>AMER - United States>New York>TATA (73610) - ookla.n0v.as6453.net
+host = ookla.n0v.as6453.net
 ++++WindstreamUSNewYork
 menu = Uniti
 title = Telecom>AMER - United States>New York>Uniti (28032) - newyork02.speedtest.windstream.net
@@ -852,6 +1228,18 @@ host = newyork02.speedtest.windstream.net
 +++SanFrancisco
 menu = San Francisco
 title = Telecom>AMER - United States>San Francisco
+++++ComcastUSSanFrancisco
+menu = Comcast
+title = Telecom>AMER - United States>San Francisco>Comcast (1783) - stosat-scla-01.sys.comcast.net
+host = stosat-scla-01.sys.comcast.net
+++++SonicUSSanFrancisco
+menu = Sonic
+title = Telecom>AMER - United States>San Francisco>Sonic (17846) - speedtest.sjc.sonic.net
+host = speedtest.sjc.sonic.net
+++++TATAUSSanFrancisco
+menu = TATA
+title = Telecom>AMER - United States>San Francisco>TATA (73609) - ookla.sv1.as6453.net
+host = ookla.sv1.as6453.net
 ++++WiLineUSSanFrancisco
 menu = WiLine
 title = Telecom>AMER - United States>San Francisco>WiLine (17587) - sfosfookla.wiline.com
