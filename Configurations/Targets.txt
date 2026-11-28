@@ -458,17 +458,121 @@ title = Telecom Speedtest Servers
 menu = AMER - Argentina
 title = Telecom>AMER - Argentina
 
++++BahiaBlanca
+menu = Bahia Blanca
+title = Telecom>AMER - Argentina>Bahia Blanca
+++++MovistarARBahiaBlanca
+menu = Movistar
+title = Telecom>AMER - Argentina>Bahia Blanca>Movistar (70518) - medidor-de-velocidad-bhb01.movistar.com.ar
+host = medidor-de-velocidad-bhb01.movistar.com.ar
+
 +++BuenosAires
 menu = Buenos Aires
 title = Telecom>AMER - Argentina>Buenos Aires
+++++CirionARBuenosAires
+menu = Cirion
+title = Telecom>AMER - Argentina>Buenos Aires>Cirion (55029) - buenosaires.speedtest.ciriontechnologies.com
+host = buenosaires.speedtest.ciriontechnologies.com
 ++++ClaroARBuenosAires
 menu = Claro
 title = Telecom>AMER - Argentina>Buenos Aires>Claro (5181) - speedtest.claro.com.ar
 host = speedtest.claro.com.ar
+++++IplanARBuenosAires
+menu = Iplan
+title = Telecom>AMER - Argentina>Buenos Aires>Iplan (13964) - speedtest.iplan.com.ar
+host = speedtest.iplan.com.ar
 ++++MovistarARBuenosAires
 menu = Movistar
-title = Telecom>AMER - Argentina>Buenos Aires>Movistar (6825) - speedtest1.gics.telefonica.com.ar
-host = speedtest1.gics.telefonica.com.ar
+title = Telecom>AMER - Argentina>Buenos Aires>Movistar (46200) - medidor-de-velocidad.movistar.com.ar
+host = medidor-de-velocidad.movistar.com.ar
+++++PersonalARBuenosAires
+menu = Personal
+title = Telecom>AMER - Argentina>Buenos Aires>Personal (54503) - st-cabasur.cablevisionfibertel.com.ar
+host = st-cabasur.cablevisionfibertel.com.ar
+++++TelecentroARBuenosAires
+menu = Telecentro
+title = Telecom>AMER - Argentina>Buenos Aires>Telecentro (900) - velocidad.telecentro.net.ar
+host = velocidad.telecentro.net.ar
+++++UfinetARBuenosAires
+menu = Ufinet
+title = Telecom>AMER - Argentina>Buenos Aires>Ufinet (75737) - speedtest.ufinet.com.ar
+host = speedtest.ufinet.com.ar
+
++++Cordoba
+menu = Cordoba
+title = Telecom>AMER - Argentina>Cordoba
+++++ClaroARCordoba
+menu = Claro
+title = Telecom>AMER - Argentina>Cordoba>Claro (58966) - speedtestcba.claro.com.ar
+host = speedtestcba.claro.com.ar
+++++EPECARCordoba
+menu = EPEC
+title = Telecom>AMER - Argentina>Cordoba>EPEC (74948) - speedtest.epectelco.com.ar
+host = speedtest.epectelco.com.ar
+++++PersonalARCordoba
+menu = Personal
+title = Telecom>AMER - Argentina>Cordoba>Personal (58819) - st-cordoba-coe1.cablevisionfibertel.com.ar
+host = st-cordoba-coe1.cablevisionfibertel.com.ar
+
++++Mendoza
+menu = Mendoza
+title = Telecom>AMER - Argentina>Mendoza
+++++MDZInternetARMendoza
+menu = MDZ Internet
+title = Telecom>AMER - Argentina>Mendoza>MDZ Internet (45193) - cloud.mendozainternet.com.ar
+host = cloud.mendozainternet.com.ar
+++++MovistarARMendoza
+menu = Movistar
+title = Telecom>AMER - Argentina>Mendoza>Movistar (70517) - medidor-de-velocidad-gpz01.movistar.com.ar
+host = medidor-de-velocidad-gpz01.movistar.com.ar
+
++++Neuquen
+menu = Neuquen
+title = Telecom>AMER - Argentina>Neuquen
+++++FibroNetARNeuquen
+menu = FibroNet
+title = Telecom>AMER - Argentina>Neuquen>FibroNet (61700) - speedtest.fibronet.net.ar
+host = speedtest.fibronet.net.ar
+
++++Resistencia
+menu = Resistencia
+title = Telecom>AMER - Argentina>Resistencia
+++++PersonalARResistencia
+menu = Personal
+title = Telecom>AMER - Argentina>Resistencia>Personal (9188) - st-resistencia-ctr1.cablevisionfibertel.com.ar
+host = st-resistencia-ctr1.cablevisionfibertel.com.ar
+
++++Rosario
+menu = Rosario
+title = Telecom>AMER - Argentina>Rosario
+++++PersonalARRosario
+menu = Personal
+title = Telecom>AMER - Argentina>Rosario>Personal (58822) - st-rosario-rce1.cablevisionfibertel.com.ar
+host = st-rosario-rce1.cablevisionfibertel.com.ar
+++++TelecentroARRosario
+menu = Telecentro
+title = Telecom>AMER - Argentina>Rosario>Telecentro (72346) - velocidad-rosario.telecentro.net.ar
+host = velocidad-rosario.telecentro.net.ar
+
++++Tucuman
+menu = Tucuman
+title = Telecom>AMER - Argentina>Tucuman
+++++PersonalARTucuman
+menu = Personal
+title = Telecom>AMER - Argentina>Tucuman>Personal (17538) - st-tucuman-tuc1.cablevisionfibertel.com.ar
+host = st-tucuman-tuc1.cablevisionfibertel.com.ar
+++++TelecentroARTucuman
+menu = Telecentro
+title = Telecom>AMER - Argentina>Tucuman>Telecentro (58432) - velocidad-tucuman.telecentro.net.ar
+host = velocidad-tucuman.telecentro.net.ar
+
++++Ushuaia
+menu = Ushuaia
+title = Telecom>AMER - Argentina>Ushuaia
+++++UshuaiaVisionARUshuaia
+menu = Ushuaia Vision
+title = Telecom>AMER - Argentina>Ushuaia>Ushuaia Vision (26683) - speedtest1.ushuaiavision.com.ar
+host = speedtest1.ushuaiavision.com.ar
 
 
 ++AMERBermuda
@@ -493,24 +597,32 @@ menu = Belem
 title = Telecom>AMER - Brazil>Belem
 ++++ClaroBRBelem
 menu = Claro
-title = Telecom>AMER - Brazil>Belem>Claro (18535) - spd10.claro.com.br
-host = spd10.claro.com.br
+title = Telecom>AMER - Brazil>Belem>Claro (34861) - spd34.claro.com.br
+host = spd34.claro.com.br
 ++++TIMBRBelem
 menu = TIM
 title = Telecom>AMER - Brazil>Belem>TIM (12559) - spetstblm01.timbrasil.com.br
 host = spetstblm01.timbrasil.com.br
+++++VtalBRBelem
+menu = V.tal
+title = Telecom>AMER - Brazil>Belem>V.tal (40398) - speedtestpa.vtal.net.br
+host = speedtestpa.vtal.net.br
 
 +++BeloHorizonte
 menu = Belo Horizonte
 title = Telecom>AMER - Brazil>Belo Horizonte
 ++++ClaroBRBeloHorizonte
 menu = Claro
-title = Telecom>AMER - Brazil>Belo Horizonte>Claro (18127) - spd8.claro.com.br
-host = spd8.claro.com.br
+title = Telecom>AMER - Brazil>Belo Horizonte>Claro (32537) - spd31.claro.com.br
+host = spd31.claro.com.br
 ++++TIMBRBeloHorizonte
 menu = TIM
 title = Telecom>AMER - Brazil>Belo Horizonte>TIM (12564) - spetstbhe01.timbrasil.com.br
 host = spetstbhe01.timbrasil.com.br
+++++VtalBRBeloHorizonte
+menu = V.tal
+title = Telecom>AMER - Brazil>Belo Horizonte>V.tal (38412) - speedtestmg.vtal.net.br
+host = speedtestmg.vtal.net.br
 
 +++Brasilia
 menu = Brasilia
@@ -523,82 +635,142 @@ host = spd32.claro.com.br
 menu = TIM
 title = Telecom>AMER - Brazil>Brasilia>TIM (12556) - spetstbsa01.timbrasil.com.br
 host = spetstbsa01.timbrasil.com.br
+++++VtalBRBrasilia
+menu = V.tal
+title = Telecom>AMER - Brazil>Brasilia>V.tal (38413) - speedtestdf.vtal.net.br
+host = speedtestdf.vtal.net.br
 
 +++CampoGrande
 menu = Campo Grande
 title = Telecom>AMER - Brazil>Campo Grande
 ++++ClaroBRCampoGrande
 menu = Claro
-title = Telecom>AMER - Brazil>Campo Grande>Claro (21735) - spd16.claro.com.br
-host = spd16.claro.com.br
+title = Telecom>AMER - Brazil>Campo Grande>Claro (61598) - spd55.claro.com.br
+host = spd55.claro.com.br
+++++VeroBRCampoGrande
+menu = Vero
+title = Telecom>AMER - Brazil>Campo Grande>Vero (65315) - svr-01-ms-cpe-cpe-lnx-spd.verointernet.com.br
+host = svr-01-ms-cpe-cpe-lnx-spd.verointernet.com.br
+++++VtalBRCampoGrande
+menu = V.tal
+title = Telecom>AMER - Brazil>Campo Grande>V.tal (40066) - speedtestms.vtal.net.br
+host = speedtestms.vtal.net.br
 
 +++Curitiba
 menu = Curitiba
 title = Telecom>AMER - Brazil>Curitiba
 ++++ClaroBRCuritiba
 menu = Claro
-title = Telecom>AMER - Brazil>Curitiba>Claro (18526) - spd11.claro.com.br
-host = spd11.claro.com.br
+title = Telecom>AMER - Brazil>Curitiba>Claro (71967) - spd77.claro.com.br
+host = spd77.claro.com.br
+++++LiggaBRCuritiba
+menu = Ligga
+title = Telecom>AMER - Brazil>Curitiba>Ligga (29814) - tvc.liggatelecom.com.br
+host = tvc.liggatelecom.com.br
 ++++TIMBRCuritiba
 menu = TIM
 title = Telecom>AMER - Brazil>Curitiba>TIM (12554) - spetstcta01.timbrasil.com.br
 host = spetstcta01.timbrasil.com.br
+++++VtalBRCuritiba
+menu = V.tal
+title = Telecom>AMER - Brazil>Curitiba>V.tal (40067) - speedtestpr.vtal.net.br
+host = speedtestpr.vtal.net.br
 
 +++Fortaleza
 menu = Fortaleza
 title = Telecom>AMER - Brazil>Fortaleza
+++++BrisanetBRFortaleza
+menu = Brisanet
+title = Telecom>AMER - Brazil>Fortaleza>Brisanet (60560) - fla.brisanet.eu.org
+host = fla.brisanet.eu.org
 ++++ClaroBRFortaleza
 menu = Claro
 title = Telecom>AMER - Brazil>Fortaleza>Claro (18890) - spd1.claro.com.br
 host = spd1.claro.com.br
+++++TIMBRFortaleza
+menu = TIM
+title = Telecom>AMER - Brazil>Fortaleza>TIM (33146) - spetstfla04.timbrasil.com.br
+host = spetstfla04.timbrasil.com.br
+++++VtalBRFortaleza
+menu = V.tal
+title = Telecom>AMER - Brazil>Fortaleza>V.tal (38268) - speedtestce.vtal.net.br
+host = speedtestce.vtal.net.br
 
 +++Goiania
 menu = Goiania
 title = Telecom>AMER - Brazil>Goiania
+++++ClaroBRGoiania
+menu = Claro
+title = Telecom>AMER - Brazil>Goiania>Claro (56506) - spd50.claro.com.br
+host = spd50.claro.com.br
 ++++TIMBRGoiania
 menu = TIM
 title = Telecom>AMER - Brazil>Goiania>TIM (26091) - spetstgna01.timbrasil.com.br
 host = spetstgna01.timbrasil.com.br
+++++VtalBRGoiania
+menu = V.tal
+title = Telecom>AMER - Brazil>Goiania>V.tal (38417) - speedtestgo.vtal.net.br
+host = speedtestgo.vtal.net.br
 
 +++Manaus
 menu = Manaus
 title = Telecom>AMER - Brazil>Manaus
 ++++ClaroBRManaus
 menu = Claro
-title = Telecom>AMER - Brazil>Manaus>Claro (18126) - spd7.claro.com.br
-host = spd7.claro.com.br
+title = Telecom>AMER - Brazil>Manaus>Claro (37453) - spd33.claro.com.br
+host = spd33.claro.com.br
 ++++TIMBRManaus
 menu = TIM
 title = Telecom>AMER - Brazil>Manaus>TIM (12562) - spetstmns01.timbrasil.com.br
 host = spetstmns01.timbrasil.com.br
+++++VtalBRManaus
+menu = V.tal
+title = Telecom>AMER - Brazil>Manaus>V.tal (41076) - speedtestam.vtal.net.br
+host = speedtestam.vtal.net.br
 
 +++PortoAlegre
 menu = Porto Alegre
 title = Telecom>AMER - Brazil>Porto Alegre
 ++++ClaroBRPortoAlegre
 menu = Claro
-title = Telecom>AMER - Brazil>Porto Alegre>Claro (18527) - spd12.claro.com.br
-host = spd12.claro.com.br
+title = Telecom>AMER - Brazil>Porto Alegre>Claro (14143) - velocimetro-poa.virtua.com.br
+host = velocimetro-poa.virtua.com.br
+++++VeroBRPortoAlegre
+menu = Vero
+title = Telecom>AMER - Brazil>Porto Alegre>Vero (70958) - svr-01-rs-pae-poa04-lnx-spd.verointernet.com.br
+host = svr-01-rs-pae-poa04-lnx-spd.verointernet.com.br
+++++VtalBRPortoAlegre
+menu = V.tal
+title = Telecom>AMER - Brazil>Porto Alegre>V.tal (40075) - speedtestrs.vtal.net.br
+host = speedtestrs.vtal.net.br
 
 +++PortoVelho
 menu = Porto Velho
 title = Telecom>AMER - Brazil>Porto Velho
 ++++ClaroBRPortoVelho
 menu = Claro
-title = Telecom>AMER - Brazil>Porto Velho>Claro (21737) - spd18.claro.com.br
-host = spd18.claro.com.br
+title = Telecom>AMER - Brazil>Porto Velho>Claro (61495) - spd53.claro.com.br
+host = spd53.claro.com.br
+++++VtalBRPortoVelho
+menu = V.tal
+title = Telecom>AMER - Brazil>Porto Velho>V.tal (40765) - speedtestro.vtal.net.br
+host = speedtestro.vtal.net.br
 
 +++Recife
 menu = Recife
 title = Telecom>AMER - Brazil>Recife
 ++++ClaroBRRecife
 menu = Claro
-title = Telecom>AMER - Brazil>Recife>Claro (21741) - spd22.claro.com.br
-host = spd22.claro.com.br
+title = Telecom>AMER - Brazil>Recife>Claro (56274) - spd62.claro.com.br
+host = spd62.claro.com.br
 ++++TIMBRRecife
 menu = TIM
 title = Telecom>AMER - Brazil>Recife>TIM (12558) - spetstrce01.timbrasil.com.br
 host = spetstrce01.timbrasil.com.br
+++++VtalBRRecife
+menu = V.tal
+title = Telecom>AMER - Brazil>Recife>V.tal (38265) - speedtestpe.vtal.net.br
+host = speedtestpe.vtal.net.br
 
 +++RiodeJaneiro
 menu = Rio de Janeiro
@@ -607,22 +779,34 @@ title = Telecom>AMER - Brazil>Rio de Janeiro
 menu = Claro
 title = Telecom>AMER - Brazil>Rio de Janeiro>Claro (18102) - spd2.claro.com.br
 host = spd2.claro.com.br
+++++ClaroFibraBRRiodeJaneiro
+menu = Claro Fibra
+title = Telecom>AMER - Brazil>Rio de Janeiro>Claro Fibra (14612) - velocimetro-rjo.virtua.com.br
+host = velocimetro-rjo.virtua.com.br
 ++++TIMBRRiodeJaneiro
 menu = TIM
 title = Telecom>AMER - Brazil>Rio de Janeiro>TIM (3065) - svstrjo0101.timbrasil.com.br
 host = svstrjo0101.timbrasil.com.br
+++++VtalBRRiodeJaneiro
+menu = V.tal
+title = Telecom>AMER - Brazil>Rio de Janeiro>V.tal (38289) - speedtestrj.vtal.net.br
+host = speedtestrj.vtal.net.br
 
 +++Salvador
 menu = Salvador
 title = Telecom>AMER - Brazil>Salvador
 ++++ClaroBRSalvador
 menu = Claro
-title = Telecom>AMER - Brazil>Salvador>Claro (18889) - spd9.claro.com.br
-host = spd9.claro.com.br
+title = Telecom>AMER - Brazil>Salvador>Claro (21836) - velocimetro-sdr.virtua.com.br
+host = velocimetro-sdr.virtua.com.br
 ++++TIMBRSalvador
 menu = TIM
 title = Telecom>AMER - Brazil>Salvador>TIM (12561) - spetstsdr01.timbrasil.com.br
 host = spetstsdr01.timbrasil.com.br
+++++VtalBRSalvador
+menu = V.tal
+title = Telecom>AMER - Brazil>Salvador>V.tal (38267) - speedtestba.vtal.net.br
+host = speedtestba.vtal.net.br
 
 +++SaoLuis
 menu = Sao Luis
@@ -631,18 +815,38 @@ title = Telecom>AMER - Brazil>Sao Luis
 menu = Claro
 title = Telecom>AMER - Brazil>Sao Luis>Claro (21747) - spd27.claro.com.br
 host = spd27.claro.com.br
+++++VtalBRSaoLuis
+menu = V.tal
+title = Telecom>AMER - Brazil>Sao Luis>V.tal (40464) - speedtestma.vtal.net.br
+host = speedtestma.vtal.net.br
 
 +++SaoPaulo
 menu = Sao Paulo
 title = Telecom>AMER - Brazil>Sao Paulo
+++++AngolaCablesBRSaoPaulo
+menu = Angola Cables
+title = Telecom>AMER - Brazil>Sao Paulo>Angola Cables (61321) - saopaulo.speedtest.angolacables.co.ao
+host = saopaulo.speedtest.angolacables.co.ao
+++++CirionBRSaoPaulo
+menu = Cirion
+title = Telecom>AMER - Brazil>Sao Paulo>Cirion (57284) - saopaulo.speedtest.ciriontechnologies.com
+host = saopaulo.speedtest.ciriontechnologies.com
 ++++ClaroBRSaoPaulo
 menu = Claro
 title = Telecom>AMER - Brazil>Sao Paulo>Claro (18103) - spd5.claro.com.br
 host = spd5.claro.com.br
+++++ClaroFibraBRSaoPaulo
+menu = Claro Fibra
+title = Telecom>AMER - Brazil>Sao Paulo>Claro Fibra (16322) - velocimetro-spo.virtua.com.br
+host = velocimetro-spo.virtua.com.br
 ++++TIMBRSaoPaulo
 menu = TIM
-title = Telecom>AMER - Brazil>Sao Paulo>TIM (3068) - svstsne0101.timbrasil.com.br
-host = svstsne0101.timbrasil.com.br
+title = Telecom>AMER - Brazil>Sao Paulo>TIM (36386) - spetstspo03.timbrasil.com.br
+host = spetstspo03.timbrasil.com.br
+++++VtalBRSaoPaulo
+menu = V.tal
+title = Telecom>AMER - Brazil>Sao Paulo>V.tal (40465) - speedtestsp.vtal.net.br
+host = speedtestsp.vtal.net.br
 
 
 ++AMERBritishVirginIslands
@@ -890,6 +1094,115 @@ host = speedtest.candw.ky
 menu = Logic
 title = Telecom>AMER - Cayman Islands>George Town>Logic (3655) - speedracer.logic.ky
 host = speedracer.logic.ky
+
+
+++AMERChile
+menu = AMER - Chile
+title = Telecom>AMER - Chile
+
++++Antofagasta
+menu = Antofagasta
+title = Telecom>AMER - Chile>Antofagasta
+++++EntelCLAntofagasta
+menu = Entel
+title = Telecom>AMER - Chile>Antofagasta>Entel (18166) - speedtest3.entelchile.net
+host = speedtest3.entelchile.net
+++++MovistarCLAntofagasta
+menu = Movistar
+title = Telecom>AMER - Chile>Antofagasta>Movistar (32444) - speedtest-movistar-atf.movistarplay.cl
+host = speedtest-movistar-atf.movistarplay.cl
+++++MundoCLAntofagasta
+menu = Mundo
+title = Telecom>AMER - Chile>Antofagasta>Mundo (69601) - speedtest-anf.mundopacifico.cl
+host = speedtest-anf.mundopacifico.cl
+++++WOMCLAntofagasta
+menu = WOM
+title = Telecom>AMER - Chile>Antofagasta>WOM (50601) - sp11.wom.cl
+host = sp11.wom.cl
+
++++Concepcion
+menu = Concepcion
+title = Telecom>AMER - Chile>Concepcion
+++++ClaroCLConcepcion
+menu = Claro
+title = Telecom>AMER - Chile>Concepcion>Claro (44536) - bio.speedtest.telmexchile.cl
+host = bio.speedtest.telmexchile.cl
+++++GTDCLConcepcion
+menu = GTD
+title = Telecom>AMER - Chile>Concepcion>GTD (52190) - speedtest-cncp.grupogtd.com
+host = speedtest-cncp.grupogtd.com
+++++MovistarCLConcepcion
+menu = Movistar
+title = Telecom>AMER - Chile>Concepcion>Movistar (32041) - speedtest-movistar-ccp.movistarplay.cl
+host = speedtest-movistar-ccp.movistarplay.cl
+++++MundoCLConcepcion
+menu = Mundo
+title = Telecom>AMER - Chile>Concepcion>Mundo (18894) - speedtest.mundopacifico.cl
+host = speedtest.mundopacifico.cl
+++++WOMCLConcepcion
+menu = WOM
+title = Telecom>AMER - Chile>Concepcion>WOM (51040) - sp13.wom.cl
+host = sp13.wom.cl
+
++++PuertoMontt
+menu = Puerto Montt
+title = Telecom>AMER - Chile>Puerto Montt
+++++EntelCLPuertoMontt
+menu = Entel
+title = Telecom>AMER - Chile>Puerto Montt>Entel (18146) - speedtest2.entelchile.net
+host = speedtest2.entelchile.net
+++++GTDCLPuertoMontt
+menu = GTD
+title = Telecom>AMER - Chile>Puerto Montt>GTD (52192) - speedtest-pmtt.grupogtd.com
+host = speedtest-pmtt.grupogtd.com
+++++MundoCLPuertoMontt
+menu = Mundo
+title = Telecom>AMER - Chile>Puerto Montt>Mundo (69696) - speedtest-pmc.mundopacifico.cl
+host = speedtest-pmc.mundopacifico.cl
+
++++PuntaArenas
+menu = Punta Arenas
+title = Telecom>AMER - Chile>Punta Arenas
+++++ApoapsisCLPuntaArenas
+menu = Apoapsis
+title = Telecom>AMER - Chile>Punta Arenas>Apoapsis (68523) - speedtest.puq.apoapsis.cl
+host = speedtest.puq.apoapsis.cl
+
++++Santiago
+menu = Santiago
+title = Telecom>AMER - Chile>Santiago
+++++ClaroCLSantiago
+menu = Claro
+title = Telecom>AMER - Chile>Santiago>Claro (8017) - speedtest.clarochile.cl
+host = speedtest.clarochile.cl
+++++EdgeUnoCLSantiago
+menu = EdgeUno
+title = Telecom>AMER - Chile>Santiago>EdgeUno (29671) - spt-scl1.edgeuno.com
+host = spt-scl1.edgeuno.com
+++++EntelCLSantiago
+menu = Entel
+title = Telecom>AMER - Chile>Santiago>Entel (1858) - speedtest1.entelchile.net
+host = speedtest1.entelchile.net
+++++GTDCLSantiago
+menu = GTD
+title = Telecom>AMER - Chile>Santiago>GTD (11508) - nacional.grupogtd.com
+host = nacional.grupogtd.com
+++++MovistarCLSantiago
+menu = Movistar
+title = Telecom>AMER - Chile>Santiago>Movistar (21436) - speedtest-h5-10g.movistarplay.cl
+host = speedtest-h5-10g.movistarplay.cl
+++++MundoCLSantiago
+menu = Mundo
+title = Telecom>AMER - Chile>Santiago>Mundo (51218) - speedtest-stgo.mundopacifico.cl
+host = speedtest-stgo.mundopacifico.cl
+++++UfinetCLSantiago
+menu = Ufinet
+title = Telecom>AMER - Chile>Santiago>Ufinet (76796) - speedtest.ufinet.cl
+host = speedtest.ufinet.cl
+++++WOMCLSantiago
+menu = WOM
+title = Telecom>AMER - Chile>Santiago>WOM (50198) - sp10.wom.cl
+host = sp10.wom.cl
 
 
 ++AMERMexico
@@ -1253,10 +1566,22 @@ title = Telecom>APAC - Australia
 +++Adelaide
 menu = Adelaide
 title = Telecom>APAC - Australia>Adelaide
+++++AussieBroadbandAUAdelaide
+menu = Aussie Broadband
+title = Telecom>APAC - Australia>Adelaide>Aussie Broadband (15135) - speed.ade.aussiebroadband.com.au
+host = speed.ade.aussiebroadband.com.au
+++++LauntelAUAdelaide
+menu = Launtel
+title = Telecom>APAC - Australia>Adelaide>Launtel (75761) - speedtest.adl1.launtel.net.au
+host = speedtest.adl1.launtel.net.au
 ++++OptusAUAdelaide
 menu = Optus
 title = Telecom>APAC - Australia>Adelaide>Optus (30936) - speedtest-adelaide.optusnet.com.au
 host = speedtest-adelaide.optusnet.com.au
+++++SuperloopAUAdelaide
+menu = Superloop
+title = Telecom>APAC - Australia>Adelaide>Superloop (55298) - spd01-adl.au.superloop.com
+host = spd01-adl.au.superloop.com
 ++++TelstraAUAdelaide
 menu = Telstra
 title = Telecom>APAC - Australia>Adelaide>Telstra (12495) - ade1.speedtest.telstra.net
@@ -1265,10 +1590,26 @@ host = ade1.speedtest.telstra.net
 +++Brisbane
 menu = Brisbane
 title = Telecom>APAC - Australia>Brisbane
+++++AARNetAUBrisbane
+menu = AARNet
+title = Telecom>APAC - Australia>Brisbane>AARNet (6119) - qld-gdpt-st1.speedtest.aarnet.net.au
+host = qld-gdpt-st1.speedtest.aarnet.net.au
+++++AussieBroadbandAUBrisbane
+menu = Aussie Broadband
+title = Telecom>APAC - Australia>Brisbane>Aussie Broadband (15134) - speed.bne.aussiebroadband.com.au
+host = speed.bne.aussiebroadband.com.au
+++++LauntelAUBrisbane
+menu = Launtel
+title = Telecom>APAC - Australia>Brisbane>Launtel (64079) - speedtest.bri01.launtel.net.au
+host = speedtest.bri01.launtel.net.au
 ++++OptusAUBrisbane
 menu = Optus
 title = Telecom>APAC - Australia>Brisbane>Optus (1594) - speedtest-brisbane.optusnet.com.au
 host = speedtest-brisbane.optusnet.com.au
+++++SuperloopAUBrisbane
+menu = Superloop
+title = Telecom>APAC - Australia>Brisbane>Superloop (54994) - spd01-bne.au.superloop.com
+host = spd01-bne.au.superloop.com
 ++++TelstraAUBrisbane
 menu = Telstra
 title = Telecom>APAC - Australia>Brisbane>Telstra (12493) - brs1.speedtest.telstra.net
@@ -1277,6 +1618,14 @@ host = brs1.speedtest.telstra.net
 menu = Vocus
 title = Telecom>APAC - Australia>Brisbane>Vocus (18248) - speedtest-bne.vocus.net
 host = speedtest-bne.vocus.net
+
++++Broome
+menu = Broome
+title = Telecom>APAC - Australia>Broome
+++++OptusAUBroome
+menu = Optus
+title = Telecom>APAC - Australia>Broome>Optus (10630) - speedtest-broome.optusnet.com.au
+host = speedtest-broome.optusnet.com.au
 
 +++Canberra
 menu = Canberra
@@ -1301,6 +1650,10 @@ title = Telecom>APAC - Australia>Darwin
 menu = AARNet
 title = Telecom>APAC - Australia>Darwin>AARNet (6757) - nt-drwn-st1.speedtest.aarnet.net.au
 host = nt-drwn-st1.speedtest.aarnet.net.au
+++++LauntelAUDarwin
+menu = Launtel
+title = Telecom>APAC - Australia>Darwin>Launtel (76056) - speedtest.drw2.launtel.net.au
+host = speedtest.drw2.launtel.net.au
 ++++OptusAUDarwin
 menu = Optus
 title = Telecom>APAC - Australia>Darwin>Optus (10438) - speedtest-darwin.optusnet.com.au
@@ -1310,6 +1663,18 @@ menu = Telstra
 title = Telecom>APAC - Australia>Darwin>Telstra (22036) - drw1.speedtest.telstra.net
 host = drw1.speedtest.telstra.net
 
++++GoldCoast
+menu = Gold Coast
+title = Telecom>APAC - Australia>Gold Coast
+++++OptusAUGoldCoast
+menu = Optus
+title = Telecom>APAC - Australia>Gold Coast>Optus (10441) - speedtest-goldcoast.optusnet.com.au
+host = speedtest-goldcoast.optusnet.com.au
+++++TelstraAUGoldCoast
+menu = Telstra
+title = Telecom>APAC - Australia>Gold Coast>Telstra (16329) - ool1.speedtest.telstra.net
+host = ool1.speedtest.telstra.net
+
 +++Hobart
 menu = Hobart
 title = Telecom>APAC - Australia>Hobart
@@ -1317,6 +1682,10 @@ title = Telecom>APAC - Australia>Hobart
 menu = AARNet
 title = Telecom>APAC - Australia>Hobart>AARNet (6369) - tas-dwpk-st1.speedtest.aarnet.net.au
 host = tas-dwpk-st1.speedtest.aarnet.net.au
+++++LauntelAUHobart
+menu = Launtel
+title = Telecom>APAC - Australia>Hobart>Launtel (48679) - speedtest-hob.launtel.net.au
+host = speedtest-hob.launtel.net.au
 ++++OptusAUHobart
 menu = Optus
 title = Telecom>APAC - Australia>Hobart>Optus (8976) - speedtest-hobart.optusnet.com.au
@@ -1326,6 +1695,14 @@ menu = Telstra
 title = Telecom>APAC - Australia>Hobart>Telstra (18712) - hob1.speedtest.telstra.net
 host = hob1.speedtest.telstra.net
 
++++Launceston
+menu = Launceston
+title = Telecom>APAC - Australia>Launceston
+++++LauntelAULaunceston
+menu = Launtel
+title = Telecom>APAC - Australia>Launceston>Launtel (48503) - speedtest-lton.launtel.net.au
+host = speedtest-lton.launtel.net.au
+
 +++Melbourne
 menu = Melbourne
 title = Telecom>APAC - Australia>Melbourne
@@ -1333,10 +1710,22 @@ title = Telecom>APAC - Australia>Melbourne
 menu = AARNet
 title = Telecom>APAC - Australia>Melbourne>AARNet (60412) - vic-pmla-st1.speedtest.aarnet.net.au
 host = vic-pmla-st1.speedtest.aarnet.net.au
+++++AussieBroadbandAUMelbourne
+menu = Aussie Broadband
+title = Telecom>APAC - Australia>Melbourne>Aussie Broadband (14670) - speed.mel.aussiebroadband.com.au
+host = speed.mel.aussiebroadband.com.au
+++++LauntelAUMelbourne
+menu = Launtel
+title = Telecom>APAC - Australia>Melbourne>Launtel (61764) - speedtest.mel01.launtel.net.au
+host = speedtest.mel01.launtel.net.au
 ++++OptusAUMelbourne
 menu = Optus
 title = Telecom>APAC - Australia>Melbourne>Optus (30932) - speedtest-melbourne.optusnet.com.au
 host = speedtest-melbourne.optusnet.com.au
+++++SuperloopAUMelbourne
+menu = Superloop
+title = Telecom>APAC - Australia>Melbourne>Superloop (55297) - spd01-mel.au.superloop.com
+host = spd01-mel.au.superloop.com
 ++++TelstraAUMelbourne
 menu = Telstra
 title = Telecom>APAC - Australia>Melbourne>Telstra (12491) - mel1.speedtest.telstra.net
@@ -1346,6 +1735,14 @@ menu = Vocus
 title = Telecom>APAC - Australia>Melbourne>Vocus (16207) - speedtest-mel.vocus.net
 host = speedtest-mel.vocus.net
 
++++Newcastle
+menu = Newcastle
+title = Telecom>APAC - Australia>Newcastle
+++++OptusAUNewcastle
+menu = Optus
+title = Telecom>APAC - Australia>Newcastle>Optus (10440) - speedtest-newcastle.optusnet.com.au
+host = speedtest-newcastle.optusnet.com.au
+
 +++Perth
 menu = Perth
 title = Telecom>APAC - Australia>Perth
@@ -1353,10 +1750,22 @@ title = Telecom>APAC - Australia>Perth
 menu = AARNet
 title = Telecom>APAC - Australia>Perth>AARNet (6153) - wa-knsg-st1.speedtest.aarnet.net.au
 host = wa-knsg-st1.speedtest.aarnet.net.au
+++++AussieBroadbandAUPerth
+menu = Aussie Broadband
+title = Telecom>APAC - Australia>Perth>Aussie Broadband (15136) - speed.per.aussiebroadband.com.au
+host = speed.per.aussiebroadband.com.au
+++++LauntelAUPerth
+menu = Launtel
+title = Telecom>APAC - Australia>Perth>Launtel (39122) - speedtest-perth.launtel.net.au
+host = speedtest-perth.launtel.net.au
 ++++OptusAUPerth
 menu = Optus
 title = Telecom>APAC - Australia>Perth>Optus (30879) - speedtest-perth.optusnet.com.au
 host = speedtest-perth.optusnet.com.au
+++++SuperloopAUPerth
+menu = Superloop
+title = Telecom>APAC - Australia>Perth>Superloop (55299) - spd01-per.au.superloop.com
+host = spd01-per.au.superloop.com
 ++++TelstraAUPerth
 menu = Telstra
 title = Telecom>APAC - Australia>Perth>Telstra (12494) - per1.speedtest.telstra.net
@@ -1369,10 +1778,26 @@ host = speedtest-pth.vocus.net
 +++Sydney
 menu = Sydney
 title = Telecom>APAC - Australia>Sydney
+++++AARNetAUSydney
+menu = AARNet
+title = Telecom>APAC - Australia>Sydney>AARNet (6355) - nsw-brwy-st1.speedtest.aarnet.net.au
+host = nsw-brwy-st1.speedtest.aarnet.net.au
+++++AussieBroadbandAUSydney
+menu = Aussie Broadband
+title = Telecom>APAC - Australia>Sydney>Aussie Broadband (15132) - speed.syd.aussiebroadband.com.au
+host = speed.syd.aussiebroadband.com.au
+++++LauntelAUSydney
+menu = Launtel
+title = Telecom>APAC - Australia>Sydney>Launtel (61743) - speedtest.syd01.launtel.net.au
+host = speedtest.syd01.launtel.net.au
 ++++OptusAUSydney
 menu = Optus
 title = Telecom>APAC - Australia>Sydney>Optus (1267) - speedtest-sydney.optusnet.com.au
 host = speedtest-sydney.optusnet.com.au
+++++SuperloopAUSydney
+menu = Superloop
+title = Telecom>APAC - Australia>Sydney>Superloop (65184) - spd03-syd.au.superloop.com
+host = spd03-syd.au.superloop.com
 ++++TelstraAUSydney
 menu = Telstra
 title = Telecom>APAC - Australia>Sydney>Telstra (12492) - syd1.speedtest.telstra.net
@@ -1386,6 +1811,14 @@ menu = Vocus
 title = Telecom>APAC - Australia>Sydney>Vocus (17618) - speedtest-syd.vocus.net
 host = speedtest-syd.vocus.net
 
++++Townsville
+menu = Townsville
+title = Telecom>APAC - Australia>Townsville
+++++OptusAUTownsville
+menu = Optus
+title = Telecom>APAC - Australia>Townsville>Optus (10442) - speedtest-townsville.optusnet.com.au
+host = speedtest-townsville.optusnet.com.au
+
 
 ++APACChina
 menu = APAC - China
@@ -1398,45 +1831,137 @@ title = Telecom>APAC - China>Hong Kong
 menu = CMHK
 title = Telecom>APAC - China>Hong Kong>CMHK (32155) - speedtest.hk.chinamobile.com
 host = speedtest.hk.chinamobile.com
+++++CMHKBroadbandCNHongKong
+menu = CMHK Broadband
+title = Telecom>APAC - China>Hong Kong>CMHK Broadband (37639) - speedtestbb.hk.chinamobile.com
+host = speedtestbb.hk.chinamobile.com
+++++CSLCNHongKong
+menu = CSL
+title = Telecom>APAC - China>Hong Kong>CSL (13538) - csl.hkspeedtest.com
+host = csl.hkspeedtest.com
+++++HGCCNHongKong
+menu = HGC
+title = Telecom>APAC - China>Hong Kong>HGC (16176) - ookla-speedtest.hgconair.hgc.com.hk
+host = ookla-speedtest.hgconair.hgc.com.hk
 ++++HKBNCNHongKong
 menu = HKBN
 title = Telecom>APAC - China>Hong Kong>HKBN (65463) - speedtest21.hkbn.net
 host = speedtest21.hkbn.net
+++++HKIXCNHongKong
+menu = HKIX
+title = Telecom>APAC - China>Hong Kong>HKIX (61296) - speedtest1c.hkix.net
+host = speedtest1c.hkix.net
+++++HutchisonCNHongKong
+menu = Hutchison
+title = Telecom>APAC - China>Hong Kong>Hutchison (33414) - speedtest.three.com.hk
+host = speedtest.three.com.hk
+++++NetvigatorCNHongKong
+menu = Netvigator
+title = Telecom>APAC - China>Hong Kong>Netvigator (63143) - hkspeedtest.netvigator.com
+host = hkspeedtest.netvigator.com
+++++SmarToneCNHongKong
+menu = SmarTone
+title = Telecom>APAC - China>Hong Kong>SmarTone (35791) - kami.smartone.com
+host = kami.smartone.com
+++++TATACNHongKong
+menu = TATA
+title = Telecom>APAC - China>Hong Kong>TATA (73629) - ookla.hk2.as6453.net
+host = ookla.hk2.as6453.net
 ++++TelstraCNHongKong
 menu = Telstra
 title = Telecom>APAC - China>Hong Kong>Telstra (44340) - hkthspeedtest02.telstraglobal.net
 host = hkthspeedtest02.telstraglobal.net
 
-+++Taiwan
-menu = Taiwan
-title = Telecom>APAC - China>Taiwan
-++++ChunghwaTelecomTWKaohsiung
-menu = Chunghwa Telecom
-title = Telecom>APAC - China>Taiwan>Chunghwa Telecom (18458) - kh1.chtm.hinet.net
-host = kh1.chtm.hinet.net
-++++ChunghwaTelecomTWTaichung
-menu = Chunghwa Telecom
-title = Telecom>APAC - China>Taiwan>Chunghwa Telecom (18456) - tc1.chtm.hinet.net
-host = tc1.chtm.hinet.net
-++++ChunghwaTelecomTWTaipei
-menu = Chunghwa Telecom
-title = Telecom>APAC - China>Taiwan>Chunghwa Telecom (18445) - tp1.chtm.hinet.net
-host = tp1.chtm.hinet.net
++++Hualien
+menu = Hualien
+title = Telecom>APAC - China>Hualien
+++++ChiefTelecomTWHualien
+menu = Chief Telecom
+title = Telecom>APAC - China>Hualien>Chief Telecom (4948) - hlv3-1.speedtest.idv.tw
+host = hlv3-1.speedtest.idv.tw
 ++++TaiwanMobileTWHualien
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Taiwan>Taiwan Mobile (11708) - spthl1.taiwanmobile.com
+title = Telecom>APAC - China>Hualien>Taiwan Mobile (11708) - spthl1.taiwanmobile.com
 host = spthl1.taiwanmobile.com
+
++++Kaohsiung
+menu = Kaohsiung
+title = Telecom>APAC - China>Kaohsiung
+++++ChiefTelecomTWKaohsiung
+menu = Chief Telecom
+title = Telecom>APAC - China>Kaohsiung>Chief Telecom (4941) - khv3-1.speedtest.idv.tw
+host = khv3-1.speedtest.idv.tw
+++++ChunghwaTelecomTWKaohsiung
+menu = Chunghwa Telecom
+title = Telecom>APAC - China>Kaohsiung>Chunghwa Telecom (18458) - kh1.chtm.hinet.net
+host = kh1.chtm.hinet.net
+++++FarEasToneTWKaohsiung
+menu = FarEasTone
+title = Telecom>APAC - China>Kaohsiung>FarEasTone (17269) - fetkt1.seed.net.tw
+host = fetkt1.seed.net.tw
 ++++TaiwanMobileTWKaohsiung
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Taiwan>Taiwan Mobile (11713) - sptkh2.taiwanmobile.com
+title = Telecom>APAC - China>Kaohsiung>Taiwan Mobile (11713) - sptkh2.taiwanmobile.com
 host = sptkh2.taiwanmobile.com
+
++++Taichung
+menu = Taichung
+title = Telecom>APAC - China>Taichung
+++++ChiefTelecomTWTaichung
+menu = Chief Telecom
+title = Telecom>APAC - China>Taichung>Chief Telecom (4940) - tcv3-1.speedtest.idv.tw
+host = tcv3-1.speedtest.idv.tw
+++++ChunghwaTelecomTWTaichung
+menu = Chunghwa Telecom
+title = Telecom>APAC - China>Taichung>Chunghwa Telecom (18456) - tc1.chtm.hinet.net
+host = tc1.chtm.hinet.net
+++++FarEasToneTWTaichung
+menu = FarEasTone
+title = Telecom>APAC - China>Taichung>FarEasTone (40727) - seednet-tc1.seed.net.tw
+host = seednet-tc1.seed.net.tw
 ++++TaiwanMobileTWTaichung
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Taiwan>Taiwan Mobile (11707) - spttc2.taiwanmobile.com
+title = Telecom>APAC - China>Taichung>Taiwan Mobile (11707) - spttc2.taiwanmobile.com
 host = spttc2.taiwanmobile.com
+
++++Tainan
+menu = Tainan
+title = Telecom>APAC - China>Tainan
+++++ChiefTelecomTWTainan
+menu = Chief Telecom
+title = Telecom>APAC - China>Tainan>Chief Telecom (4413) - tnv3-1.speedtest.idv.tw
+host = tnv3-1.speedtest.idv.tw
+++++ChunghwaTelecomTWTainan
+menu = Chunghwa Telecom
+title = Telecom>APAC - China>Tainan>Chunghwa Telecom (18607) - tn1.chtm.hinet.net
+host = tn1.chtm.hinet.net
+++++FarEasToneTWTainan
+menu = FarEasTone
+title = Telecom>APAC - China>Tainan>FarEasTone (40728) - seednet-tn1.seed.net.tw
+host = seednet-tn1.seed.net.tw
+++++TaiwanMobileTWTainan
+menu = Taiwan Mobile
+title = Telecom>APAC - China>Tainan>Taiwan Mobile (11711) - spttn2.taiwanmobile.com
+host = spttn2.taiwanmobile.com
+
++++Taipei
+menu = Taipei
+title = Telecom>APAC - China>Taipei
+++++ChiefTelecomTWTaipei
+menu = Chief Telecom
+title = Telecom>APAC - China>Taipei>Chief Telecom (3967) - tpv3-1.speedtest.idv.tw
+host = tpv3-1.speedtest.idv.tw
+++++ChunghwaTelecomTWTaipei
+menu = Chunghwa Telecom
+title = Telecom>APAC - China>Taipei>Chunghwa Telecom (18445) - tp1.chtm.hinet.net
+host = tp1.chtm.hinet.net
+++++FarEasToneTWTaipei
+menu = FarEasTone
+title = Telecom>APAC - China>Taipei>FarEasTone (2327) - spt1.seed.net.tw
+host = spt1.seed.net.tw
 ++++TaiwanMobileTWTaipei
 menu = Taiwan Mobile
-title = Telecom>APAC - China>Taiwan>Taiwan Mobile (11703) - spttp1.taiwanmobile.com
+title = Telecom>APAC - China>Taipei>Taiwan Mobile (11703) - spttp1.taiwanmobile.com
 host = spttp1.taiwanmobile.com
 
 
@@ -1580,49 +2105,242 @@ menu = Tata Play Fiber
 title = Telecom>APAC - India>New Delhi>Tata Play Fiber (29658) - speedtestdel.tataplayfiber.co.in
 host = speedtestdel.tataplayfiber.co.in
 
+
 ++APACIndonesia
 menu = APAC - Indonesia
 title = Telecom>APAC - Indonesia
 
++++Ambon
+menu = Ambon
+title = Telecom>APAC - Indonesia>Ambon
+++++TelkomIndonesiaIDAmbon
+menu = Telkom Indonesia
+title = Telecom>APAC - Indonesia>Ambon>Telkom Indonesia (7587) - ambon.speedtest.telkom.net.id
+host = ambon.speedtest.telkom.net.id
+
++++Balikpapan
+menu = Balikpapan
+title = Telecom>APAC - Indonesia>Balikpapan
+++++GlobalXtremeIDBalikpapan
+menu = GlobalXtreme
+title = Telecom>APAC - Indonesia>Balikpapan>GlobalXtreme (40835) - speedtest.balikpapan.globalxtreme.net
+host = speedtest.balikpapan.globalxtreme.net
+++++IndosatIDBalikpapan
+menu = Indosat
+title = Telecom>APAC - Indonesia>Balikpapan>Indosat (71259) - speed-bpp-01.ioh.co.id
+host = speed-bpp-01.ioh.co.id
+++++MyRepublicIDBalikpapan
+menu = MyRepublic
+title = Telecom>APAC - Indonesia>Balikpapan>MyRepublic (76839) - speedtest.balikpapan.myrepublic.net.id
+host = speedtest.balikpapan.myrepublic.net.id
+++++TelkomIndonesiaIDBalikpapan
+menu = Telkom Indonesia
+title = Telecom>APAC - Indonesia>Balikpapan>Telkom Indonesia (1369) - balikpapan.speedtest.telkom.net.id
+host = balikpapan.speedtest.telkom.net.id
+
++++BandaAceh
+menu = Banda Aceh
+title = Telecom>APAC - Indonesia>Banda Aceh
+++++IndosatIDBandaAceh
+menu = Indosat
+title = Telecom>APAC - Indonesia>Banda Aceh>Indosat (71233) - speed-ach-01.ioh.co.id
+host = speed-ach-01.ioh.co.id
+++++MyRepublicIDBandaAceh
+menu = MyRepublic
+title = Telecom>APAC - Indonesia>Banda Aceh>MyRepublic (72052) - speedtest.aceh.myrepublic.net.id
+host = speedtest.aceh.myrepublic.net.id
+++++TelkomselIndonesiaIDBandaAceh
+menu = Telkomsel Indonesia
+title = Telecom>APAC - Indonesia>Banda Aceh>Telkomsel Indonesia (74153) - speedtest.aceh.telkomsel.com
+host = speedtest.aceh.telkomsel.com
+
++++Bandung
+menu = Bandung
+title = Telecom>APAC - Indonesia>Bandung
+++++IndosatIDBandung
+menu = Indosat
+title = Telecom>APAC - Indonesia>Bandung>Indosat (67936) - speed-bdg-01.ioh.co.id
+host = speed-bdg-01.ioh.co.id
+++++SmartfrenIDBandung
+menu = Smartfren
+title = Telecom>APAC - Indonesia>Bandung>Smartfren (17316) - bdg1-speedtest.smartfren.com
+host = bdg1-speedtest.smartfren.com
+++++TelkomIndonesiaIDBandung
+menu = Telkom Indonesia
+title = Telecom>APAC - Indonesia>Bandung>Telkom Indonesia (7580) - bandung.speedtest.telkom.net.id
+host = bandung.speedtest.telkom.net.id
+++++TelkomselIndonesiaIDBandung
+menu = Telkomsel Indonesia
+title = Telecom>APAC - Indonesia>Bandung>Telkomsel Indonesia (70716) - speedtest.bandung2.telkomsel.com
+host = speedtest.bandung2.telkomsel.com
+
++++Batam
+menu = Batam
+title = Telecom>APAC - Indonesia>Batam
+++++IndosatIDBatam
+menu = Indosat
+title = Telecom>APAC - Indonesia>Batam>Indosat (18108) - corebth4.tri.co.id
+host = corebth4.tri.co.id
+++++PalapaNETIDBatam
+menu = PalapaNET
+title = Telecom>APAC - Indonesia>Batam>PalapaNET (61693) - speedtest.bth.palapa.net.id
+host = speedtest.bth.palapa.net.id
+++++TelkomIndonesiaIDBatam
+menu = Telkom Indonesia
+title = Telecom>APAC - Indonesia>Batam>Telkom Indonesia (59120) - batam2.speedtest.telkom.net.id
+host = batam2.speedtest.telkom.net.id
+++++TelkomselIndonesiaIDBatam
+menu = Telkomsel Indonesia
+title = Telecom>APAC - Indonesia>Batam>Telkomsel Indonesia (43255) - speedtest.batam.telkomsel.com
+host = speedtest.batam.telkomsel.com
+
 +++Denpasar
 menu = Denpasar
 title = Telecom>APAC - Indonesia>Denpasar
+++++GlobalXtremeIDDenpasar
+menu = GlobalXtreme
+title = Telecom>APAC - Indonesia>Denpasar>GlobalXtreme (30712) - speedtest.denpasar.globalxtreme.net
+host = speedtest.denpasar.globalxtreme.net
+++++IndosatIDDenpasar
+menu = Indosat
+title = Telecom>APAC - Indonesia>Denpasar>Indosat (13874) - coredps1.tri.co.id
+host = coredps1.tri.co.id
 ++++MTMIDDenpasar
 menu = MTM
 title = Telecom>APAC - Indonesia>Denpasar>MTM (57152) - speedtestdps.mtmbali.com
 host = speedtestdps.mtmbali.com
+++++TelkomIndonesiaIDDenpasar
+menu = Telkom Indonesia
+title = Telecom>APAC - Indonesia>Denpasar>Telkom Indonesia (7581) - denpasar.speedtest.telkom.net.id
+host = denpasar.speedtest.telkom.net.id
+++++TelkomselIndonesiaIDDenpasar
+menu = Telkomsel Indonesia
+title = Telecom>APAC - Indonesia>Denpasar>Telkomsel Indonesia (70722) - speedtest.denpasar2.telkomsel.com
+host = speedtest.denpasar2.telkomsel.com
+++++XLSmartIDDenpasar
+menu = XLSmart
+title = Telecom>APAC - Indonesia>Denpasar>XLSmart (42687) - speedtest-dps.xl.co.id
+host = speedtest-dps.xl.co.id
 
 +++Jakarta
 menu = Jakarta
 title = Telecom>APAC - Indonesia>Jakarta
+++++CBNIDJakarta
+menu = CBN
+title = Telecom>APAC - Indonesia>Jakarta>CBN (12807) - speedtest.cbn.id
+host = speedtest.cbn.id
+++++FirstMediaIDJakarta
+menu = First Media
+title = Telecom>APAC - Indonesia>Jakarta>First Media (6612) - jkt-speedtest.fast.net.id
+host = jkt-speedtest.fast.net.id
 ++++IndosatIDJakarta
 menu = Indosat
 title = Telecom>APAC - Indonesia>Jakarta>Indosat (13039) - speedtest.indosatooredoo.com
 host = speedtest.indosatooredoo.com
+++++LintasartaIDJakarta
+menu = Lintasarta
+title = Telecom>APAC - Indonesia>Jakarta>Lintasarta (14890) - speedtest.idola.net.id
+host = speedtest.idola.net.id
+++++MNCPlayIDJakarta
+menu = MNC Play
+title = Telecom>APAC - Indonesia>Jakarta>MNC Play (54756) - speedtest-server.mncplay.id
+host = speedtest-server.mncplay.id
+++++MoratelindoIDJakarta
+menu = Moratelindo
+title = Telecom>APAC - Indonesia>Jakarta>Moratelindo (30400) - jkt-speedtest.moratelindo.io
+host = jkt-speedtest.moratelindo.io
+++++MyRepublicIDJakarta
+menu = MyRepublic
+title = Telecom>APAC - Indonesia>Jakarta>MyRepublic (46362) - speedtest.tangerang.myrepublic.net.id
+host = speedtest.tangerang.myrepublic.net.id
+++++SmartfrenIDJakarta
+menu = Smartfren
+title = Telecom>APAC - Indonesia>Jakarta>Smartfren (39398) - jkt3-speedtest.smartfren.com
+host = jkt3-speedtest.smartfren.com
 ++++TelkomIndonesiaIDJakarta
 menu = Telkom Indonesia
 title = Telecom>APAC - Indonesia>Jakarta>Telkom Indonesia (56632) - jakarta2.speedtest.telkom.net.id
 host = jakarta2.speedtest.telkom.net.id
+++++TelkomselIndonesiaIDJakarta
+menu = Telkomsel Indonesia
+title = Telecom>APAC - Indonesia>Jakarta>Telkomsel Indonesia (70715) - speedtest.jakarta2.telkomsel.com
+host = speedtest.jakarta2.telkomsel.com
+++++XLSmartIDJakarta
+menu = XLSmart
+title = Telecom>APAC - Indonesia>Jakarta>XLSmart (68900) - speedtest-cbt.xl.co.id
+host = speedtest-cbt.xl.co.id
 
 +++Jayapura
 menu = Jayapura
 title = Telecom>APAC - Indonesia>Jayapura
+++++IRAIDJayapura
+menu = IRA
+title = Telecom>APAC - Indonesia>Jayapura>IRA (73511) - speedtest2.ira.net.id
+host = speedtest2.ira.net.id
 ++++TelkomIndonesiaIDJayapura
 menu = Telkom Indonesia
 title = Telecom>APAC - Indonesia>Jayapura>Telkom Indonesia (7592) - jayapura.speedtest.telkom.net.id
 host = jayapura.speedtest.telkom.net.id
 
++++Kupang
+menu = Kupang
+title = Telecom>APAC - Indonesia>Kupang
+++++TelkomIndonesiaIDKupang
+menu = Telkom Indonesia
+title = Telecom>APAC - Indonesia>Kupang>Telkom Indonesia (74377) - kupang.speedtest.telkom.net.id
+host = kupang.speedtest.telkom.net.id
+++++TelkomselIndonesiaIDKupang
+menu = Telkomsel Indonesia
+title = Telecom>APAC - Indonesia>Kupang>Telkomsel Indonesia (73943) - speedtest.kupang.telkomsel.com
+host = speedtest.kupang.telkomsel.com
+
 +++Makassar
 menu = Makassar
 title = Telecom>APAC - Indonesia>Makassar
-++++TelkomIndonesiaIDMakassar
+++++IndosatIDMakassar
+menu = Indosat
+title = Telecom>APAC - Indonesia>Makassar>Indosat (32399) - speed-mks-01.ioh.co.id
+host = speed-mks-01.ioh.co.id
+++++SmartfrenIDMakassar
+menu = Smartfren
+title = Telecom>APAC - Indonesia>Makassar>Smartfren (23158) - mks1-speedtest.smartfren.com
+host = mks1-speedtest.smartfren.com
+++++TelkomselIndonesiaIDMakassar
+menu = Telkomsel Indonesia
+title = Telecom>APAC - Indonesia>Makassar>Telkomsel Indonesia (71064) - speedtest.makasar2.telkomsel.com
+host = speedtest.makasar2.telkomsel.com
+++++XLSmartIDMakassar
+menu = XLSmart
+title = Telecom>APAC - Indonesia>Makassar>XLSmart (10730) - speedtest-mks.xl.co.id
+host = speedtest-mks.xl.co.id
+
++++Manado
+menu = Manado
+title = Telecom>APAC - Indonesia>Manado
+++++IndosatIDManado
+menu = Indosat
+title = Telecom>APAC - Indonesia>Manado>Indosat (62019) - speed-mdo-01.ioh.co.id
+host = speed-mdo-01.ioh.co.id
+++++TelkomIndonesiaIDManado
 menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Makassar>Telkom Indonesia (2232) - makasar.speedtest.telkom.net.id
-host = makasar.speedtest.telkom.net.id
+title = Telecom>APAC - Indonesia>Manado>Telkom Indonesia (7586) - manado.speedtest.telkom.net.id
+host = manado.speedtest.telkom.net.id
+++++XLSmartIDManado
+menu = XLSmart
+title = Telecom>APAC - Indonesia>Manado>XLSmart (67461) - speedtest-mnd.xl.co.id
+host = speedtest-mnd.xl.co.id
 
 +++Medan
 menu = Medan
 title = Telecom>APAC - Indonesia>Medan
+++++MyRepublicIDMedan
+menu = MyRepublic
+title = Telecom>APAC - Indonesia>Medan>MyRepublic (46095) - speedtest.medan.myrepublic.net.id
+host = speedtest.medan.myrepublic.net.id
+++++SmartfrenIDMedan
+menu = Smartfren
+title = Telecom>APAC - Indonesia>Medan>Smartfren (38806) - mdn1-speedtest.smartfren.com
+host = mdn1-speedtest.smartfren.com
 ++++TelkomIndonesiaIDMedan
 menu = Telkom Indonesia
 title = Telecom>APAC - Indonesia>Medan>Telkom Indonesia (7583) - medan.speedtest.telkom.net.id
@@ -1639,22 +2357,91 @@ host = speedtest-mdn.xl.co.id
 +++Samarinda
 menu = Samarinda
 title = Telecom>APAC - Indonesia>Samarinda
-++++GlobalXtremeIDSamarinda
-menu = GlobalXtreme
-title = Telecom>APAC - Indonesia>Samarinda>GlobalXtreme - speedtest.samarinda.globalxtreme.net
-host = speedtest.samarinda.globalxtreme.net
+++++MyRepublicIDSamarinda
+menu = MyRepublic
+title = Telecom>APAC - Indonesia>Samarinda>MyRepublic (76840) - speedtest.samarinda.myrepublic.net.id
+host = speedtest.samarinda.myrepublic.net.id
 
 +++Surabaya
 menu = Surabaya
 title = Telecom>APAC - Indonesia>Surabaya
+++++FirstMediaIDSurabaya
+menu = First Media
+title = Telecom>APAC - Indonesia>Surabaya>First Media (73203) - sby-speedtest.fast.net.id
+host = sby-speedtest.fast.net.id
 ++++IndosatIDSurabaya
 menu = Indosat
 title = Telecom>APAC - Indonesia>Surabaya>Indosat (36700) - speedtest3.indosatooredoo.com
 host = speedtest3.indosatooredoo.com
+++++MyRepublicIDSurabaya
+menu = MyRepublic
+title = Telecom>APAC - Indonesia>Surabaya>MyRepublic (46091) - speedtest.surabaya.myrepublic.net.id
+host = speedtest.surabaya.myrepublic.net.id
+++++SmartfrenIDSurabaya
+menu = Smartfren
+title = Telecom>APAC - Indonesia>Surabaya>Smartfren (23161) - sby1-speedtest.smartfren.com
+host = sby1-speedtest.smartfren.com
 ++++TelkomIndonesiaIDSurabaya
 menu = Telkom Indonesia
 title = Telecom>APAC - Indonesia>Surabaya>Telkom Indonesia (56633) - surabaya2.speedtest.telkom.net.id
 host = surabaya2.speedtest.telkom.net.id
+++++TelkomselIndonesiaIDSurabaya
+menu = Telkomsel Indonesia
+title = Telecom>APAC - Indonesia>Surabaya>Telkomsel Indonesia (70730) - speedtest.surabaya2.telkomsel.com
+host = speedtest.surabaya2.telkomsel.com
+++++XLSmartIDSurabaya
+menu = XLSmart
+title = Telecom>APAC - Indonesia>Surabaya>XLSmart (61853) - speedtest-sby.xl.co.id
+host = speedtest-sby.xl.co.id
+
+
+++APACJapan
+menu = APAC - Japan
+title = Telecom>APAC - Japan
+
++++Naha
+menu = Naha
+title = Telecom>APAC - Japan>Naha
+++++GLBBJPNaha
+menu = GLBB
+title = Telecom>APAC - Japan>Naha>GLBB (21118) - speedtest-xg-oki.glbb.ne.jp
+host = speedtest-xg-oki.glbb.ne.jp
+
++++Osaka
+menu = Osaka
+title = Telecom>APAC - Japan>Osaka
+++++RakutenMobileJPOsaka
+menu = Rakuten Mobile
+title = Telecom>APAC - Japan>Osaka>Rakuten Mobile (64352) - ookla2.mbspeed.net
+host = ookla2.mbspeed.net
+++++VultrJPOsaka
+menu = Vultr
+title = Telecom>APAC - Japan>Osaka>Vultr (17058) - osaka.host.speedtest.net
+host = osaka.host.speedtest.net
+
++++Tokyo
+menu = Tokyo
+title = Telecom>APAC - Japan>Tokyo
+++++IPACyberLabJPTokyo
+menu = IPA CyberLab
+title = Telecom>APAC - Japan>Tokyo>IPA CyberLab (14623) - speed.coe.ad.jp
+host = speed.coe.ad.jp
+++++IPACyberLab400GJPTokyo
+menu = IPA CyberLab 400G
+title = Telecom>APAC - Japan>Tokyo>IPA CyberLab 400G (48463) - speed.udx.icscoe.jp
+host = speed.udx.icscoe.jp
+++++OPENProjectJPTokyo
+menu = OPEN Project
+title = Telecom>APAC - Japan>Tokyo>OPEN Project (15047) - speed.open.ad.jp
+host = speed.open.ad.jp
+++++RakutenMobileJPTokyo
+menu = Rakuten Mobile
+title = Telecom>APAC - Japan>Tokyo>Rakuten Mobile (24333) - ookla.mbspeed.net
+host = ookla.mbspeed.net
+++++VerizonJPTokyo
+menu = Verizon
+title = Telecom>APAC - Japan>Tokyo>Verizon (50467) - jp-nperf.verizon.net
+host = jp-nperf.verizon.net
 
 
 ++APACMalaysia
@@ -1791,6 +2578,139 @@ title = Telecom>APAC - New Zealand>Wellington>Spark (11326) - speedtest-wellingt
 host = speedtest-wellington.spark.co.nz
 
 
+++APACPhilippines
+menu = APAC - Philippines
+title = Telecom>APAC - Philippines
+
++++Baguio
+menu = Baguio
+title = Telecom>APAC - Philippines>Baguio
+++++GlobePHBaguio
+menu = Globe
+title = Telecom>APAC - Philippines>Baguio>Globe (29126) - bgo-speedtest.globe.com.ph
+host = bgo-speedtest.globe.com.ph
+++++SmartPHBaguio
+menu = Smart
+title = Telecom>APAC - Philippines>Baguio>Smart (14762) - baguiocity.smart.com.ph
+host = baguiocity.smart.com.ph
+
++++CagayandeOro
+menu = Cagayan de Oro
+title = Telecom>APAC - Philippines>Cagayan de Oro
+++++ConvergePHCagayandeOro
+menu = Converge
+title = Telecom>APAC - Philippines>Cagayan de Oro>Converge (75430) - com-spdtst-srv.convergeict.com
+host = com-spdtst-srv.convergeict.com
+++++GlobePHCagayandeOro
+menu = Globe
+title = Telecom>APAC - Philippines>Cagayan de Oro>Globe (28756) - cdo2-speedtest.globe.com.ph
+host = cdo2-speedtest.globe.com.ph
+++++ParasatPHCagayandeOro
+menu = Parasat
+title = Telecom>APAC - Philippines>Cagayan de Oro>Parasat (38842) - speedtestparasat2.cable21.net
+host = speedtestparasat2.cable21.net
+++++PLDTPHCagayandeOro
+menu = PLDT
+title = Telecom>APAC - Philippines>Cagayan de Oro>PLDT (7789) - 119.92.238.98
+host = 119.92.238.98
+
++++Cebu
+menu = Cebu
+title = Telecom>APAC - Philippines>Cebu
+++++ConvergePHCebu
+menu = Converge
+title = Telecom>APAC - Philippines>Cebu>Converge (41827) - ceb-spdtst-srv.convergeict.com
+host = ceb-spdtst-srv.convergeict.com
+++++DITOPHCebu
+menu = DITO
+title = Telecom>APAC - Philippines>Cebu>DITO (64914) - speedtestco3s2.dito.ph
+host = speedtestco3s2.dito.ph
+++++GlobePHCebu
+menu = Globe
+title = Telecom>APAC - Philippines>Cebu>Globe (3735) - lhg2-speedtest.globe.com.ph
+host = lhg2-speedtest.globe.com.ph
+++++PLDTPHCebu
+menu = PLDT
+title = Telecom>APAC - Philippines>Cebu>PLDT (7293) - 119.92.223.221
+host = 119.92.223.221
+++++RISEPHCebu
+menu = RISE
+title = Telecom>APAC - Philippines>Cebu>RISE (61364) - speedtest-cebu2.rise.as
+host = speedtest-cebu2.rise.as
+++++SmartPHCebu
+menu = Smart
+title = Telecom>APAC - Philippines>Cebu>Smart (45105) - vis1.smart.com.ph
+host = vis1.smart.com.ph
+
++++Davao
+menu = Davao
+title = Telecom>APAC - Philippines>Davao
+++++ConvergePHDavao
+menu = Converge
+title = Telecom>APAC - Philippines>Davao>Converge (43414) - dcd-spdtst-srv.convergeict.com
+host = dcd-spdtst-srv.convergeict.com
+++++GlobePHDavao
+menu = Globe
+title = Telecom>APAC - Philippines>Davao>Globe (34918) - dav3-speedtest.globe.com.ph
+host = dav3-speedtest.globe.com.ph
+++++RISEPHDavao
+menu = RISE
+title = Telecom>APAC - Philippines>Davao>RISE (57435) - speedtest-davao.rise.as
+host = speedtest-davao.rise.as
+++++SmartPHDavao
+menu = Smart
+title = Telecom>APAC - Philippines>Davao>Smart (1785) - min2.smart.com.ph
+host = min2.smart.com.ph
+
++++Iloilo
+menu = Iloilo
+title = Telecom>APAC - Philippines>Iloilo
+++++GlobePHIloilo
+menu = Globe
+title = Telecom>APAC - Philippines>Iloilo>Globe (20538) - ilo-speedtest.globe.com.ph
+host = ilo-speedtest.globe.com.ph
+++++RISEPHIloilo
+menu = RISE
+title = Telecom>APAC - Philippines>Iloilo>RISE (62318) - speedtest-iloilo.rise.as
+host = speedtest-iloilo.rise.as
+
++++Manila
+menu = Manila
+title = Telecom>APAC - Philippines>Manila
+++++ConvergePHManila
+menu = Converge
+title = Telecom>APAC - Philippines>Manila>Converge (36739) - psg-spdtst-srv.convergeict.com
+host = psg-spdtst-srv.convergeict.com
+++++DITOPHManila
+menu = DITO
+title = Telecom>APAC - Philippines>Manila>DITO (64913) - speedtestco3s1.dito.ph
+host = speedtestco3s1.dito.ph
+++++EasternCommunicationsPHManila
+menu = Eastern Communications
+title = Telecom>APAC - Philippines>Manila>Eastern Communications (63215) - speedtestneo.eastern-tele.com
+host = speedtestneo.eastern-tele.com
+++++GlobePHManila
+menu = Globe
+title = Telecom>APAC - Philippines>Manila>Globe (20273) - mnl-speedtest.globe.com.ph
+host = mnl-speedtest.globe.com.ph
+++++InfiniVANPHManila
+menu = InfiniVAN
+title = Telecom>APAC - Philippines>Manila>InfiniVAN (72402) - speedtest2.infinivan.services
+host = speedtest2.infinivan.services
+++++PLDTPHManila
+menu = PLDT
+title = Telecom>APAC - Philippines>Manila>PLDT (7167) - 119.92.238.50
+host = 119.92.238.50
+++++SkyFiberPHManila
+menu = Sky Fiber
+title = Telecom>APAC - Philippines>Manila>Sky Fiber (26303) - speedtest-manda.skybroadband.com.ph
+host = speedtest-manda.skybroadband.com.ph
+++++SmartPHManila
+menu = Smart
+title = Telecom>APAC - Philippines>Manila>Smart (7415) - greenhills.smart.com.ph
+host = greenhills.smart.com.ph
+
+
 ++APACSingapore
 menu = APAC - Singapore
 title = Telecom>APAC - Singapore
@@ -1832,6 +2752,23 @@ title = Telecom>APAC - Singapore>Singapore>ViewQwest (2054) - speedtest10.vqbn.c
 host = speedtest10.vqbn.com
 
 
+++APACSouthKorea
+menu = APAC - South Korea
+title = Telecom>APAC - South Korea
+
++++Seoul
+menu = Seoul
+title = Telecom>APAC - South Korea>Seoul
+++++GSLNetworksKRSeoul
+menu = GSL Networks
+title = Telecom>APAC - South Korea>Seoul>GSL Networks (73226) - seoul.speedtest.gslnetworks.com
+host = seoul.speedtest.gslnetworks.com
+++++MOACKKRSeoul
+menu = MOACK
+title = Telecom>APAC - South Korea>Seoul>MOACK (67564) - speedtest.moack.co.kr
+host = speedtest.moack.co.kr
+
+
 ++APACThailand
 menu = APAC - Thailand
 title = Telecom>APAC - Thailand
@@ -1839,10 +2776,18 @@ title = Telecom>APAC - Thailand
 +++Bangkok
 menu = Bangkok
 title = Telecom>APAC - Thailand>Bangkok
+++++ThreeBBTHBangkok
+menu = 3BB
+title = Telecom>APAC - Thailand>Bangkok>3BB (8990) - speedtest-sp1.3bb.co.th
+host = speedtest-sp1.3bb.co.th
 ++++AISTHBangkok
 menu = AIS
 title = Telecom>APAC - Thailand>Bangkok>AIS (36978) - tlssp1.myaisfibre.com
 host = tlssp1.myaisfibre.com
+++++DTACTHBangkok
+menu = DTAC
+title = Telecom>APAC - Thailand>Bangkok>DTAC (12443) - speedtest5.dtacnetwork.co.th
+host = speedtest5.dtacnetwork.co.th
 ++++NTTHBangkok
 menu = NT
 title = Telecom>APAC - Thailand>Bangkok>NT (47115) - brkntspeedtest.duckdns.org
@@ -1851,6 +2796,10 @@ host = brkntspeedtest.duckdns.org
 menu = TrueMove H
 title = Telecom>APAC - Thailand>Bangkok>TrueMove H (1219) - spd-bkk.trueinternet.co.th
 host = spd-bkk.trueinternet.co.th
+++++TrueOnlineTHBangkok
+menu = True Online
+title = Telecom>APAC - Thailand>Bangkok>True Online (33968) - spd-bkk1.trueinternet.co.th
+host = spd-bkk1.trueinternet.co.th
 
 +++ChiangMai
 menu = Chiang Mai
@@ -1859,6 +2808,10 @@ title = Telecom>APAC - Thailand>Chiang Mai
 menu = 3BB
 title = Telecom>APAC - Thailand>Chiang Mai>3BB (23249) - speedtest-cmi2.3bb.co.th
 host = speedtest-cmi2.3bb.co.th
+++++AISTHChiangMai
+menu = AIS
+title = Telecom>APAC - Thailand>Chiang Mai>AIS (10844) - speedtest-cmi1.ais-idc.net
+host = speedtest-cmi1.ais-idc.net
 ++++NTTHChiangMai
 menu = NT
 title = Telecom>APAC - Thailand>Chiang Mai>NT (47116) - cmintspeedtest.duckdns.org
@@ -1867,22 +2820,54 @@ host = cmintspeedtest.duckdns.org
 menu = TrueMove H
 title = Telecom>APAC - Thailand>Chiang Mai>TrueMove H (16396) - truemoveookla-cmi.trueinternet.co.th
 host = truemoveookla-cmi.trueinternet.co.th
+++++TrueOnlineTHChiangMai
+menu = True Online
+title = Telecom>APAC - Thailand>Chiang Mai>True Online (37243) - spd-cmi.trueinternet.co.th
+host = spd-cmi.trueinternet.co.th
+
++++Chonburi
+menu = Chonburi
+title = Telecom>APAC - Thailand>Chonburi
+++++ThreeBBTHChonburi
+menu = 3BB
+title = Telecom>APAC - Thailand>Chonburi>3BB (23118) - speedtest-cbi1.3bb.co.th
+host = speedtest-cbi1.3bb.co.th
+++++AISTHChonburi
+menu = AIS
+title = Telecom>APAC - Thailand>Chonburi>AIS (16128) - speedtest-cbi1.ais-idc.net
+host = speedtest-cbi1.ais-idc.net
+++++TrueMoveHTHChonburi
+menu = TrueMove H
+title = Telecom>APAC - Thailand>Chonburi>TrueMove H (16517) - truemoveookla-cbr.trueinternet.co.th
+host = truemoveookla-cbr.trueinternet.co.th
+++++TrueOnlineTHChonburi
+menu = True Online
+title = Telecom>APAC - Thailand>Chonburi>True Online (37242) - spd-cbr.trueinternet.co.th
+host = spd-cbr.trueinternet.co.th
 
 +++KhonKaen
 menu = Khon Kaen
 title = Telecom>APAC - Thailand>Khon Kaen
 ++++ThreeBBTHKhonKaen
 menu = 3BB
-title = Telecom>APAC - Thailand>Khon Kaen>3B (23519) - speedtest-kkn1.3bb.co.th
+title = Telecom>APAC - Thailand>Khon Kaen>3BB (23519) - speedtest-kkn1.3bb.co.th
 host = speedtest-kkn1.3bb.co.th
 ++++AISTHKhonKaen
 menu = AIS
 title = Telecom>APAC - Thailand>Khon Kaen>AIS (11195) - speedtest-kkn1.ais-idc.net
 host = speedtest-kkn1.ais-idc.net
+++++NTTHKhonKaen
+menu = NT
+title = Telecom>APAC - Thailand>Khon Kaen>NT (47118) - kknntspeedtest.duckdns.org
+host = kknntspeedtest.duckdns.org
 ++++TrueMoveHTHKhonKaen
 menu = TrueMove H
 title = Telecom>APAC - Thailand>Khon Kaen>TrueMove H (16508) - truemoveookla-kkn.trueinternet.co.th
 host = truemoveookla-kkn.trueinternet.co.th
+++++TrueOnlineTHKhonKaen
+menu = True Online
+title = Telecom>APAC - Thailand>Khon Kaen>True Online (37244) - spd-kkn.trueinternet.co.th
+host = spd-kkn.trueinternet.co.th
 
 +++NakhonRatchasima
 menu = Nakhon Ratchasima
@@ -1895,6 +2880,10 @@ host = speedtest-nma1.3bb.co.th
 menu = AIS
 title = Telecom>APAC - Thailand>Nakhon Ratchasima>AIS (17111) - speedtest-nma1.ais-idc.net
 host = speedtest-nma1.ais-idc.net
+++++TrueOnlineTHNakhonRatchasima
+menu = True Online
+title = Telecom>APAC - Thailand>Nakhon Ratchasima>True Online (38514) - spd-nkr.trueinternet.co.th
+host = spd-nkr.trueinternet.co.th
 
 +++Phitsanulok
 menu = Phitsanulok
@@ -1911,6 +2900,46 @@ host = speedtest-plk1.ais-idc.net
 menu = TrueMove H
 title = Telecom>APAC - Thailand>Phitsanulok>TrueMove H (16507) - truemoveookla-psn.trueinternet.co.th
 host = truemoveookla-psn.trueinternet.co.th
+++++TrueOnlineTHPhitsanulok
+menu = True Online
+title = Telecom>APAC - Thailand>Phitsanulok>True Online (37221) - spd-psn.trueinternet.co.th
+host = spd-psn.trueinternet.co.th
+
++++Phuket
+menu = Phuket
+title = Telecom>APAC - Thailand>Phuket
+++++ThreeBBTHPhuket
+menu = 3BB
+title = Telecom>APAC - Thailand>Phuket>3BB (24544) - speedtest-pkt1.3bb.co.th
+host = speedtest-pkt1.3bb.co.th
+++++AISTHPhuket
+menu = AIS
+title = Telecom>APAC - Thailand>Phuket>AIS (42135) - pktsp1.myaisfibre.com
+host = pktsp1.myaisfibre.com
+
++++Songkhla
+menu = Songkhla
+title = Telecom>APAC - Thailand>Songkhla
+++++ThreeBBTHSongkhla
+menu = 3BB
+title = Telecom>APAC - Thailand>Songkhla>3BB (24408) - speedtest-hyi1.3bb.co.th
+host = speedtest-hyi1.3bb.co.th
+++++AISTHSongkhla
+menu = AIS
+title = Telecom>APAC - Thailand>Songkhla>AIS (12059) - speedtest-hyi1.ais-idc.net
+host = speedtest-hyi1.ais-idc.net
+++++NTTHSongkhla
+menu = NT
+title = Telecom>APAC - Thailand>Songkhla>NT (47117) - hyintspeedtest.duckdns.org
+host = hyintspeedtest.duckdns.org
+++++TrueMoveHTHSongkhla
+menu = TrueMove H
+title = Telecom>APAC - Thailand>Songkhla>TrueMove H (16519) - truemoveookla-ska.trueinternet.co.th
+host = truemoveookla-ska.trueinternet.co.th
+++++TrueOnlineTHSongkhla
+menu = True Online
+title = Telecom>APAC - Thailand>Songkhla>True Online (37246) - spd-ska.trueinternet.co.th
+host = spd-ska.trueinternet.co.th
 
 +++SuratThani
 menu = Surat Thani
@@ -1927,11 +2956,31 @@ host = speedtest-sni1.ais-idc.net
 menu = TrueMove H
 title = Telecom>APAC - Thailand>Surat Thani>TrueMove H (61295) - spd-srt.trueinternet.co.th
 host = spd-srt.trueinternet.co.th
+++++TrueOnlineTHSuratThani
+menu = True Online
+title = Telecom>APAC - Thailand>Surat Thani>True Online (37245) - spd-srt2.trueinternet.co.th
+host = spd-srt2.trueinternet.co.th
 
 
 ++APACVietnam
 menu = APAC - Vietnam
 title = Telecom>APAC - Vietnam
+
++++CanTho
+menu = Can Tho
+title = Telecom>APAC - Vietnam>Can Tho
+++++MobiFoneVNCanTho
+menu = MobiFone
+title = Telecom>APAC - Vietnam>Can Tho>MobiFone (55529) - ct1.mobifone.vn
+host = ct1.mobifone.vn
+++++ViettelVNCanTho
+menu = Viettel
+title = Telecom>APAC - Vietnam>Can Tho>Viettel (59916) - cto-speedtest.viettelidc.com.vn
+host = cto-speedtest.viettelidc.com.vn
+++++VNPTVNCanTho
+menu = VNPT
+title = Telecom>APAC - Vietnam>Can Tho>VNPT (45567) - speedtest9.vtn.com.vn
+host = speedtest9.vtn.com.vn
 
 +++DaNang
 menu = Da Nang
@@ -1946,12 +2995,28 @@ title = Telecom>APAC - Vietnam>Da Nang>MobiFone (55435) - dn1.mobifone.vn
 host = dn1.mobifone.vn
 ++++ViettelVNDaNang
 menu = Viettel
-title = Telecom>APAC - Vietnam>Da Nang>Viette (10040) - speedtestkv2a.viettel.vn
+title = Telecom>APAC - Vietnam>Da Nang>Viettel (10040) - speedtestkv2a.viettel.vn
 host = speedtestkv2a.viettel.vn
 ++++VNPTVNDaNang
 menu = VNPT
 title = Telecom>APAC - Vietnam>Da Nang>VNPT (17756) - speedtest5.vtn.com.vn
 host = speedtest5.vtn.com.vn
+
++++HaiPhong
+menu = Hai Phong
+title = Telecom>APAC - Vietnam>Hai Phong
+++++MobiFoneVNHaiPhong
+menu = MobiFone
+title = Telecom>APAC - Vietnam>Hai Phong>MobiFone (55528) - hp2.mobifone.vn
+host = hp2.mobifone.vn
+++++ViettelVNHaiPhong
+menu = Viettel
+title = Telecom>APAC - Vietnam>Hai Phong>Viettel (59935) - hpg-speedtest.viettelidc.com.vn
+host = hpg-speedtest.viettelidc.com.vn
+++++VNPTVNHaiPhong
+menu = VNPT
+title = Telecom>APAC - Vietnam>Hai Phong>VNPT (45493) - speedtest7.vtn.com.vn
+host = speedtest7.vtn.com.vn
 
 +++Hanoi
 menu = Hanoi
@@ -1960,6 +3025,10 @@ title = Telecom>APAC - Vietnam>Hanoi
 menu = CMC Telecom
 title = Telecom>APAC - Vietnam>Hanoi>CMC Telecom (6342) - hnispeedtest.cmctelecom.vn
 host = hnispeedtest.cmctelecom.vn
+++++FPTTelecomVNHanoi
+menu = FPT Telecom
+title = Telecom>APAC - Vietnam>Hanoi>FPT Telecom (2552) - speedtesthn.fpt.vn
+host = speedtesthn.fpt.vn
 ++++MobiFoneVNHanoi
 menu = MobiFone
 title = Telecom>APAC - Vietnam>Hanoi>MobiFone (55434) - hn1.mobifone.vn
@@ -1968,6 +3037,10 @@ host = hn1.mobifone.vn
 menu = Viettel
 title = Telecom>APAC - Vietnam>Hanoi>Viettel (9903) - speedtestkv1a.viettel.vn
 host = speedtestkv1a.viettel.vn
+++++VNPTVNHanoi
+menu = VNPT
+title = Telecom>APAC - Vietnam>Hanoi>VNPT (17757) - speedtest2.vtn.com.vn
+host = speedtest2.vtn.com.vn
 
 +++Saigon
 menu = Saigon
@@ -1980,10 +3053,18 @@ host = speedtesthcm.fpt.vn
 menu = MobiFone
 title = Telecom>APAC - Vietnam>Saigon>MobiFone (55436) - sg1.mobifone.vn
 host = sg1.mobifone.vn
+++++SCTVVNSaigon
+menu = SCTV
+title = Telecom>APAC - Vietnam>Saigon>SCTV (56841) - hcm-ookla01.sctv.vn
+host = hcm-ookla01.sctv.vn
 ++++ViettelVNSaigon
-menu = Viettel
-title = Telecom>APAC - Vietnam>Saigon>Viettel (59917) - bdg-speedtest.viettelidc.com.vn
+menu = Viettel IDC
+title = Telecom>APAC - Vietnam>Saigon>Viettel IDC (59917) - bdg-speedtest.viettelidc.com.vn
 host = bdg-speedtest.viettelidc.com.vn
+++++ViettelNetworkVNSaigon
+menu = Viettel Network
+title = Telecom>APAC - Vietnam>Saigon>Viettel Network (26853) - speedtestkv3b.viettel.vn
+host = speedtestkv3b.viettel.vn
 ++++VietnamobileVNSaigon
 menu = Vietnamobile
 title = Telecom>APAC - Vietnam>Saigon>Vietnamobile (16749) - vnmhcmspt1.vietnamobile.com.vn
