@@ -31,6 +31,11 @@ menu = Akamai
 title = CDN>Akamai - www.akamai.com
 host = www.akamai.com
 
+++AlibabaCloudCDN
+menu = Alibaba Cloud CDN
+title = CDN>Alibaba Cloud CDN - gw.alicdn.com
+host = gw.alicdn.com
+
 ++AmazonCloudFront
 menu = Amazon CloudFront
 title = CDN>Amazon CloudFront - d3mduebighmd0u.cloudfront.net
@@ -40,6 +45,11 @@ host = d3mduebighmd0u.cloudfront.net
 menu = Apple CDN
 title = CDN>Apple CDN - updates-http.cdn-apple.com
 host = updates-http.cdn-apple.com
+
+++AzureFrontDoor
+menu = Azure Front Door
+title = CDN>Azure Front Door - res-2.cdn.office.net
+host = res-2.cdn.office.net
 
 ++Cloudflare
 menu = Cloudflare
@@ -55,11 +65,6 @@ host = www.fastly.com
 menu = Imperva
 title = CDN>Imperva - www.imperva.com
 host = www.imperva.com
-
-++StackPath
-menu = StackPath
-title = CDN>StackPath - www.stackpath.com
-host = www.stackpath.com
 
 
 
