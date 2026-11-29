@@ -1855,6 +1855,55 @@ title = Telecom>APAC - Australia>Townsville>Optus (10442) - speedtest-townsville
 host = speedtest-townsville.optusnet.com.au
 
 
+++APACCambodia
+menu = APAC - Cambodia
+title = Telecom>APAC - Cambodia
+
++++PhnomPenh
+menu = Phnom Penh
+title = Telecom>APAC - Cambodia>Phnom Penh
+++++CellcardKHPhnomPenh
+menu = Cellcard
+title = Telecom>APAC - Cambodia>Phnom Penh>Cellcard (13093) - speedtest.cellcard.com.kh
+host = speedtest.cellcard.com.kh
+++++EZECOMKHPhnomPenh
+menu = EZECOM
+title = Telecom>APAC - Cambodia>Phnom Penh>EZECOM (70348) - speedtest.ezecom.com.kh
+host = speedtest.ezecom.com.kh
+++++MekongNetKHPhnomPenh
+menu = MekongNet
+title = Telecom>APAC - Cambodia>Phnom Penh>MekongNet (10574) - speedtest.mekongnet.com.kh
+host = speedtest.mekongnet.com.kh
+++++MetfoneKHPhnomPenh
+menu = Metfone
+title = Telecom>APAC - Cambodia>Phnom Penh>Metfone (26126) - speedtestnewpnp.metfone.com.kh
+host = speedtestnewpnp.metfone.com.kh
+++++NeocomISPKHPhnomPenh
+menu = NeocomISP
+title = Telecom>APAC - Cambodia>Phnom Penh>NeocomISP (67762) - speedtest2.neocomisp.com
+host = speedtest2.neocomisp.com
+++++ONLINEKHPhnomPenh
+menu = ONLINE
+title = Telecom>APAC - Cambodia>Phnom Penh>ONLINE (67101) - speedtest10g.online.com.kh
+host = speedtest10g.online.com.kh
+++++SEATELKHPhnomPenh
+menu = SEATEL
+title = Telecom>APAC - Cambodia>Phnom Penh>SEATEL (30034) - speedtest.yes.com.kh
+host = speedtest.yes.com.kh
+++++SINETKHPhnomPenh
+menu = SINET
+title = Telecom>APAC - Cambodia>Phnom Penh>SINET (75974) - speedtest01.sinet.com.kh
+host = speedtest01.sinet.com.kh
+++++SmartAxiataKHPhnomPenh
+menu = Smart Axiata
+title = Telecom>APAC - Cambodia>Phnom Penh>Smart Axiata (12545) - speedtest.smart.com.kh
+host = speedtest.smart.com.kh
+++++TodayCommunicationKHPhnomPenh
+menu = Today Communication
+title = Telecom>APAC - Cambodia>Phnom Penh>Today Communication (10798) - sp1.today.com.kh
+host = sp1.today.com.kh
+
+
 ++APACChina
 menu = APAC - China
 title = Telecom>APAC - China
@@ -2483,6 +2532,55 @@ title = Telecom>APAC - Japan>Tokyo>Verizon (50467) - jp-nperf.verizon.net
 host = jp-nperf.verizon.net
 
 
+++APACLaos
+menu = APAC - Laos
+title = Telecom>APAC - Laos
+
++++MuangXai
+menu = Muang Xai
+title = Telecom>APAC - Laos>Muang Xai
+++++LaoTelecomLAMuangXai
+menu = Lao Telecom
+title = Telecom>APAC - Laos>Muang Xai>Lao Telecom (45929) - ooklaodx.laotel.com
+host = ooklaodx.laotel.com
+
++++Savannakhet
+menu = Savannakhet
+title = Telecom>APAC - Laos>Savannakhet
+++++LaoTelecomLASavannakhet
+menu = Lao Telecom
+title = Telecom>APAC - Laos>Savannakhet>Lao Telecom (45930) - ooklasvk.laotel.com
+host = ooklasvk.laotel.com
+
++++Vientiane
+menu = Vientiane
+title = Telecom>APAC - Laos>Vientiane
+++++APNetworkLAVientiane
+menu = AP Network
+title = Telecom>APAC - Laos>Vientiane>AP Network (64053) - speedtest.apnetwork.la
+host = speedtest.apnetwork.la
+++++BestTelecomLAVientiane
+menu = Best Telecom
+title = Telecom>APAC - Laos>Vientiane>Best Telecom (44049) - speedtest.besttelecom.la
+host = speedtest.besttelecom.la
+++++ETLLAVientiane
+menu = ETL
+title = Telecom>APAC - Laos>Vientiane>ETL (6999) - speedtest.etllao.com
+host = speedtest.etllao.com
+++++LaoTelecomLAVientiane
+menu = Lao Telecom
+title = Telecom>APAC - Laos>Vientiane>Lao Telecom (47463) - ooklavte.laotel.com
+host = ooklavte.laotel.com
+++++MangkoneTechnologyLAVientiane
+menu = Mangkone Technology
+title = Telecom>APAC - Laos>Vientiane>Mangkone Technology (26845) - speedtest.mangkone.com
+host = speedtest.mangkone.com
+++++UnitelLAVientiane
+menu = Unitel
+title = Telecom>APAC - Laos>Vientiane>Unitel (18509) - sp4.unitel.com.la
+host = sp4.unitel.com.la
+
+
 ++APACMalaysia
 menu = APAC - Malaysia
 title = Telecom>APAC - Malaysia
@@ -2603,6 +2701,71 @@ host = speedtest.rol.net.mv
 menu = SatLink
 title = Telecom>APAC - Maldives>Male>SatLink (42379) - speedtest.satlinkonline.com
 host = speedtest.satlinkonline.com
+
+
+++APACMyanmar
+menu = APAC - Myanmar
+title = Telecom>APAC - Myanmar
+
++++Mandalay
+menu = Mandalay
+title = Telecom>APAC - Myanmar>Mandalay
+++++MyanmarNetMMMandalay
+menu = MyanmarNet
+title = Telecom>APAC - Myanmar>Mandalay>MyanmarNet (6683) - sp1.myanmarnet.com
+host = sp1.myanmarnet.com
+++++OceanWaveMMMandalay
+menu = Ocean Wave
+title = Telecom>APAC - Myanmar>Mandalay>Ocean Wave (30010) - speedtest.mowcn.com
+host = speedtest.mowcn.com
+
++++Naypyidaw
+menu = Naypyidaw
+title = Telecom>APAC - Myanmar>Naypyidaw
+++++MMLinkMMNaypyidaw
+menu = mm-link
+title = Telecom>APAC - Myanmar>Naypyidaw>mm-link (18053) - speedtest.mm-link.net
+host = speedtest.mm-link.net
+
++++Tachileik
+menu = Tachileik
+title = Telecom>APAC - Myanmar>Tachileik
+++++IMNETMMTachileik
+menu = IMNET
+title = Telecom>APAC - Myanmar>Tachileik>IMNET (31886) - nettest.internetmaekhong.com
+host = nettest.internetmaekhong.com
+++++IQNetMMTachileik
+menu = IQ Net
+title = Telecom>APAC - Myanmar>Tachileik>IQ Net (61160) - speedtest.innovativequalityinternet.net
+host = speedtest.innovativequalityinternet.net
+
++++Yangon
+menu = Yangon
+title = Telecom>APAC - Myanmar>Yangon
+++++CampanaMMYangon
+menu = Campana
+title = Telecom>APAC - Myanmar>Yangon>Campana (38211) - sp3.campanaworks.com
+host = sp3.campanaworks.com
+++++FortuneBroadbandMMYangon
+menu = Fortune Broadband
+title = Telecom>APAC - Myanmar>Yangon>Fortune Broadband (59286) - speedtest.fortunebb.net
+host = speedtest.fortunebb.net
+++++MyanmarNetMMYangon
+menu = MyanmarNet
+title = Telecom>APAC - Myanmar>Yangon>MyanmarNet (40029) - sp4.myanmarnet.com
+host = sp4.myanmarnet.com
+++++MytelMMYangon
+menu = Mytel
+title = Telecom>APAC - Myanmar>Yangon>Mytel (46344) - speedtest-ygn.mytel.com.mm
+host = speedtest-ygn.mytel.com.mm
+++++TrueNETMMYangon
+menu = TrueNET
+title = Telecom>APAC - Myanmar>Yangon>TrueNET (24514) - truenetisp.net
+host = truenetisp.net
+++++UnilinkMMYangon
+menu = Unilink
+title = Telecom>APAC - Myanmar>Yangon>Unilink (62050) - unisp.unilink.com.mm
+host = unisp.unilink.com.mm
 
 
 ++APACNewZealand
