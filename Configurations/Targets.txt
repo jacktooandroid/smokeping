@@ -2580,6 +2580,31 @@ title = Telecom>APAC - Malaysia>Penang>U Mobile (56172) - speedtestpng.u.net.my
 host = speedtestpng.u.net.my
 
 
+++APACMaldives
+menu = APAC - Maldives
+title = Telecom>APAC - Maldives
+
++++Male
+menu = Male
+title = Telecom>APAC - Maldives>Male
+++++DhiraaguMVMale
+menu = Dhiraagu
+title = Telecom>APAC - Maldives>Male>Dhiraagu (61413) - speed.dhiraagu.com.mv
+host = speed.dhiraagu.com.mv
+++++OoredooMVMale
+menu = Ooredoo
+title = Telecom>APAC - Maldives>Male>Ooredoo (15434) - st01.ooredoo.mv
+host = st01.ooredoo.mv
+++++RaajjeOnlineMVMale
+menu = Raajje Online
+title = Telecom>APAC - Maldives>Male>Raajje Online (1428) - speedtest.rol.net.mv
+host = speedtest.rol.net.mv
+++++SatLinkMVMale
+menu = SatLink
+title = Telecom>APAC - Maldives>Male>SatLink (42379) - speedtest.satlinkonline.com
+host = speedtest.satlinkonline.com
+
+
 ++APACNewZealand
 menu = APAC - New Zealand
 title = Telecom>APAC - New Zealand
@@ -2587,34 +2612,119 @@ title = Telecom>APAC - New Zealand
 +++Auckland
 menu = Auckland
 title = Telecom>APAC - New Zealand>Auckland
+++++2degreesNZAuckland
+menu = 2degrees
+title = Telecom>APAC - New Zealand>Auckland>2degrees (5749) - akl1.linetest.nz
+host = akl1.linetest.nz
+++++ChorusNZAuckland
+menu = Chorus
+title = Telecom>APAC - New Zealand>Auckland>Chorus (28463) - sp.k99.net.nz
+host = sp.k99.net.nz
+++++KordiaNZAuckland
+menu = Kordia
+title = Telecom>APAC - New Zealand>Auckland>Kordia (14259) - speedtest.kordia.net.nz
+host = speedtest.kordia.net.nz
+++++MercuryNZAuckland
+menu = Mercury
+title = Telecom>APAC - New Zealand>Auckland>Mercury (36423) - ookla-akl.kinect.co.nz
+host = ookla-akl.kinect.co.nz
+++++OneNewZealandNZAuckland
+menu = One New Zealand
+title = Telecom>APAC - New Zealand>Auckland>One New Zealand (4953) - auckland.speedtest.one.nz
+host = auckland.speedtest.one.nz
+++++SkyBroadbandNZAuckland
+menu = Sky Broadband
+title = Telecom>APAC - New Zealand>Auckland>Sky Broadband (38177) - aklbroadbandcheck.sky.co.nz
+host = aklbroadbandcheck.sky.co.nz
 ++++SparkNZAuckland
 menu = Spark
 title = Telecom>APAC - New Zealand>Auckland>Spark (11327) - speedtest-auckland.spark.co.nz
 host = speedtest-auckland.spark.co.nz
-++++VocusNZAuckland
-menu = 2degrees
-title = Telecom>APAC - New Zealand>Auckland>2degrees (5749) - akl1.linetest.nz
-host = akl1.linetest.nz
+++++VoyagerNZAuckland
+menu = Voyager
+title = Telecom>APAC - New Zealand>Auckland>Voyager (18822) - speedtest1-mod.vygr.net
+host = speedtest1-mod.vygr.net
 
 +++Christchurch
 menu = Christchurch
 title = Telecom>APAC - New Zealand>Christchurch
+++++2degreesNZChristchurch
+menu = 2degrees
+title = Telecom>APAC - New Zealand>Christchurch>2degrees (7317) - chch1.linetest.nz
+host = chch1.linetest.nz
+++++OneNewZealandNZChristchurch
+menu = One New Zealand
+title = Telecom>APAC - New Zealand>Christchurch>One New Zealand (4934) - christchurch.speedtest.one.nz
+host = christchurch.speedtest.one.nz
+++++SkyBroadbandNZChristchurch
+menu = Sky Broadband
+title = Telecom>APAC - New Zealand>Christchurch>Sky Broadband (41663) - chchbroadbandcheck.sky.co.nz
+host = chchbroadbandcheck.sky.co.nz
 ++++SparkNZChristchurch
 menu = Spark
 title = Telecom>APAC - New Zealand>Christchurch>Spark (11328) - speedtest-christchurch.spark.co.nz
 host = speedtest-christchurch.spark.co.nz
-++++VocusNZChristchurch
-menu = 2degrees
-title = Telecom>APAC - New Zealand>Christchurch>2degrees (7317) - chch1.linetest.nz
-host = chch1.linetest.nz
+++++VoyagerNZChristchurch
+menu = Voyager
+title = Telecom>APAC - New Zealand>Christchurch>Voyager (60880) - speedtest1-chc.vygr.net
+host = speedtest1-chc.vygr.net
+
++++Dunedin
+menu = Dunedin
+title = Telecom>APAC - New Zealand>Dunedin
+++++UnifoneNZDunedin
+menu = Unifone
+title = Telecom>APAC - New Zealand>Dunedin>Unifone (12037) - speedtest.unifone.net.nz
+host = speedtest.unifone.net.nz
 
 +++Wellington
 menu = Wellington
 title = Telecom>APAC - New Zealand>Wellington
+++++NOWNZWellington
+menu = NOW
+title = Telecom>APAC - New Zealand>Wellington>NOW (64400) - ooklanow-wgn.as55850.net
+host = ooklanow-wgn.as55850.net
+++++OneNewZealandNZWellington
+menu = One New Zealand
+title = Telecom>APAC - New Zealand>Wellington>One New Zealand (4954) - wellington.speedtest.one.nz
+host = wellington.speedtest.one.nz
 ++++SparkNZWellington
 menu = Spark
 title = Telecom>APAC - New Zealand>Wellington>Spark (11326) - speedtest-wellington.spark.co.nz
 host = speedtest-wellington.spark.co.nz
+++++VoyagerNZWellington
+menu = Voyager
+title = Telecom>APAC - New Zealand>Wellington>Voyager (61718) - speedtest1-xdc.vygr.net
+host = speedtest1-xdc.vygr.net
+
+
+++APACPapuaNewGuinea
+menu = APAC - Papua New Guinea
+title = Telecom>APAC - Papua New Guinea
+
++++Lae
+menu = Lae
+title = Telecom>APAC - Papua New Guinea>Lae
+++++VodafonePGLae
+menu = Vodafone
+title = Telecom>APAC - Papua New Guinea>Lae>Vodafone (58584) - speedtest.lae.vodafone.com.pg
+host = speedtest.lae.vodafone.com.pg
+
++++PortMoresby
+menu = Port Moresby
+title = Telecom>APAC - Papua New Guinea>Port Moresby
+++++DigicelPGPortMoresby
+menu = Digicel
+title = Telecom>APAC - Papua New Guinea>Port Moresby>Digicel (25860) - speedtest2.online.net.pg
+host = speedtest2.online.net.pg
+++++PNGDataCoPGPortMoresby
+menu = PNG DataCo
+title = Telecom>APAC - Papua New Guinea>Port Moresby>PNG DataCo (52047) - ookla1.pngdataco.net.pg
+host = ookla1.pngdataco.net.pg
+++++VodafonePGPortMoresby
+menu = Vodafone
+title = Telecom>APAC - Papua New Guinea>Port Moresby>Vodafone (42900) - speedtest.pom.vodafone.com.pg
+host = speedtest.pom.vodafone.com.pg
 
 
 ++APACPhilippines
@@ -2806,6 +2916,59 @@ host = seoul.speedtest.gslnetworks.com
 menu = MOACK
 title = Telecom>APAC - South Korea>Seoul>MOACK (67564) - speedtest.moack.co.kr
 host = speedtest.moack.co.kr
+
+
+++APACSriLanka
+menu = APAC - Sri Lanka
+title = Telecom>APAC - Sri Lanka
+
++++Anuradhapura
+menu = Anuradhapura
+title = Telecom>APAC - Sri Lanka>Anuradhapura
+++++MobitelLKAnuradhapura
+menu = Mobitel
+title = Telecom>APAC - Sri Lanka>Anuradhapura>Mobitel (21051) - speedtest2.mobitel.lk
+host = speedtest2.mobitel.lk
+
++++Colombo
+menu = Colombo
+title = Telecom>APAC - Sri Lanka>Colombo
+++++DialogLKColombo
+menu = Dialog
+title = Telecom>APAC - Sri Lanka>Colombo>Dialog (11442) - ookla1.dialog.lk
+host = ookla1.dialog.lk
+++++HutchLKColombo
+menu = Hutch
+title = Telecom>APAC - Sri Lanka>Colombo>Hutch (31312) - wplsp.hutch.lk
+host = wplsp.hutch.lk
+++++LankaComLKColombo
+menu = LankaCom
+title = Telecom>APAC - Sri Lanka>Colombo>LankaCom (67214) - speedtest2.lankacom.net
+host = speedtest2.lankacom.net
+++++MobitelLKColombo
+menu = Mobitel
+title = Telecom>APAC - Sri Lanka>Colombo>Mobitel (12329) - ookla.mobitel.lk
+host = ookla.mobitel.lk
+++++SriLankaTelecomLKColombo
+menu = Sri Lanka Telecom
+title = Telecom>APAC - Sri Lanka>Colombo>Sri Lanka Telecom (60181) - hqspeedtest2.slt.lk
+host = hqspeedtest2.slt.lk
+
++++Homagama
+menu = Homagama
+title = Telecom>APAC - Sri Lanka>Homagama
+++++HutchLKHomagama
+menu = Hutch
+title = Telecom>APAC - Sri Lanka>Homagama>Hutch (73630) - ptpsp.hutch.lk
+host = ptpsp.hutch.lk
+
++++Veravil
+menu = Veravil
+title = Telecom>APAC - Sri Lanka>Veravil
+++++DialogLKVeravil
+menu = Dialog
+title = Telecom>APAC - Sri Lanka>Veravil>Dialog (17290) - ookla3.dialog.lk
+host = ookla3.dialog.lk
 
 
 ++APACThailand
@@ -3114,6 +3277,71 @@ title = Telecom>APAC - Vietnam>Saigon>VNPT (17758) - speedtest3.vtn.com.vn
 host = speedtest3.vtn.com.vn
 
 
+++EMEAAustria
+menu = EMEA - Austria
+title = Telecom>EMEA - Austria
+
++++Graz
+menu = Graz
+title = Telecom>EMEA - Austria>Graz
+++++CitycomATGraz
+menu = Citycom
+title = Telecom>EMEA - Austria>Graz>Citycom (3645) - speedtest.citycom-austria.com
+host = speedtest.citycom-austria.com
+
++++Innsbruck
+menu = Innsbruck
+title = Telecom>EMEA - Austria>Innsbruck
+++++IKBATInnsbruck
+menu = IKB
+title = Telecom>EMEA - Austria>Innsbruck>IKB (63259) - speedtest02.ikbnet.at
+host = speedtest02.ikbnet.at
+
++++Klagenfurt
+menu = Klagenfurt
+title = Telecom>EMEA - Austria>Klagenfurt
+++++AMANetwoRXATKlagenfurt
+menu = AMA netwoRX
+title = Telecom>EMEA - Austria>Klagenfurt>AMA netwoRX (72709) - speed04.ama-networx.net
+host = speed04.ama-networx.net
+
++++Linz
+menu = Linz
+title = Telecom>EMEA - Austria>Linz
+++++LIWESTATLinz
+menu = LIWEST
+title = Telecom>EMEA - Austria>Linz>LIWEST (818) - speedcheck.liwest.at
+host = speedcheck.liwest.at
+
++++Salzburg
+menu = Salzburg
+title = Telecom>EMEA - Austria>Salzburg
+++++SalzburgAGATSalzburg
+menu = Salzburg AG
+title = Telecom>EMEA - Austria>Salzburg>Salzburg AG (75085) - speedy-ookla.cablelink.at
+host = speedy-ookla.cablelink.at
+
++++Vienna
+menu = Vienna
+title = Telecom>EMEA - Austria>Vienna
+++++DreiATVienna
+menu = Drei
+title = Telecom>EMEA - Austria>Vienna>Drei (1738) - speedtest.drei.at
+host = speedtest.drei.at
+++++FoniraATVienna
+menu = Fonira
+title = Telecom>EMEA - Austria>Vienna>Fonira (15152) - speedtest.fonira.at
+host = speedtest.fonira.at
+++++MagentaATVienna
+menu = Magenta
+title = Telecom>EMEA - Austria>Vienna>Magenta (69855) - speedtest-sa.magenta.at
+host = speedtest-sa.magenta.at
+++++WienEnergieATVienna
+menu = Wien Energie
+title = Telecom>EMEA - Austria>Vienna>Wien Energie (63719) - speedtest.ftth.wien
+host = speedtest.ftth.wien
+
+
 ++EMEADenmark
 menu = EMEA - Denmark
 title = Telecom>EMEA - Denmark
@@ -3133,6 +3361,42 @@ title = Telecom>EMEA - Denmark>Copenhagen
 menu = Telenor
 title = Telecom>EMEA - Denmark>Copenhagen>Telenor (22910) - hyperspeed.telenor.dk
 host = hyperspeed.telenor.dk
+
++++FaroeIslands
+menu = Faroe Islands
+title = Telecom>EMEA - Denmark>Faroe Islands
+
+++++Hvalba
+menu = Hvalba
+title = Telecom>EMEA - Denmark>Faroe Islands>Hvalba
++++++SudurnetFOHvalba
+menu = Sudurnet
+title = Telecom>EMEA - Denmark>Faroe Islands>Hvalba>Sudurnet (58523) - sp.sudurnet.fo
+host = sp.sudurnet.fo
+
+++++Torshavn
+menu = Torshavn
+title = Telecom>EMEA - Denmark>Faroe Islands>Torshavn
++++++NEMAFOTorshavn
+menu = NEMA
+title = Telecom>EMEA - Denmark>Faroe Islands>Torshavn>NEMA (22203) - speedtest.nema.fo
+host = speedtest.nema.fo
+
++++Greenland
+menu = Greenland
+title = Telecom>EMEA - Denmark>Greenland
+
+++++Nuuk
+menu = Nuuk
+title = Telecom>EMEA - Denmark>Greenland>Nuuk
++++++NanoqMediaGLNuuk
+menu = Nanoq Media
+title = Telecom>EMEA - Denmark>Greenland>Nuuk>Nanoq Media (38220) - speedtest.nanoqmedia.gl
+host = speedtest.nanoqmedia.gl
++++++TusassGLNuuk
+menu = Tusass
+title = Telecom>EMEA - Denmark>Greenland>Nuuk>Tusass (50932) - speedtest.tusass.gl
+host = speedtest.tusass.gl
 
 
 ++EMEAFrance
@@ -3263,6 +3527,51 @@ host = mchn-tc.wsqm.telekom-dienste.de
 menu = O2
 title = Telecom>EMEA - Germany>Munich>O2 (73634) - ookla.muc-02.testpub.telefonica.de
 host = ookla.muc-02.testpub.telefonica.de
+
+
+++EMEAIceland
+menu = EMEA - Iceland
+title = Telecom>EMEA - Iceland
+
++++Egilsstadir
+menu = Egilsstadir
+title = Telecom>EMEA - Iceland>Egilsstadir
+++++AusturljosISEgilsstadir
+menu = Austurljos
+title = Telecom>EMEA - Iceland>Egilsstadir>Austurljos (75968) - speedtest.austurljos.is
+host = speedtest.austurljos.is
+
++++Isafjordur
+menu = Isafjordur
+title = Telecom>EMEA - Iceland>Isafjordur
+++++SnerpaISIsafjordur
+menu = Snerpa
+title = Telecom>EMEA - Iceland>Isafjordur>Snerpa (67644) - speed.snerpa.is
+host = speed.snerpa.is
+
++++Reykjavik
+menu = Reykjavik
+title = Telecom>EMEA - Iceland>Reykjavik
+++++LjosleidarinnISReykjavik
+menu = Ljosleidarinn
+title = Telecom>EMEA - Iceland>Reykjavik>Ljosleidarinn (12720) - speedtest01.gagnaveita.is
+host = speedtest01.gagnaveita.is
+++++MilaISReykjavik
+menu = Mila
+title = Telecom>EMEA - Iceland>Reykjavik>Mila (59704) - speedtest.mila.is
+host = speedtest.mila.is
+++++NovaISReykjavik
+menu = Nova
+title = Telecom>EMEA - Iceland>Reykjavik>Nova (68407) - speedtest05.nova.is
+host = speedtest05.nova.is
+++++SiminnISReykjavik
+menu = Siminn
+title = Telecom>EMEA - Iceland>Reykjavik>Siminn (4818) - speedtest.siminn.is
+host = speedtest.siminn.is
+++++TengduISReykjavik
+menu = Tengdu
+title = Telecom>EMEA - Iceland>Reykjavik>Tengdu (70705) - speedtest.tengdu.is
+host = speedtest.tengdu.is
 
 
 ++EMEAIran
@@ -3452,6 +3761,131 @@ title = Telecom>EMEA - Italy>Rome>WindTre (29317) - speedtest1.windtre.it
 host = speedtest1.windtre.it
 
 
+++EMEAKazakhstan
+menu = EMEA - Kazakhstan
+title = Telecom>EMEA - Kazakhstan
+
++++Aktau
+menu = Aktau
+title = Telecom>EMEA - Kazakhstan>Aktau
+++++FreedomTelecomKZAktau
+menu = Freedom Telecom
+title = Telecom>EMEA - Kazakhstan>Aktau>Freedom Telecom (72077) - aktau-01.speedtest.telco.ftel.kz
+host = aktau-01.speedtest.telco.ftel.kz
+++++KazakhtelecomKZAktau
+menu = Kazakhtelecom
+title = Telecom>EMEA - Kazakhstan>Aktau>Kazakhtelecom (37170) - speedtest.aktau.telecom.kz
+host = speedtest.aktau.telecom.kz
+++++Tele2ALTELKZAktau
+menu = Tele2/ALTEL
+title = Telecom>EMEA - Kazakhstan>Aktau>Tele2/ALTEL (27341) - speedtest25.altel.kz
+host = speedtest25.altel.kz
+
++++Aktobe
+menu = Aktobe
+title = Telecom>EMEA - Kazakhstan>Aktobe
+++++KazakhtelecomKZAktobe
+menu = Kazakhtelecom
+title = Telecom>EMEA - Kazakhstan>Aktobe>Kazakhtelecom (37149) - speedtest.aktobe.telecom.kz
+host = speedtest.aktobe.telecom.kz
+++++Tele2ALTELKZAktobe
+menu = Tele2/ALTEL
+title = Telecom>EMEA - Kazakhstan>Aktobe>Tele2/ALTEL (9027) - speedtest5.altel.kz
+host = speedtest5.altel.kz
+++++TranstelecomKZAktobe
+menu = Transtelecom
+title = Telecom>EMEA - Kazakhstan>Aktobe>Transtelecom (51888) - speedtest003.ttc.kz
+host = speedtest003.ttc.kz
+
++++Almaty
+menu = Almaty
+title = Telecom>EMEA - Kazakhstan>Almaty
+++++AlmaTVKZAlmaty
+menu = Alma-TV
+title = Telecom>EMEA - Kazakhstan>Almaty>Alma-TV (5818) - speedtest2.almanet.kz
+host = speedtest2.almanet.kz
+++++ASTELKZAlmaty
+menu = ASTEL
+title = Telecom>EMEA - Kazakhstan>Almaty>ASTEL (48638) - alm-st.astel.kz
+host = alm-st.astel.kz
+++++BeelineKZAlmaty
+menu = Beeline
+title = Telecom>EMEA - Kazakhstan>Almaty>Beeline (41407) - alm-st10g.2day.kz
+host = alm-st10g.2day.kz
+++++FreedomTelecomKZAlmaty
+menu = Freedom Telecom
+title = Telecom>EMEA - Kazakhstan>Almaty>Freedom Telecom (58236) - almaty-01.speedtest.telco.ftel.kz
+host = almaty-01.speedtest.telco.ftel.kz
+++++KazakhtelecomKZAlmaty
+menu = Kazakhtelecom
+title = Telecom>EMEA - Kazakhstan>Almaty>Kazakhtelecom (38516) - speedtest.almaty.telecom.kz
+host = speedtest.almaty.telecom.kz
+++++Tele2ALTELKZAlmaty
+menu = Tele2/ALTEL
+title = Telecom>EMEA - Kazakhstan>Almaty>Tele2/ALTEL (4962) - speedtest.altel.kz
+host = speedtest.altel.kz
+++++TranstelecomKZAlmaty
+menu = Transtelecom
+title = Telecom>EMEA - Kazakhstan>Almaty>Transtelecom (50257) - speedtest002.ttc.kz
+host = speedtest002.ttc.kz
+
++++Astana
+menu = Astana
+title = Telecom>EMEA - Kazakhstan>Astana
+++++BeelineKZAstana
+menu = Beeline
+title = Telecom>EMEA - Kazakhstan>Astana>Beeline (5078) - nur-st10g.2day.kz
+host = nur-st10g.2day.kz
+++++FreedomTelecomKZAstana
+menu = Freedom Telecom
+title = Telecom>EMEA - Kazakhstan>Astana>Freedom Telecom (72320) - astana-01.speedtest.telco.ftel.kz
+host = astana-01.speedtest.telco.ftel.kz
+++++KazakhtelecomKZAstana
+menu = Kazakhtelecom
+title = Telecom>EMEA - Kazakhstan>Astana>Kazakhtelecom (38307) - speedtest.astana.telecom.kz
+host = speedtest.astana.telecom.kz
+++++KcellKZAstana
+menu = Kcell
+title = Telecom>EMEA - Kazakhstan>Astana>Kcell (2802) - ast-st-01.kcell.kz
+host = ast-st-01.kcell.kz
+++++Tele2ALTELKZAstana
+menu = Tele2/ALTEL
+title = Telecom>EMEA - Kazakhstan>Astana>Tele2/ALTEL (27344) - speedtest2.altel.kz
+host = speedtest2.altel.kz
+
++++Oskemen
+menu = Oskemen
+title = Telecom>EMEA - Kazakhstan>Oskemen
+++++AlmaTVKZOskemen
+menu = Alma-TV
+title = Telecom>EMEA - Kazakhstan>Oskemen>Alma-TV (72960) - speedtest1.ust.almanet.kz
+host = speedtest1.ust.almanet.kz
+++++KazakhtelecomKZOskemen
+menu = Kazakhtelecom
+title = Telecom>EMEA - Kazakhstan>Oskemen>Kazakhtelecom (37166) - speedtest.ustkamenogorsk.telecom.kz
+host = speedtest.ustkamenogorsk.telecom.kz
+++++Tele2ALTELKZOskemen
+menu = Tele2/ALTEL
+title = Telecom>EMEA - Kazakhstan>Oskemen>Tele2/ALTEL (9031) - speedtest13.altel.kz
+host = speedtest13.altel.kz
+
++++Shymkent
+menu = Shymkent
+title = Telecom>EMEA - Kazakhstan>Shymkent
+++++BeelineKZShymkent
+menu = Beeline
+title = Telecom>EMEA - Kazakhstan>Shymkent>Beeline (7087) - shm-st10g.2day.kz
+host = shm-st10g.2day.kz
+++++KazakhtelecomKZShymkent
+menu = Kazakhtelecom
+title = Telecom>EMEA - Kazakhstan>Shymkent>Kazakhtelecom (37162) - speedtest.shimkent.telecom.kz
+host = speedtest.shimkent.telecom.kz
+++++Tele2ALTELKZShymkent
+menu = Tele2/ALTEL
+title = Telecom>EMEA - Kazakhstan>Shymkent>Tele2/ALTEL (9028) - speedtest7.altel.kz
+host = speedtest7.altel.kz
+
+
 ++EMEAMauritius
 menu = EMEA - Mauritius
 title = Telecom>EMEA - Mauritius
@@ -3515,13 +3949,73 @@ host = speedtest.spl.vodafone.nl
 menu = EMEA - Norway
 title = Telecom>EMEA - Norway
 
++++Alta
+menu = Alta
+title = Telecom>EMEA - Norway>Alta
+++++ElteleNOAlta
+menu = Eltele
+title = Telecom>EMEA - Norway>Alta>Eltele (3433) - speedo.eltele.no
+host = speedo.eltele.no
+
++++Bergen
+menu = Bergen
+title = Telecom>EMEA - Norway>Bergen
+++++AVURNOBergen
+menu = AVUR
+title = Telecom>EMEA - Norway>Bergen>AVUR (18987) - ookla-bgo.net.avur.no
+host = ookla-bgo.net.avur.no
+
++++Bodo
+menu = Bodo
+title = Telecom>EMEA - Norway>Bodo
+++++AltiboxNOBodo
+menu = Altibox
+title = Telecom>EMEA - Norway>Bodo>Altibox (64501) - boospeedtestben1.altibox.net
+host = boospeedtestben1.altibox.net
+++++GlobalConnectNOBodo
+menu = GlobalConnect
+title = Telecom>EMEA - Norway>Bodo>GlobalConnect (31827) - boo.speedtest.as2116.net
+host = boo.speedtest.as2116.net
+
 +++Oslo
 menu = Oslo
 title = Telecom>EMEA - Norway>Oslo
+++++AltiboxNOOslo
+menu = Altibox
+title = Telecom>EMEA - Norway>Oslo>Altibox (64051) - ulvspeedtestben1.altibox.net
+host = ulvspeedtestben1.altibox.net
+++++BroadnetNOOslo
+menu = Broadnet
+title = Telecom>EMEA - Norway>Oslo>Broadnet (11787) - osl.speedtest.as2116.net
+host = osl.speedtest.as2116.net
+++++NextGenTelNOOslo
+menu = NextGenTel
+title = Telecom>EMEA - Norway>Oslo>NextGenTel (8018) - speedtest.nextgentel.no
+host = speedtest.nextgentel.no
 ++++TelenorNOOslo
 menu = Telenor
 title = Telecom>EMEA - Norway>Oslo>Telenor (12919) - test.telenor.net
 host = test.telenor.net
+
++++Stavanger
+menu = Stavanger
+title = Telecom>EMEA - Norway>Stavanger
+++++AltiboxNOStavanger
+menu = Altibox
+title = Telecom>EMEA - Norway>Stavanger>Altibox (63997) - gmspeedtestben1.altibox.net
+host = gmspeedtestben1.altibox.net
+
++++Trondheim
+menu = Trondheim
+title = Telecom>EMEA - Norway>Trondheim
+++++AltiboxNOTrondheim
+menu = Altibox
+title = Telecom>EMEA - Norway>Trondheim>Altibox (64132) - mohspeedtestben1.altibox.net
+host = mohspeedtestben1.altibox.net
+++++NTENOTrondheim
+menu = NTE
+title = Telecom>EMEA - Norway>Trondheim>NTE (25483) - speedtest02.nteb.no
+host = speedtest02.nteb.no
 
 
 ++EMEAOman
@@ -4015,9 +4509,29 @@ host = testvelocidadval.orange.es
 menu = EMEA - Sweden
 title = Telecom>EMEA - Sweden
 
++++Gothenburg
+menu = Gothenburg
+title = Telecom>EMEA - Sweden>Gothenburg
+++++BahnhofSEGothenburg
+menu = Bahnhof
+title = Telecom>EMEA - Sweden>Gothenburg>Bahnhof (34190) - gbg-shg-speedtest1.bahnhof.net
+host = gbg-shg-speedtest1.bahnhof.net
+++++TelenorSEGothenburg
+menu = Telenor
+title = Telecom>EMEA - Sweden>Gothenburg>Telenor (35925) - speedtest.gbg.telenor.se
+host = speedtest.gbg.telenor.se
+
 +++Malmo
 menu = Malmo
 title = Telecom>EMEA - Sweden>Malmo
+++++BahnhofSEMalmo
+menu = Bahnhof
+title = Telecom>EMEA - Sweden>Malmo>Bahnhof (34338) - mmo-spv-speedtest1.bahnhof.net
+host = mmo-spv-speedtest1.bahnhof.net
+++++Bredband2SEMalmo
+menu = Bredband2
+title = Telecom>EMEA - Sweden>Malmo>Bredband2 (40277) - speedtest01.bredband2.se
+host = speedtest01.bredband2.se
 ++++TelenorSEMalmo
 menu = Telenor
 title = Telecom>EMEA - Sweden>Malmo>Telenor (35926) - speedtest.mlm.telenor.se
@@ -4026,6 +4540,22 @@ host = speedtest.mlm.telenor.se
 +++Stockholm
 menu = Stockholm
 title = Telecom>EMEA - Sweden>Stockholm
+++++BahnhofSEStockholm
+menu = Bahnhof
+title = Telecom>EMEA - Sweden>Stockholm>Bahnhof (75545) - sto-gul-speedtest1.bahnhof.net
+host = sto-gul-speedtest1.bahnhof.net
+++++RETNSEStockholm
+menu = RETN
+title = Telecom>EMEA - Sweden>Stockholm>RETN (32926) - speedtest-sto.retn.net
+host = speedtest-sto.retn.net
+++++SUNETSEStockholm
+menu = SUNET
+title = Telecom>EMEA - Sweden>Stockholm>SUNET (26852) - fd.sunet.se
+host = fd.sunet.se
+++++Tele2SEStockholm
+menu = Tele2
+title = Telecom>EMEA - Sweden>Stockholm>Tele2 (6061) - stb-speedtest-1.tele2.net
+host = stb-speedtest-1.tele2.net
 ++++TelenorSEStockholm
 menu = Telenor
 title = Telecom>EMEA - Sweden>Stockholm>Telenor (34441) - speedtest.telenor.se
@@ -4034,6 +4564,22 @@ host = speedtest.telenor.se
 menu = Telia
 title = Telecom>EMEA - Sweden>Stockholm>Telia (45936) - se-speedt02.hy.nis.telia.net
 host = se-speedt02.hy.nis.telia.net
+
++++Sundsvall
+menu = Sundsvall
+title = Telecom>EMEA - Sweden>Sundsvall
+++++BahnhofSESundsvall
+menu = Bahnhof
+title = Telecom>EMEA - Sweden>Sundsvall>Bahnhof (34608) - svl-frg-speedtest1.bahnhof.net
+host = svl-frg-speedtest1.bahnhof.net
+
++++Umea
+menu = Umea
+title = Telecom>EMEA - Sweden>Umea
+++++84GramsSEUmea
+menu = 84 Grams
+title = Telecom>EMEA - Sweden>Umea>84 Grams (60270) - speedtest-ume.84grams.net
+host = speedtest-ume.84grams.net
 
 
 ++EMEASwitzerland
@@ -4303,6 +4849,38 @@ title = Telecom>EMEA - United Kingdom>Edinburgh
 menu = Vodafone
 title = Telecom>EMEA - United Kingdom>Edinburgh>Vodafone (38157) - speedtest-edinburgh.vodafone.co.uk
 host = speedtest-edinburgh.vodafone.co.uk
+
++++Guernsey
+menu = Guernsey
+title = Telecom>EMEA - United Kingdom>Guernsey
+++++SureGGStPeterPort
+menu = Sure
+title = Telecom>EMEA - United Kingdom>Guernsey>St Peter Port>Sure (61124) - gsyspeedtest.isp.sure.com
+host = gsyspeedtest.isp.sure.com
+
++++IsleOfMan
+menu = Isle of Man
+title = Telecom>EMEA - United Kingdom>Isle of Man
+++++BluewaveIMDouglas
+menu = Bluewave
+title = Telecom>EMEA - United Kingdom>Isle of Man>Douglas>Bluewave (37675) - speedtest.bwc.im
+host = speedtest.bwc.im
+++++ManxTelecomIMDouglas
+menu = Manx Telecom
+title = Telecom>EMEA - United Kingdom>Isle of Man>Douglas>Manx Telecom (3778) - speedtest.manx.net
+host = speedtest.manx.net
+
++++Jersey
+menu = Jersey
+title = Telecom>EMEA - United Kingdom>Jersey
+++++HomenetJEStHelier
+menu = Homenet
+title = Telecom>EMEA - United Kingdom>Jersey>St Helier>Homenet (68439) - speedtest.homenet.je
+host = speedtest.homenet.je
+++++JTGlobalJEStHelier
+menu = JT Global
+title = Telecom>EMEA - United Kingdom>Jersey>St Helier>JT Global (26312) - speedtest.jtglobal.com
+host = speedtest.jtglobal.com
 
 +++London
 menu = London
