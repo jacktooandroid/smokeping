@@ -1,4 +1,4 @@
-#Updated 2026-11-29
+#Updated 2026-12-02
 *** Targets ***
 
 probe = FPing
@@ -5108,60 +5108,33 @@ title = University
 menu = Australia
 title = University>Australia
 
-+++AARNet
-menu = AARNet
-title = University>Australia>AARNet
-++++AARNetEduroam1
-menu = Eduroam 1
-title = University>Australia>AARNet>Eduroam 1 - eduroam-au-1.anycast.aarnet.net.au
-host = eduroam-au-1.anycast.aarnet.net.au
-++++AARNetEduroam2
-menu = Eduroam 2
-title = University>Australia>AARNet>Eduroam 2 - eduroam-au-2.anycast.aarnet.net.au
-host = eduroam-au-2.anycast.aarnet.net.au
-
 +++AustralianNationalUniversity
 menu = Australian National University
-title = University>Australia>Australian National University
-++++AustralianNationalUniversityVPN
-menu = VPN
-title = University>Australia>Australian National University>VPN - student-access.anu.edu.au
+title = University>Australia>Australian National University - student-access.anu.edu.au
 host = student-access.anu.edu.au
-
 +++MonashUniversity
 menu = Monash University
-title = University>Australia>Monash University
-++++MonashUniversityEduroam
-menu = Eduroam
-title = University>Australia>Monash University>Eduroam - eduroam.monash.edu
-host = eduroam.monash.edu
-++++MonashUniversityVPN
-menu = VPN
-title = University>Australia>Monash University>VPN - vpn.gp.monash.edu
+title = University>Australia>Monash University - vpn.gp.monash.edu
 host = vpn.gp.monash.edu
-
 +++UniversityofAdelaide
 menu = University of Adelaide
-title = University>Australia>University of Adelaide
-++++UniversityofAdelaideVPN
-menu = VPN
-title = University>Australia>University of Adelaide>VPN - remote.adelaide.edu.au
+title = University>Australia>University of Adelaide - remote.adelaide.edu.au
 host = remote.adelaide.edu.au
-
++++UniversityofMelbourne
+menu = University of Melbourne
+title = University>Australia>University of Melbourne - vpn.unimelb.edu.au
+host = vpn.unimelb.edu.au
++++UniversityofNewSouthWales
+menu = University of New South Wales
+title = University>Australia>University of New South Wales - ra.vpn.unsw.edu.au
+host = ra.vpn.unsw.edu.au
 +++UniversityofQueensland
 menu = University of Queensland
-title = University>Australia>University of Queensland
-++++UniversityofQueenslandVPN
-menu = VPN
-title = University>Australia>University of Queensland>VPN - vpn.uq.edu.au
+title = University>Australia>University of Queensland - vpn.uq.edu.au
 host = vpn.uq.edu.au
-
 +++UniversityofSydney
 menu = University of Sydney
-title = University>Australia>University of Sydney
-++++UniversityofSydneyVPN
-menu = VPN
-title = University>Australia>University of Sydney>VPN - vpn.sydney.edu.au
+title = University>Australia>University of Sydney - vpn.sydney.edu.au
 host = vpn.sydney.edu.au
 
 
@@ -5171,36 +5144,116 @@ title = University>Canada
 
 +++McGillUniversity
 menu = McGill University
-title = University>Canada>McGill University
-++++McGillUniversityVPN
-menu = VPN
-title = University>Canada>McGill University>VPN - securevpn.mcgill.ca
+title = University>Canada>McGill University - securevpn.mcgill.ca
 host = securevpn.mcgill.ca
-
-+++UniversityofBritishColumbia
-menu = University of British Columbia
-title = University>Canada>University of British Columbia
-++++UniversityofBritishColumbiaVPN
-menu = VPN
-title = University>Canada>University of British Columbia>VPN - myvpn.ubc.ca
++++UniversityofBritishColumbiaVPNOkanagan
+menu = University of British Columbia (Okanagan)
+title = University>Canada>University of British Columbia (Okanagan) - myvpn.ok.ubc.ca
+host = myvpn.ok.ubc.ca
++++UniversityofBritishColumbiaVPN
+menu = University of British Columbia (Vancouver)
+title = University>Canada>University of British Columbia (Vancouver) - myvpn.ubc.ca
 host = myvpn.ubc.ca
-
 +++UniversityofToronto
 menu = University of Toronto
-title = University>Canada>University of Toronto
-++++UniversityofTorontoEduroam
-menu = Eduroam
-title = University>Canada>University of Toronto>Eduroam - radius.wireless.utoronto.ca
-host = radius.wireless.utoronto.ca
-++++UniversityofTorontoVPN
-menu = VPN
-title = University>Canada>University of Toronto>VPN - general.vpn.utoronto.ca
+title = University>Canada>University of Toronto - general.vpn.utoronto.ca
 host = general.vpn.utoronto.ca
 
 
 ++China
 menu = China
 title = University>China
+
++++ChineseUniversityofHongKong
+menu = Chinese University of Hong Kong
+title = University>China>Chinese University of Hong Kong - vpn.cse.cuhk.edu.hk
+host = vpn.cse.cuhk.edu.hk
++++ChineseUniversityofHongKongShenzhen
+menu = Chinese University of Hong Kong, Shenzhen
+title = University>China>Chinese University of Hong Kong, Shenzhen - vpn.cuhk.edu.cn
+host = vpn.cuhk.edu.cn
++++FudanUniversity
+menu = Fudan University
+title = University>China>Fudan University - vpn.fudan.edu.cn
+host = vpn.fudan.edu.cn
++++HongKongPolytechnicUniversity
+menu = Hong Kong Polytechnic University
+title = University>China>Hong Kong Polytechnic University - staffvpn.polyu.edu.hk
+host = staffvpn.polyu.edu.hk
++++HongKongUniversityofScienceandTechnology
+menu = Hong Kong University of Science and Technology
+title = University>China>Hong Kong University of Science and Technology - remote.ust.hk
+host = remote.ust.hk
++++PekingUniversity
+menu = Peking University
+title = University>China>Peking University - vpn.pku.edu.cn
+host = vpn.pku.edu.cn
++++ShanghaiJiaoTongUniversity
+menu = Shanghai Jiao Tong University
+title = University>China>Shanghai Jiao Tong University - sslvpn.sjtu.edu.cn
+host = sslvpn.sjtu.edu.cn
++++TsinghuaUniversity
+menu = Tsinghua University
+title = University>China>Tsinghua University - sslvpn.tsinghua.edu.cn
+host = sslvpn.tsinghua.edu.cn
++++UniversityofHongKong
+menu = University of Hong Kong
+title = University>China>University of Hong Kong - vpn2fa.hku.hk
+host = vpn2fa.hku.hk
++++ZhejiangUniversity
+menu = Zhejiang University
+title = University>China>Zhejiang University - vpn.zju.edu.cn
+host = vpn.zju.edu.cn
+
+
+++France
+menu = France
+title = University>France
+
++++InstitutPolytechniquedeParis
+menu = Institut Polytechnique de Paris
+title = University>France>Institut Polytechnique de Paris - vpn.polytechnique.fr
+host = vpn.polytechnique.fr
+
+
+++Germany
+menu = Germany
+title = University>Germany
+
++++TechnicalUniversityofMunich
+menu = Technical University of Munich
+title = University>Germany>Technical University of Munich - asa-cluster.lrz.de
+host = asa-cluster.lrz.de
+
+
+++Japan
+menu = Japan
+title = University>Japan
+
++++UniversityofTokyo
+menu = University of Tokyo
+title = University>Japan>University of Tokyo - vpn1.adm.u-tokyo.ac.jp
+host = vpn1.adm.u-tokyo.ac.jp
+
+
+++Malaysia
+menu = Malaysia
+title = University>Malaysia
+
++++UniversitiTeknologiMalaysia
+menu = Universiti Teknologi Malaysia
+title = University>Malaysia>Universiti Teknologi Malaysia - vpn.utm.my
+host = vpn.utm.my
+
+
+++Netherlands
+menu = Netherlands
+title = University>Netherlands
+
++++DelftUniversityofTechnology
+menu = Delft University of Technology
+title = University>Netherlands>Delft University of Technology - vpn.tudelft.nl
+host = vpn.tudelft.nl
 
 
 ++NewZealand
@@ -5209,18 +5262,11 @@ title = University>New Zealand
 
 +++UniversityofAuckland
 menu = University of Auckland
-title = University>New Zealand>University of Auckland
-++++UniversityofAucklandVPN
-menu = VPN
-title = University>New Zealand>University of Auckland>VPN - connectvpn.auckland.ac.nz
+title = University>New Zealand>University of Auckland - connectvpn.auckland.ac.nz
 host = connectvpn.auckland.ac.nz
-
 +++VictoriaUniversityofWellington
 menu = Victoria University of Wellington
-title = University>New Zealand>Victoria University of Wellington
-++++VictoriaUniversityofWellingtonVPN
-menu = VPN
-title = University>New Zealand>Victoria University of Wellington>VPN - vpn.vuw.ac.nz
+title = University>New Zealand>Victoria University of Wellington - vpn.vuw.ac.nz
 host = vpn.vuw.ac.nz
 
 
@@ -5228,71 +5274,131 @@ host = vpn.vuw.ac.nz
 menu = Singapore
 title = University>Singapore
 
++++NanyangTechnologicalUniversity
+menu = Nanyang Technological University
+title = University>Singapore>Nanyang Technological University - vpngate.ntu.edu.sg
+host = vpngate.ntu.edu.sg
 +++NationalUniversityofSingapore
 menu = National University of Singapore
-title = University>Singapore>National University of Singapore
-++++NationalUniversityofSingaporeVPN
-menu = VPN
-title = University>Singapore>National University of Singapore>VPN - webvpn.nus.edu.sg
+title = University>Singapore>National University of Singapore - webvpn.nus.edu.sg
 host = webvpn.nus.edu.sg
+
+
+++SouthKorea
+menu = South Korea
+title = University>South Korea
+
++++SeoulNationalUniversity
+menu = Seoul National University
+title = University>South Korea>Seoul National University - sslvpn.snu.ac.kr
+host = sslvpn.snu.ac.kr
++++YonseiUniversity
+menu = Yonsei University
+title = University>South Korea>Yonsei University - ysvpn.yonsei.ac.kr
+host = ysvpn.yonsei.ac.kr
+
+
+++Switzerland
+menu = Switzerland
+title = University>Switzerland
+
++++EPFL
+menu = EPFL
+title = University>Switzerland>EPFL - vpn.epfl.ch
+host = vpn.epfl.ch
++++ETHZurich
+menu = ETH Zurich
+title = University>Switzerland>ETH Zurich - sslvpn.ethz.ch
+host = sslvpn.ethz.ch
 
 
 ++UnitedKingdom
 menu = United Kingdom
 title = University>United Kingdom
 
-+++JiscJanetNetwork
-menu = Jisc Janet Network
-title = University>United Kingdom>Jisc Janet Network
-++++JiscJanetNetworkEduroam1
-menu = Eduroam 1
-title = University>United Kingdom>Jisc Janet Network>Eduroam 1 - roaming0.ja.net
-host = roaming0.ja.net
-++++JiscJanetNetworkEduroam2
-menu = Eduroam 2
-title = University>United Kingdom>Jisc Janet Network>Eduroam 2 - roaming1.ja.net
-host = roaming1.ja.net
-++++JiscJanetNetworkEduroam3
-menu = Eduroam 3
-title = University>United Kingdom>Jisc Janet Network>Eduroam 3 - roaming2.ja.net
-host = roaming2.ja.net
-
++++UniversityCollegeLondon
+menu = University College London
+title = University>United Kingdom>University College London - vpn.ucl.ac.uk
+host = vpn.ucl.ac.uk
 +++UniversityofCambridge
 menu = University of Cambridge
-title = University>United Kingdom>University of Cambridge
-++++UniversityofCambridgeVPN
-menu = VPN
-title = University>United Kingdom>University of Cambridge>VPN - vpn.uis.cam.ac.uk
+title = University>United Kingdom>University of Cambridge - vpn.uis.cam.ac.uk
 host = vpn.uis.cam.ac.uk
-
 +++UniversityofEdinburgh
 menu = University of Edinburgh
-title = University>United Kingdom>University of Edinburgh
-++++UniversityofEdinburghEduroam
-menu = Eduroam
-title = University>United Kingdom>University of Edinburgh>Eduroam - archer.ucs.ed.ac.uk
-host = archer.ucs.ed.ac.uk
-++++UniversityofEdinburghVPN
-menu = VPN
-title = University>United Kingdom>University of Edinburgh>VPN - remote.net.ed.ac.uk
+title = University>United Kingdom>University of Edinburgh - remote.net.ed.ac.uk
 host = remote.net.ed.ac.uk
-
++++UniversityofManchester
+menu = University of Manchester
+title = University>United Kingdom>University of Manchester - vpnconnect.manchester.ac.uk
+host = vpnconnect.manchester.ac.uk
 +++UniversityofOxford
 menu = University of Oxford
-title = University>United Kingdom>University of Oxford
-++++UniversityofOxfordEduroam
-menu = Eduroam
-title = University>United Kingdom>University of Oxford>Eduroam - radius.oucs.ox.ac.uk
-host = radius.oucs.ox.ac.uk
-++++UniversityofOxfordVPN
-menu = VPN
-title = University>United Kingdom>University of Oxford>VPN - vpn.ox.ac.uk
+title = University>United Kingdom>University of Oxford - vpn.ox.ac.uk
 host = vpn.ox.ac.uk
-
 +++UniversityofWarwick
 menu = University of Warwick
-title = University>United Kingdom>University of Warwick
-++++UniversityofWarwickVPN
-menu = VPN
-title = University>United Kingdom>University of Warwick>VPN - campusvpn.warwick.ac.uk
+title = University>United Kingdom>University of Warwick - campusvpn.warwick.ac.uk
 host = campusvpn.warwick.ac.uk
+
+
+++UnitedStates
+menu = United States
+title = University>United States
+
++++CaliforniaInstituteofTechnology
+menu = California Institute of Technology
+title = University>United States>California Institute of Technology - vpn.caltech.edu
+host = vpn.caltech.edu
++++ColumbiaUniversity
+menu = Columbia University
+title = University>United States>Columbia University - vpn.cc.columbia.edu
+host = vpn.cc.columbia.edu
++++CornellUniversity
+menu = Cornell University
+title = University>United States>Cornell University - cuvpn.cuvpn.cornell.edu
+host = cuvpn.cuvpn.cornell.edu
++++HarvardUniversity
+menu = Harvard University
+title = University>United States>Harvard University - vpn.rc.fas.harvard.edu
+host = vpn.rc.fas.harvard.edu
++++JohnsHopkinsUniversity
+menu = Johns Hopkins University
+title = University>United States>Johns Hopkins University - vpn.jh.edu
+host = vpn.jh.edu
++++MassachusettsInstituteofTechnology
+menu = Massachusetts Institute of Technology
+title = University>United States>Massachusetts Institute of Technology - vpn.mit.edu
+host = vpn.mit.edu
++++NorthwesternUniversity
+menu = Northwestern University
+title = University>United States>Northwestern University - vpn-connect.northwestern.edu
+host = vpn-connect.northwestern.edu
++++PrincetonUniversity
+menu = Princeton University
+title = University>United States>Princeton University - vpn.princeton.edu
+host = vpn.princeton.edu
++++StanfordUniversity
+menu = Stanford University
+title = University>United States>Stanford University - su-vpn.stanford.edu
+host = su-vpn.stanford.edu
++++UniversityofCaliforniaBerkeley
+menu = University of California, Berkeley
+title = University>United States>University of California, Berkeley - vpn.berkeley.edu
+host = vpn.berkeley.edu
++++UniversityofCaliforniaLosAngeles
+menu = University of California, Los Angeles
+title = University>United States>University of California, Los Angeles - vpn.ucla.edu
+host = vpn.ucla.edu
++++UniversityofChicago
+menu = University of Chicago
+title = University>United States>University of Chicago - cvpn.uchicago.edu
+host = cvpn.uchicago.edu
++++UniversityofPennsylvania
+menu = University of Pennsylvania
+title = University>United States>University of Pennsylvania - vpn.upenn.edu
+host = vpn.upenn.edu
++++YaleUniversity
+menu = Yale University
+title = University>United States>Yale University - access.yale.edu
+host = access.yale.edu
