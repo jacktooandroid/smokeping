@@ -13,7 +13,6 @@ Here you will learn all about the latency of our network.
 +Local
 menu = Local
 title = Local Network
-#parents = owner:/Test/James location:/
 
 ++LocalMachine
 menu = Local Machine
@@ -137,6 +136,7 @@ host = www.zhihu.com
 +CloudProviders
 menu = Cloud Providers
 title = Cloud Providers
+
 
 ++AmazonAWS
 menu = Amazon Web Services
@@ -353,6 +353,226 @@ title = Cloud Providers>Amazon Web Services>us-west-2-lax-1 (Los Angeles) - 70.2
 host = 70.224.224.253
 
 
+++GoogleGCP
+menu = Google Cloud Platform
+title = Cloud Providers>Google Cloud Platform
+
++++GCPafricasouth1
+menu = africa-south1 (Johannesburg)
+title = Cloud Providers>Google Cloud Platform>africa-south1 (Johannesburg) - storage.africa-south1.rep.googleapis.com
+host = storage.africa-south1.rep.googleapis.com
+
++++GCPasiaeast1
+menu = asia-east1 (Taiwan)
+title = Cloud Providers>Google Cloud Platform>asia-east1 (Taiwan) - storage.asia-east1.rep.googleapis.com
+host = storage.asia-east1.rep.googleapis.com
+
++++GCPasiaeast2
+menu = asia-east2 (Hong Kong)
+title = Cloud Providers>Google Cloud Platform>asia-east2 (Hong Kong) - storage.asia-east2.rep.googleapis.com
+host = storage.asia-east2.rep.googleapis.com
+
++++GCPasianortheast1
+menu = asia-northeast1 (Tokyo)
+title = Cloud Providers>Google Cloud Platform>asia-northeast1 (Tokyo) - storage.asia-northeast1.rep.googleapis.com
+host = storage.asia-northeast1.rep.googleapis.com
+
++++GCPasianortheast2
+menu = asia-northeast2 (Osaka)
+title = Cloud Providers>Google Cloud Platform>asia-northeast2 (Osaka) - storage.asia-northeast2.rep.googleapis.com
+host = storage.asia-northeast2.rep.googleapis.com
+
++++GCPasianortheast3
+menu = asia-northeast3 (Seoul)
+title = Cloud Providers>Google Cloud Platform>asia-northeast3 (Seoul) - storage.asia-northeast3.rep.googleapis.com
+host = storage.asia-northeast3.rep.googleapis.com
+
++++GCPasiasouth1
+menu = asia-south1 (Mumbai)
+title = Cloud Providers>Google Cloud Platform>asia-south1 (Mumbai) - storage.asia-south1.rep.googleapis.com
+host = storage.asia-south1.rep.googleapis.com
+
++++GCPasiasouth2
+menu = asia-south2 (Delhi)
+title = Cloud Providers>Google Cloud Platform>asia-south2 (Delhi) - storage.asia-south2.rep.googleapis.com
+host = storage.asia-south2.rep.googleapis.com
+
++++GCPasiasoutheast1
+menu = asia-southeast1 (Singapore)
+title = Cloud Providers>Google Cloud Platform>asia-southeast1 (Singapore) - storage.asia-southeast1.rep.googleapis.com
+host = storage.asia-southeast1.rep.googleapis.com
+
++++GCPasiasoutheast2
+menu = asia-southeast2 (Jakarta)
+title = Cloud Providers>Google Cloud Platform>asia-southeast2 (Jakarta) - storage.asia-southeast2.rep.googleapis.com
+host = storage.asia-southeast2.rep.googleapis.com
+
++++GCPasiasoutheast3
+menu = asia-southeast3 (Bangkok)
+title = Cloud Providers>Google Cloud Platform>asia-southeast3 (Bangkok) - pubsub.asia-southeast3.rep.googleapis.com
+host = pubsub.asia-southeast3.rep.googleapis.com
+
++++GCPaustraliasoutheast1
+menu = australia-southeast1 (Sydney)
+title = Cloud Providers>Google Cloud Platform>australia-southeast1 (Sydney) - storage.australia-southeast1.rep.googleapis.com
+host = storage.australia-southeast1.rep.googleapis.com
+
++++GCPaustraliasoutheast2
+menu = australia-southeast2 (Melbourne)
+title = Cloud Providers>Google Cloud Platform>australia-southeast2 (Melbourne) - storage.australia-southeast2.rep.googleapis.com
+host = storage.australia-southeast2.rep.googleapis.com
+
++++GCPeuropecentral2
+menu = europe-central2 (Warsaw)
+title = Cloud Providers>Google Cloud Platform>europe-central2 (Warsaw) - storage.europe-central2.rep.googleapis.com
+host = storage.europe-central2.rep.googleapis.com
+
++++GCPeuropenorth1
+menu = europe-north1 (Finland)
+title = Cloud Providers>Google Cloud Platform>europe-north1 (Finland) - storage.europe-north1.rep.googleapis.com
+host = storage.europe-north1.rep.googleapis.com
+
++++GCPeuropenorth2
+menu = europe-north2 (Stockholm)
+title = Cloud Providers>Google Cloud Platform>europe-north2 (Stockholm) - storage.europe-north2.rep.googleapis.com
+host = storage.europe-north2.rep.googleapis.com
+
++++GCPeuropesouthwest1
+menu = europe-southwest1 (Madrid)
+title = Cloud Providers>Google Cloud Platform>europe-southwest1 (Madrid) - storage.europe-southwest1.rep.googleapis.com
+host = storage.europe-southwest1.rep.googleapis.com
+
++++GCPeuropewest1
+menu = europe-west1 (Belgium)
+title = Cloud Providers>Google Cloud Platform>europe-west1 (Belgium) - storage.europe-west1.rep.googleapis.com
+host = storage.europe-west1.rep.googleapis.com
+
++++GCPeuropewest2
+menu = europe-west2 (London)
+title = Cloud Providers>Google Cloud Platform>europe-west2 (London) - storage.europe-west2.rep.googleapis.com
+host = storage.europe-west2.rep.googleapis.com
+
++++GCPeuropewest3
+menu = europe-west3 (Frankfurt)
+title = Cloud Providers>Google Cloud Platform>europe-west3 (Frankfurt) - storage.europe-west3.rep.googleapis.com
+host = storage.europe-west3.rep.googleapis.com
+
++++GCPeuropewest4
+menu = europe-west4 (Netherlands)
+title = Cloud Providers>Google Cloud Platform>europe-west4 (Netherlands) - storage.europe-west4.rep.googleapis.com
+host = storage.europe-west4.rep.googleapis.com
+
++++GCPeuropewest6
+menu = europe-west6 (Zurich)
+title = Cloud Providers>Google Cloud Platform>europe-west6 (Zurich) - storage.europe-west6.rep.googleapis.com
+host = storage.europe-west6.rep.googleapis.com
+
++++GCPeuropewest8
+menu = europe-west8 (Milan)
+title = Cloud Providers>Google Cloud Platform>europe-west8 (Milan) - storage.europe-west8.rep.googleapis.com
+host = storage.europe-west8.rep.googleapis.com
+
++++GCPeuropewest9
+menu = europe-west9 (Paris)
+title = Cloud Providers>Google Cloud Platform>europe-west9 (Paris) - storage.europe-west9.rep.googleapis.com
+host = storage.europe-west9.rep.googleapis.com
+
++++GCPeuropewest10
+menu = europe-west10 (Berlin)
+title = Cloud Providers>Google Cloud Platform>europe-west10 (Berlin) - storage.europe-west10.rep.googleapis.com
+host = storage.europe-west10.rep.googleapis.com
+
++++GCPeuropewest12
+menu = europe-west12 (Turin)
+title = Cloud Providers>Google Cloud Platform>europe-west12 (Turin) - storage.europe-west12.rep.googleapis.com
+host = storage.europe-west12.rep.googleapis.com
+
++++GCPmecentral1
+menu = me-central1 (Doha)
+title = Cloud Providers>Google Cloud Platform>me-central1 (Doha) - storage.me-central1.rep.googleapis.com
+host = storage.me-central1.rep.googleapis.com
+
++++GCPmecentral2
+menu = me-central2 (Dammam)
+title = Cloud Providers>Google Cloud Platform>me-central2 (Dammam) - storage.me-central2.rep.googleapis.com
+host = storage.me-central2.rep.googleapis.com
+
++++GCPmewest1
+menu = me-west1 (Tel Aviv)
+title = Cloud Providers>Google Cloud Platform>me-west1 (Tel Aviv) - storage.me-west1.rep.googleapis.com
+host = storage.me-west1.rep.googleapis.com
+
++++GCPnorthamericanortheast1
+menu = northamerica-northeast1 (Montreal)
+title = Cloud Providers>Google Cloud Platform>northamerica-northeast1 (Montreal) - storage.northamerica-northeast1.rep.googleapis.com
+host = storage.northamerica-northeast1.rep.googleapis.com
+
++++GCPnorthamericanortheast2
+menu = northamerica-northeast2 (Toronto)
+title = Cloud Providers>Google Cloud Platform>northamerica-northeast2 (Toronto) - storage.northamerica-northeast2.rep.googleapis.com
+host = storage.northamerica-northeast2.rep.googleapis.com
+
++++GCPnorthamericasouth1
+menu = northamerica-south1 (Queretaro)
+title = Cloud Providers>Google Cloud Platform>northamerica-south1 (Queretaro) - storage.northamerica-south1.rep.googleapis.com
+host = storage.northamerica-south1.rep.googleapis.com
+
++++GCPsouthamericaeast1
+menu = southamerica-east1 (Sao Paulo)
+title = Cloud Providers>Google Cloud Platform>southamerica-east1 (Sao Paulo) - storage.southamerica-east1.rep.googleapis.com
+host = storage.southamerica-east1.rep.googleapis.com
+
++++GCPsouthamericawest1
+menu = southamerica-west1 (Santiago)
+title = Cloud Providers>Google Cloud Platform>southamerica-west1 (Santiago) - storage.southamerica-west1.rep.googleapis.com
+host = storage.southamerica-west1.rep.googleapis.com
+
++++GCPuscentral1
+menu = us-central1 (Iowa)
+title = Cloud Providers>Google Cloud Platform>us-central1 (Iowa) - storage.us-central1.rep.googleapis.com
+host = storage.us-central1.rep.googleapis.com
+
++++GCPuseast1
+menu = us-east1 (South Carolina)
+title = Cloud Providers>Google Cloud Platform>us-east1 (South Carolina) - storage.us-east1.rep.googleapis.com
+host = storage.us-east1.rep.googleapis.com
+
++++GCPuseast4
+menu = us-east4 (Northern Virginia)
+title = Cloud Providers>Google Cloud Platform>us-east4 (Northern Virginia) - storage.us-east4.rep.googleapis.com
+host = storage.us-east4.rep.googleapis.com
+
++++GCPuseast5
+menu = us-east5 (Columbus)
+title = Cloud Providers>Google Cloud Platform>us-east5 (Columbus) - storage.us-east5.rep.googleapis.com
+host = storage.us-east5.rep.googleapis.com
+
++++GCPussouth1
+menu = us-south1 (Dallas)
+title = Cloud Providers>Google Cloud Platform>us-south1 (Dallas) - storage.us-south1.rep.googleapis.com
+host = storage.us-south1.rep.googleapis.com
+
++++GCPuswest1
+menu = us-west1 (Oregon)
+title = Cloud Providers>Google Cloud Platform>us-west1 (Oregon) - storage.us-west1.rep.googleapis.com
+host = storage.us-west1.rep.googleapis.com
+
++++GCPuswest2
+menu = us-west2 (Los Angeles)
+title = Cloud Providers>Google Cloud Platform>us-west2 (Los Angeles) - storage.us-west2.rep.googleapis.com
+host = storage.us-west2.rep.googleapis.com
+
++++GCPuswest3
+menu = us-west3 (Salt Lake City)
+title = Cloud Providers>Google Cloud Platform>us-west3 (Salt Lake City) - storage.us-west3.rep.googleapis.com
+host = storage.us-west3.rep.googleapis.com
+
++++GCPuswest4
+menu = us-west4 (Las Vegas)
+title = Cloud Providers>Google Cloud Platform>us-west4 (Las Vegas) - storage.us-west4.rep.googleapis.com
+host = storage.us-west4.rep.googleapis.com
+
+
 
 +DNS
 menu = DNS
@@ -424,6 +644,7 @@ host = 149.112.112.112
 menu = Finance
 title = Finance
 
+
 ++BloombergTerminal
 menu = Bloomberg Terminal
 title = Finance>Bloomberg Terminal
@@ -457,6 +678,7 @@ host = api5.bloomberg.net
 menu = API 6
 title = Finance>Bloomberg Terminal>API 6 - api6.bloomberg.net
 host = api6.bloomberg.net
+
 
 ++FactSet
 menu = FactSet
