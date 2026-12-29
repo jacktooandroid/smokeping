@@ -2464,22 +2464,6 @@ menu = Telkomsel Indonesia
 title = Telecom>APAC - Indonesia>Banda Aceh>Telkomsel Indonesia (74153) - speedtest.aceh.telkomsel.com
 host = speedtest.aceh.telkomsel.com
 
-+++BandarLampung
-menu = Bandar Lampung
-title = Telecom>APAC - Indonesia>Bandar Lampung
-++++IndosatIDBandarLampung
-menu = Indosat
-title = Telecom>APAC - Indonesia>Bandar Lampung>Indosat (67939) - speed-lpg-01.ioh.co.id
-host = speed-lpg-01.ioh.co.id
-++++TelkomIndonesiaIDBandarLampung
-menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Bandar Lampung>Telkom Indonesia (59123) - tanjungkarang.speedtest.telkom.net.id
-host = tanjungkarang.speedtest.telkom.net.id
-++++TelkomselIndonesiaIDBandarLampung
-menu = Telkomsel Indonesia
-title = Telecom>APAC - Indonesia>Bandar Lampung>Telkomsel Indonesia (73385) - speedtest.lampung.telkomsel.com
-host = speedtest.lampung.telkomsel.com
-
 +++Bandung
 menu = Bandung
 title = Telecom>APAC - Indonesia>Bandung
@@ -2519,22 +2503,6 @@ host = batam2.speedtest.telkom.net.id
 menu = Telkomsel Indonesia
 title = Telecom>APAC - Indonesia>Batam>Telkomsel Indonesia (43255) - speedtest.batam.telkomsel.com
 host = speedtest.batam.telkomsel.com
-
-+++Bekasi
-menu = Bekasi
-title = Telecom>APAC - Indonesia>Bekasi
-++++IndosatIDBekasi
-menu = Indosat
-title = Telecom>APAC - Indonesia>Bekasi>Indosat (71479) - speed-pgd-02.ioh.co.id
-host = speed-pgd-02.ioh.co.id
-++++TelkomIndonesiaIDBekasi
-menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Bekasi>Telkom Indonesia (57769) - bekasi.speedtest.telkom.net.id
-host = bekasi.speedtest.telkom.net.id
-++++TelkomselIndonesiaIDBekasi
-menu = Telkomsel Indonesia
-title = Telecom>APAC - Indonesia>Bekasi>Telkomsel Indonesia (71027) - speedtest.bekasi.telkomsel.com
-host = speedtest.bekasi.telkomsel.com
 
 +++Denpasar
 menu = Denpasar
@@ -2656,26 +2624,6 @@ menu = XLSmart
 title = Telecom>APAC - Indonesia>Makassar>XLSmart (10730) - speedtest-mks.xl.co.id
 host = speedtest-mks.xl.co.id
 
-+++Malang
-menu = Malang
-title = Telecom>APAC - Indonesia>Malang
-++++GlobalXtremeIDMalang
-menu = GlobalXtreme
-title = Telecom>APAC - Indonesia>Malang>GlobalXtreme (40832) - speedtest.malang.globalxtreme.net
-host = speedtest.malang.globalxtreme.net
-++++IndosatIDMalang
-menu = Indosat
-title = Telecom>APAC - Indonesia>Malang>Indosat (67938) - speed-mlg-01.ioh.co.id
-host = speed-mlg-01.ioh.co.id
-++++TelkomIndonesiaIDMalang
-menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Malang>Telkom Indonesia (74396) - malang.speedtest.telkom.net.id
-host = malang.speedtest.telkom.net.id
-++++TelkomselIndonesiaIDMalang
-menu = Telkomsel Indonesia
-title = Telecom>APAC - Indonesia>Malang>Telkomsel Indonesia (71031) - speedtest.malang.telkomsel.com
-host = speedtest.malang.telkomsel.com
-
 +++Manado
 menu = Manado
 title = Telecom>APAC - Indonesia>Manado
@@ -2716,50 +2664,6 @@ menu = XLSmart
 title = Telecom>APAC - Indonesia>Medan>XLSmart (67458) - speedtest-mdn.xl.co.id
 host = speedtest-mdn.xl.co.id
 
-+++Palembang
-menu = Palembang
-title = Telecom>APAC - Indonesia>Palembang
-++++IndosatIDPalembang
-menu = Indosat
-title = Telecom>APAC - Indonesia>Palembang>Indosat (68558) - speed-plb-01.ioh.co.id
-host = speed-plb-01.ioh.co.id
-++++MyRepublicIDPalembang
-menu = MyRepublic
-title = Telecom>APAC - Indonesia>Palembang>MyRepublic (46443) - speedtest.palembang.myrepublic.net.id
-host = speedtest.palembang.myrepublic.net.id
-++++TelkomIndonesiaIDPalembang
-menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Palembang>Telkom Indonesia (7585) - palembang.speedtest.telkom.net.id
-host = palembang.speedtest.telkom.net.id
-++++TelkomselIndonesiaIDPalembang
-menu = Telkomsel Indonesia
-title = Telecom>APAC - Indonesia>Palembang>Telkomsel Indonesia (70719) - speedtest.palembang2.telkomsel.com
-host = speedtest.palembang2.telkomsel.com
-++++XLSmartIDPalembang
-menu = XLSmart
-title = Telecom>APAC - Indonesia>Palembang>XLSmart (67459) - speedtest-plb.xl.co.id
-host = speedtest-plb.xl.co.id
-
-+++Pekanbaru
-menu = Pekanbaru
-title = Telecom>APAC - Indonesia>Pekanbaru
-++++IndosatIDPekanbaru
-menu = Indosat
-title = Telecom>APAC - Indonesia>Pekanbaru>Indosat (69335) - speed-pkb-01.ioh.co.id
-host = speed-pkb-01.ioh.co.id
-++++TelkomIndonesiaIDPekanbaru
-menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Pekanbaru>Telkom Indonesia (71295) - pekanbaru2.speedtest.telkom.net.id
-host = pekanbaru2.speedtest.telkom.net.id
-++++TelkomselIndonesiaIDPekanbaru
-menu = Telkomsel Indonesia
-title = Telecom>APAC - Indonesia>Pekanbaru>Telkomsel Indonesia (70721) - speedtest.pekanbaru2.telkomsel.com
-host = speedtest.pekanbaru2.telkomsel.com
-++++XLSmartIDPekanbaru
-menu = XLSmart
-title = Telecom>APAC - Indonesia>Pekanbaru>XLSmart (41806) - speedtest-pkb.xl.co.id
-host = speedtest-pkb.xl.co.id
-
 +++Samarinda
 menu = Samarinda
 title = Telecom>APAC - Indonesia>Samarinda
@@ -2767,30 +2671,6 @@ title = Telecom>APAC - Indonesia>Samarinda
 menu = MyRepublic
 title = Telecom>APAC - Indonesia>Samarinda>MyRepublic (76840) - speedtest.samarinda.myrepublic.net.id
 host = speedtest.samarinda.myrepublic.net.id
-
-+++Semarang
-menu = Semarang
-title = Telecom>APAC - Indonesia>Semarang
-++++IndosatIDSemarang
-menu = Indosat
-title = Telecom>APAC - Indonesia>Semarang>Indosat (68560) - speed-smg-01.ioh.co.id
-host = speed-smg-01.ioh.co.id
-++++MyRepublicIDSemarang
-menu = MyRepublic
-title = Telecom>APAC - Indonesia>Semarang>MyRepublic (46092) - speedtest.semarang.myrepublic.net.id
-host = speedtest.semarang.myrepublic.net.id
-++++TelkomIndonesiaIDSemarang
-menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Semarang>Telkom Indonesia (45463) - semarang.speedtest.telkom.net.id
-host = semarang.speedtest.telkom.net.id
-++++TelkomselIndonesiaIDSemarang
-menu = Telkomsel Indonesia
-title = Telecom>APAC - Indonesia>Semarang>Telkomsel Indonesia (70717) - speedtest.semarang.telkomsel.com
-host = speedtest.semarang.telkomsel.com
-++++XLSmartIDSemarang
-menu = XLSmart
-title = Telecom>APAC - Indonesia>Semarang>XLSmart (67457) - speedtest-smg.xl.co.id
-host = speedtest-smg.xl.co.id
 
 +++Surabaya
 menu = Surabaya
@@ -2823,46 +2703,6 @@ host = speedtest.surabaya2.telkomsel.com
 menu = XLSmart
 title = Telecom>APAC - Indonesia>Surabaya>XLSmart (61853) - speedtest-sby.xl.co.id
 host = speedtest-sby.xl.co.id
-
-+++Tangerang
-menu = Tangerang
-title = Telecom>APAC - Indonesia>Tangerang
-++++IndosatIDTangerang
-menu = Indosat
-title = Telecom>APAC - Indonesia>Tangerang>Indosat (71476) - speed-anc-01.ioh.co.id
-host = speed-anc-01.ioh.co.id
-++++SmartfrenIDTangerang
-menu = Smartfren
-title = Telecom>APAC - Indonesia>Tangerang>Smartfren (4210) - jkt1-speedtest.smartfren.com
-host = jkt1-speedtest.smartfren.com
-++++TelkomIndonesiaIDTangerang
-menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Tangerang>Telkom Indonesia (72387) - cikupa.speedtest.telkom.net.id
-host = cikupa.speedtest.telkom.net.id
-
-+++Yogyakarta
-menu = Yogyakarta
-title = Telecom>APAC - Indonesia>Yogyakarta
-++++LintasartaIDYogyakarta
-menu = Lintasarta
-title = Telecom>APAC - Indonesia>Yogyakarta>Lintasarta (42723) - speedtest-ygy.idola.net.id
-host = speedtest-ygy.idola.net.id
-++++MTMIDYogyakarta
-menu = MTM
-title = Telecom>APAC - Indonesia>Yogyakarta>MTM (72819) - speedtestjog.mtmbali.com
-host = speedtestjog.mtmbali.com
-++++SmartfrenIDYogyakarta
-menu = Smartfren
-title = Telecom>APAC - Indonesia>Yogyakarta>Smartfren (67445) - ygy1-speedtest.smartfren.com
-host = ygy1-speedtest.smartfren.com
-++++TelkomIndonesiaIDYogyakarta
-menu = Telkom Indonesia
-title = Telecom>APAC - Indonesia>Yogyakarta>Telkom Indonesia (57768) - yogyakarta.speedtest.telkom.net.id
-host = yogyakarta.speedtest.telkom.net.id
-++++TelkomselIndonesiaIDYogyakarta
-menu = Telkomsel Indonesia
-title = Telecom>APAC - Indonesia>Yogyakarta>Telkomsel Indonesia (71030) - speedtest.yogyakarta.telkomsel.com
-host = speedtest.yogyakarta.telkomsel.com
 
 
 ++APACJapan
